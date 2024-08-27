@@ -14,6 +14,15 @@ If you find this software useful, please give it a star and consider [sponsoring
 
 Please [click here](https://github.com/rapmd73/Companion/wiki/Setup-and-Configuration) for the [setup and configuration](https://github.com/rapmd73/Companion/wiki/Setup-and-Configuration) instructions.
 
+##### Disclaimer
+
+This software is provided AS-IS, without warranty of any kind, express or implied. While every effort is
+made to keep the software maintained and functioning properly, no guarantees are made regarding its
+reliability or accuracy. By using this software, you automatically accept the terms of service and
+acceptable use policy of Discord, OpenAI or any software referred to. The creator of this software shall not
+be liable for any damages, including but not limited to, direct, indirect, incidental, or consequential
+damages, arising from the use or inability to use this software. Use at your own risk.
+
 ## Introduction to the AI Project
 
 ### Purpose and Goals
