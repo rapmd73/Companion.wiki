@@ -10,6 +10,10 @@ In addition to its persona-building features, Companion functions as a dependabl
 
 If you find this software useful, please give it a star and consider [sponsoring](https://github.com/sponsors/rapmd73) its ongoing development and enhancement. You're also invited to join the [support server](https://discord.com/invite/8jFFQMgV8Z) to connect with the community and receive assistance.
 
+## Setup and Configuration
+
+Please [click here](https://github.com/rapmd73/Companion/wiki/Setup-and-Configuration) for the [setup and configuration](https://github.com/rapmd73/Companion/wiki/Setup-and-Configuration) instructions.
+
 ## Introduction to the AI Project
 
 ### Purpose and Goals
