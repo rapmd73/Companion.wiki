@@ -67,7 +67,6 @@ The **Koiki.scanurls** file contains a list of responses for handling scam or fr
 ## Channel specific files
 
 Channel-specific files are tailored to operate within designated Discord channels, enabling customized interactions based on the channel's unique focus. For example, in the context of the **cooking** channel, these files adjust Koiki's settings, personality, and response behaviors to better align with culinary discussions. Each file is designed to enhance relevance and engagement by catering to the specific needs and themes of the channel. Always ensure that the files you use match the exact channel name in your server to achieve the desired functionality and maintain a personalized experience for users.
-### Koiki.cooking.cfg
 
 ### Koiki.cooking.cfg
 
