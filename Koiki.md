@@ -64,6 +64,30 @@ The **Koiki.vulgarity** file is a collection of responses for handling user vulg
 
 The **Koiki.scanurls** file contains a list of responses for handling scam or fraudulent links detected in the `Companion.scam-urls` file. Each line provides a unique, clear reply to address the presence of such deceptive content. For instance, one response states: "Warning: The URL you have posted is a deceptive illusion, crafted to mislead and ensnare. The system moderators have been alerted, and such fraudulent links are automatically removed from our community. This serves as a formal warning: repeated attempts to share scam content will lead to a permanent ban from this server. Let us protect our space and ensure it remains a haven of trust and integrity for all members." These responses are designed to maintain community safety and integrity by discouraging the sharing of malicious links and ensuring appropriate action is taken.
 
+### Koiki.autofilter
+
+The **Koiki.autofilter** file activates a filtering system that automatically removes any text listed within it from the server. When this file is present, it ensures that content matching the specified criteria is promptly deleted. For example, if the file includes text about URL shorteners, Koiki might respond with: "Notice: The message you have posted contains content that is not permitted on this server, likely due to the use of an URL shortening service. Such links can obscure their true nature and pose risks to our community. The system moderators have been alerted, and your message will be automatically deleted. We appreciate your understanding as we strive to maintain a safe and secure environment for all members." This file helps maintain the integrity and safety of the server by filtering out unwanted or potentially harmful content.
+
+### Koiki.ageexploit
+
+The **Koiki.ageexploit** file addresses a specific security issue related to Discord's strict age verification policies. It handles situations where a user might fall victim to an age exploit attack, where seemingly innocent interactions are manipulated to falsely suggest that a user is underage. An example response is: 
+
+"Your message was deleted because it contained just a number with no context, which left you vulnerable to an age exploit attack. This type of attack takes advantage of Discord's strict rules regarding user ages. Discord has a zero-tolerance policy that bans anyone under the age of 13, and this rule is enforced without exceptions—meaning once someone is banned, they cannot challenge or appeal that decision.
+
+Here’s how the age exploit attack typically works:
+
+An attacker, known as **User A**, starts a conversation with another user called **User B**. User A asks a seemingly innocent question like, 'How many sides does an octagon have?' This question appears harmless and encourages User B to respond without any suspicion.
+
+When User B answers with just the number '8,' everything seems normal at first. However, because User B's response consists solely of that number and lacks any context or additional explanation, it can be easily manipulated. After receiving this answer, User A waits for a moment—this delay helps avoid immediate suspicion from User B or anyone else in the chat. Once enough time has passed, User A edits their original question to something more harmful: 'How old are you?'
+
+This alteration creates confusion because it now looks like User B has answered their age with '8.' This gives the false impression that User B is claiming to be 8 years old, which directly violates Discord's policy against users who are underage.
+
+With this manipulated screenshot—showing both the original answer and the edited question—User A reports User B to Discord for allegedly violating its age policy. Given Discord’s strict enforcement of its rules regarding user ages and its zero-tolerance approach towards anyone found under 13 years old, moderators may take action based on this misleading evidence. 
+
+If moderators review the report and find it convincing due to the altered conversation presented by User A, they can ban User B without any chance for them to explain or defend themselves against these false accusations. This exploit takes advantage of trust in conversations while exploiting Discord's stringent policies regarding user ages, leading to serious consequences for those who are wrongfully accused."
+
+This file ensures that Koiki is prepared to handle and explain such situations, maintaining clarity and protecting users from manipulation related to age verification policies.
+
 ## Channel specific files
 
 Channel-specific files are tailored to operate within designated Discord channels, enabling customized interactions based on the channel's unique focus. For example, in the context of the **cooking** channel, these files adjust Koiki's settings, personality, and response behaviors to better align with culinary discussions. Each file is designed to enhance relevance and engagement by catering to the specific needs and themes of the channel. Always ensure that the files you use match the exact channel name in your server to achieve the desired functionality and maintain a personalized experience for users.
