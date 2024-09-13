@@ -10,7 +10,7 @@ Visually, Koiki is portrayed in traditional Cherokee attire, maintaining a digni
 
 ## Files
 
-### Location: /home/Companion/Personas/Koiki
+All files for Koiki need to be in **/home/Companion/Personas/Koiki*
 
 ### Koiki.broke 
 
@@ -40,20 +40,47 @@ The **Koiki.persona.nsfw** file is designed for refining and shaping Koiki’s c
 
 The **Koiki.png** file contains a PNG image of Koiki, created by an AI generator to visually represent the character based on the real woman she embodies. This image adheres to Discord's Terms of Service (TOS) and is designed to align with the persona’s cultural and aesthetic characteristics. The image helps to enhance Koiki’s presence in interactions, providing a visual representation that complements her role as a traditional Cherokee woman.
 
+## Special Files
+
+This section of files is dedicated to activating specific features within the Koiki system based on the presence of particular files. Each file triggers the implementation of predefined functionalities or settings when it exists, allowing for dynamic configuration and customization of Koiki’s capabilities. These files enable the system to adapt to various requirements and contexts by activating or deactivating features as needed, ensuring that Koiki’s responses and interactions are tailored to the current operational parameters. This approach provides flexibility and control over the AI model’s behavior, enhancing its ability to meet diverse user needs and scenarios.
+
 ### Koiki.vulgarity
 
 The **Koiki.vulgarity** file is a collection of responses for handling user vulgarities in channels where content should remain friendly and appropriate for all audiences. Each line offers a unique, tactful reply designed to address inappropriate language while promoting a respectful dialogue. For example, one response reads, "Think of your words as arrows. Would you aim them at a friend or a target? Let's choose our targets carefully and aim for hearts, not wounds." The file uses heuristic-based detection to identify vulgar language, ensuring that Koiki maintains a positive and welcoming atmosphere in environments where minors or sensitive content might be present.
 
-- **Koiki.scamurls** A list of responses when the user posts scam/fraud links lsted in the `Companion.scam-urls` file. one per line and the more responses the better.
+### Koiki.scamurls
 
 The **Koiki.scanurls** file contains a list of responses for handling scam or fraudulent links detected in the `Companion.scam-urls` file. Each line provides a unique, clear reply to address the presence of such deceptive content. For instance, one response states: "Warning: The URL you have posted is a deceptive illusion, crafted to mislead and ensnare. The system moderators have been alerted, and such fraudulent links are automatically removed from our community. This serves as a formal warning: repeated attempts to share scam content will lead to a permanent ban from this server. Let us protect our space and ensure it remains a haven of trust and integrity for all members." These responses are designed to maintain community safety and integrity by discouraging the sharing of malicious links and ensuring appropriate action is taken.
 
-### Special files
+## Special files
 
 These files are unique in that they can operate for specific channels. For the purpose of the examples,
 the channel name **cooking** will be used. Be sure to use the proper chanel for **YOUR** server.
 
-- **Koiki.cooking.cfg** Configuration settings fot THIS channel.
-- **Koiki.cooking.persona** The persona for THIS specific channel. It will be loaded, if present, overriding the default one. Also applies to NSFW files
-- **Koiki.cooking.system** The system role for THIS specific channel. It will be loaded, if present, overriding the default one. Also applies to NSFW files
-- **Koiki.cooking.trigger** If this file is present, the bot will only respond if a **word** from this file is in the user input.  This allows the bot to communicate when appripriate based upon need. Words are one per line and case doesn't matter.
+### Koiki.cooking.cfg
+
+The **Koiki.cooking.cfg** file is a configuration file tailored specifically for the "cooking" Discord channel. It functions similarly to the **Koiki.cfg** file but is customized for the unique requirements of this channel. This file allows for adjustments in model selection, AI service, and other parameters to optimize interactions related to cooking topics. By specifying configurations such as different models or AI services, it ensures that Koiki provides relevant and engaging responses aligned with the channel's focus. This customization enables Koiki to effectively cater to the interests and needs of users in the "cooking" channel while maintaining the same level of cultural and conversational consistency.
+
+### Koiki.cooking.system
+
+The **Koiki.cooking.system** and **Koiki.cooking.system.nsfw** files are specialized versions of the **Koiki.system** and **Koiki.system.nsfw** files, respectively, tailored for the "cooking" channel on Discord. These files provide the personality and belief structure for Koiki within the context of culinary topics, allowing her interactions to delve deeper into cultural cuisine and cooking-related specialties. 
+
+- **Koiki.cooking.system** focuses on safe-for-work interactions, incorporating aspects of traditional and cultural cooking knowledge, enhancing Koiki’s responses with detailed and contextually relevant culinary insights. 
+
+- **Koiki.cooking.system.nsfw** addresses the same culinary focus but is designed for NSFW channels, handling mature themes with sensitivity while maintaining the depth and authenticity of her cultural expertise in cooking.
+
+Both files ensure that Koiki's responses are well-aligned with the channel's specific focus, providing a richer and more engaging experience for users interested in cooking.
+
+### Koiki.cooking.persona
+
+The **Koiki.cooking.persona** and **Koiki.cooking.persona.nsfw** files are tailored versions of the **Koiki.persona** and **Koiki.persona.nsfw** files, specifically designed for the "cooking" channel on Discord. 
+
+- **Koiki.cooking.persona** focuses on refining Koiki’s responses for a safe-for-work environment, incorporating dialogues and scenarios that highlight her knowledge and passion for cooking. This file enhances interactions by providing contextually relevant responses related to culinary topics while maintaining a friendly and appropriate tone.
+
+- **Koiki.cooking.persona.nsfw** is used for NSFW channels within the cooking context, handling mature or adult-themed discussions with sensitivity. It ensures that Koiki's responses remain aligned with the culinary focus while addressing more nuanced or explicit content in a respectful manner.
+
+Both files help fine-tune Koiki’s personality and behavior to better fit the specific needs of the cooking channel, ensuring that her responses are both engaging and contextually accurate.
+
+### Koiki.cookign.trigger
+
+The **Koiki.cooking.triffer** file is designed to control when Koiki responds in the "cooking" channel by specifying a list of trigger words. When this file is present, Koiki will only engage in conversations if one of the specified words appears in the user input. This approach ensures that Koiki's presence remains relevant and non-intrusive, focusing her responses on specific topics and avoiding unnecessary interruptions. By limiting interactions to defined keywords, this file helps manage the AI’s involvement, providing a moderation-like functionality that keeps the conversation targeted and prevents the AI from becoming overwhelming.
