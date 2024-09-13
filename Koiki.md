@@ -36,15 +36,17 @@ The **Koiki.persona** file is an optional resource used primarily for refining a
 
 The **Koiki.persona.nsfw** file is designed for refining and shaping Koiki’s character in not safe for work (NSFW) contexts, similar to the **Koiki.persona** file. This file focuses on interactions involving mature or adult themes, which are handled with sensitivity to platform-specific restrictions and guidelines. It contains user-assistant dialogue pairs tailored to NSFW scenarios, ensuring that Koiki’s responses remain appropriate and consistent with her persona while addressing age-restricted content. Like **Koiki.system.nsfw**, this file is used to maintain character integrity in adult-themed conversations, with Companion software verifying age restrictions before activation.
 
-- **Koiki.png** Any PNG allowed by the Discord TOS. This one was created by an AI generator.
+### Koiki.png
 
+The **Koiki.png** file contains a PNG image of Koiki, created by an AI generator to visually represent the character based on the real woman she embodies. This image adheres to Discord's Terms of Service (TOS) and is designed to align with the persona’s cultural and aesthetic characteristics. The image helps to enhance Koiki’s presence in interactions, providing a visual representation that complements her role as a traditional Cherokee woman.
 
-- **Koiki.vulgarity** A list of responses when the user uses vulgarities, one per line and the more responses the better.
+### Koiki.vulgarity
 
+The **Koiki.vulgarity** file is a collection of responses for handling user vulgarities in channels where content should remain friendly and appropriate for all audiences. Each line offers a unique, tactful reply designed to address inappropriate language while promoting a respectful dialogue. For example, one response reads, "Think of your words as arrows. Would you aim them at a friend or a target? Let's choose our targets carefully and aim for hearts, not wounds." The file uses heuristic-based detection to identify vulgar language, ensuring that Koiki maintains a positive and welcoming atmosphere in environments where minors or sensitive content might be present.
 
 - **Koiki.scamurls** A list of responses when the user posts scam/fraud links lsted in the `Companion.scam-urls` file. one per line and the more responses the better.
 
-
+The **Koiki.scanurls** file contains a list of responses for handling scam or fraudulent links detected in the `Companion.scam-urls` file. Each line provides a unique, clear reply to address the presence of such deceptive content. For instance, one response states: "Warning: The URL you have posted is a deceptive illusion, crafted to mislead and ensnare. The system moderators have been alerted, and such fraudulent links are automatically removed from our community. This serves as a formal warning: repeated attempts to share scam content will lead to a permanent ban from this server. Let us protect our space and ensure it remains a haven of trust and integrity for all members." These responses are designed to maintain community safety and integrity by discouraging the sharing of malicious links and ensuring appropriate action is taken.
 
 ### Special files
 
