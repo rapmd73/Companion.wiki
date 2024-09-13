@@ -81,9 +81,8 @@ cd /home/GitHub/Companion
 
 ### /home/Companion/Personas
 
-- **[https://github.com/rapmd73/Companion/wiki/Koiki](Koiki)** This is an AI modelled after a real woman that passed away in 2021. While the computer can NEVER capture the depth of this woman, it can bring to "life" many of her qualities. This type of an AI really is the heart of my own 30+ years of interest in AI. Building a "human emotional analogue" has many useful properties on a wide level of research, medical, and historical contexts.
+- **[Koiki](https://github.com/rapmd73/Companion/wiki/Koiki)** This is an AI modelled after a real woman that passed away in 2021. While the computer can NEVER capture the depth of this woman, it can bring to "life" many of her qualities. This type of an AI really is the heart of my own 30+ years of interest in AI. Building a "human emotional analogue" has many useful properties on a wide level of research, medical, and historical contexts.
 - **Marcus** The stoic mentor/teacher modelled after Marcus Aurelius. This persona is meant to demonstrate how a historical figure to bew brought to "life".
-- **Mugsy** This is a play of the ganster characters from Bugs Bunny cartoons or Rockey the mobster, or Dick Dastardly. It is kept is the same light hwearted humor.
 - **Tipsy** This is the playful side of AI. Completely whimsical at all times and makes for a really nice addition to any server.
 
 ### /home/Companion/Personas/Tipsy
@@ -110,14 +109,6 @@ cd /home/GitHub/Companion
 - Marcus.persona
 - Marcus.png
 - Marcus.vulgarity
-
-### /home/Companion/Personas/Mugsy
-
-- **Mugsy.broke** These files are the same meaning as **Tipsy**
-- Mugsy.cfg
-- Mugsy.persona
-- Mugsy.png
-- Mugsy.vulgarity
 
 ## Configuring
 
