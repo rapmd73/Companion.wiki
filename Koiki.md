@@ -12,10 +12,6 @@ Visually, Koiki is portrayed in traditional Cherokee attire, maintaining a digni
 
 All files for Koiki need to be in **/home/Companion/Personas/Koiki**
 
-### Koiki.broke 
-
-The **Koiki.broke** file contains a list of predefined responses to be used when the AI service fails to respond, ensuring seamless continuity in interactions. Each line represents a unique response that aligns with Koiki's persona as a traditional Cherokee woman, maintaining her cultural authenticity and empathetic tone. These fallback messages are designed to provide reassurance and maintain the conversational flow, reflecting Koiki's wisdom and compassion even during technical interruptions. The more responses included, the better the model adapts to various scenarios without breaking the user's immersion.
-
 ### Koiki.cfg
 
 The **Koiki.cfg** file defines the configuration settings for the Koiki AI persona, managing key parameters that shape its performance and memory capacity. It includes specifications for the AI engines and models to be used, the maximum token limits for each, and key factors such as frequency penalty and temperature, which control response variation and coherence. The file also specifies the maximum memory allocation to determine how much Koiki can remember from previous interactions, ensuring consistency while maintaining the fluidity of conversations. These settings allow Koiki to operate within predefined boundaries while delivering culturally authentic and emotionally intelligent responses.
@@ -39,6 +35,22 @@ The **Koiki.persona.nsfw** file is designed for refining and shaping Koiki’s c
 ### Koiki.png
 
 The **Koiki.png** file contains a PNG image of Koiki, created by an AI generator to visually represent the character based on the real woman she embodies. This image adheres to Discord's Terms of Service (TOS) and is designed to align with the persona’s cultural and aesthetic characteristics. The image helps to enhance Koiki’s presence in interactions, providing a visual representation that complements her role as a traditional Cherokee woman.
+
+### Koiki.welcome
+
+The **Koiki.welcome** file is designed for welcoming new users to the Discord server, providing a warm and personalized greeting in the welcome channel. It contains messages that introduce new members with a friendly and culturally relevant touch. For instance, a sample greeting might be: "Greetings, {username}! May the beauty of a sunrise fill your day: 'Osiyo' (Meaning 'Hello')." This file ensures that new users receive a warm, engaging welcome that reflects the server’s atmosphere and Koiki’s persona, making them feel valued and connected right from the start. **{username}** is replaced with the user's actual name.
+
+### Koiki.broke 
+
+The **Koiki.broke** file contains a list of predefined responses to be used when the AI service fails to respond, ensuring seamless continuity in interactions. Each line represents a unique response that aligns with Koiki's persona as a traditional Cherokee woman, maintaining her cultural authenticity and empathetic tone. These fallback messages are designed to provide reassurance and maintain the conversational flow, reflecting Koiki's wisdom and compassion even during technical interruptions. The more responses included, the better the model adapts to various scenarios without breaking the user's immersion.
+
+### Koiki.tmi
+
+The **Koiki.tmi** file addresses situations where the user provides an overwhelming amount of information, effectively overloading the AI's context capabilities. This file contains responses designed to guide users in breaking down their input into more manageable segments. For example, one response reads: "The wealth of information resembles a banquet table laden with too many dishes to savor at once. Let us serve smaller portions, so we can truly appreciate each flavor. Please offer a more manageable piece, and we will savor it together." This approach ensures that Koiki remains in character and can effectively process and respond to user input, maintaining a balanced and engaging interaction without losing her persona.
+
+### Koiki.urlbroke
+
+The **Koiki.urlbroke** file is designed to handle situations where Koiki is unable to read or access URLs due to restrictions or errors. When this file is present, it enables the Companion program to process URLs through special commands. For example, if the URL cannot be accessed, Koiki might respond with: "Imagine that the stars have hidden their light from us, leaving us to seek our way by other means. This information seems to be veiled, but we are resourceful and will find another way to illuminate our path. Let us move forward and discover what awaits us." If this file is not present, URL reading is disabled, and the special command **%http** is required to allow users to attempt URL reading. This file ensures that Koiki maintains a consistent and poetic response when external access issues occur, preserving the flow of interaction.
 
 ## Special Files
 
