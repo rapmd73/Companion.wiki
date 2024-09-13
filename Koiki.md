@@ -28,7 +28,7 @@ The **Koiki.system.nsfw** file defines the personality and beliefs of the Koiki 
 
 The **Koiki.persona** file is an optional resource used primarily for refining and shaping Koiki’s character through reinforcement learning. It contains a series of user-assistant dialogue pairs designed to fine-tune specific responses and behaviors of the persona. This file helps in reinforcing the authenticity and consistency of Koiki’s interactions by providing examples of how she should respond to various scenarios. Although not always necessary, it is useful for ensuring that the persona remains true to its intended traits and cultural values in a controlled and specific manner.
 
-### Koiki.persona.nsfw**
+### Koiki.persona.nsfw
 
 The **Koiki.persona.nsfw** file is designed for refining and shaping Koiki’s character in not safe for work (NSFW) contexts, similar to the **Koiki.persona** file. This file focuses on interactions involving mature or adult themes, which are handled with sensitivity to platform-specific restrictions and guidelines. It contains user-assistant dialogue pairs tailored to NSFW scenarios, ensuring that Koiki’s responses remain appropriate and consistent with her persona while addressing age-restricted content. Like **Koiki.system.nsfw**, this file is used to maintain character integrity in adult-themed conversations, with Companion software verifying age restrictions before activation.
 
