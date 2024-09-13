@@ -52,10 +52,10 @@ The **Koiki.vulgarity** file is a collection of responses for handling user vulg
 
 The **Koiki.scanurls** file contains a list of responses for handling scam or fraudulent links detected in the `Companion.scam-urls` file. Each line provides a unique, clear reply to address the presence of such deceptive content. For instance, one response states: "Warning: The URL you have posted is a deceptive illusion, crafted to mislead and ensnare. The system moderators have been alerted, and such fraudulent links are automatically removed from our community. This serves as a formal warning: repeated attempts to share scam content will lead to a permanent ban from this server. Let us protect our space and ensure it remains a haven of trust and integrity for all members." These responses are designed to maintain community safety and integrity by discouraging the sharing of malicious links and ensuring appropriate action is taken.
 
-## Special files
+## Channel specific files
 
-These files are unique in that they can operate for specific channels. For the purpose of the examples,
-the channel name **cooking** will be used. Be sure to use the proper chanel for **YOUR** server.
+Channel-specific files are tailored to operate within designated Discord channels, enabling customized interactions based on the channel's unique focus. For example, in the context of the **cooking** channel, these files adjust Koiki's settings, personality, and response behaviors to better align with culinary discussions. Each file is designed to enhance relevance and engagement by catering to the specific needs and themes of the channel. Always ensure that the files you use match the exact channel name in your server to achieve the desired functionality and maintain a personalized experience for users.
+### Koiki.cooking.cfg
 
 ### Koiki.cooking.cfg
 
