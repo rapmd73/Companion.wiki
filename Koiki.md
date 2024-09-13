@@ -10,7 +10,7 @@ Visually, Koiki is portrayed in traditional Cherokee attire, maintaining a digni
 
 ## Files
 
-All files for Koiki need to be in **/home/Companion/Personas/Koiki*
+All files for Koiki need to be in **/home/Companion/Personas/Koiki**
 
 ### Koiki.broke 
 
