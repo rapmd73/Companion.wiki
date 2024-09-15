@@ -202,6 +202,6 @@ The **Koiki.cooking.persona** and **Koiki.cooking.persona.nsfw** files are tailo
 
 Both files help fine-tune Koiki’s personality and behavior to better fit the specific needs of the cooking channel, ensuring that her responses are both engaging and contextually accurate.
 
-### Koiki.cookign.trigger
+### Koiki.cooking.trigger
 
-The **Koiki.cooking.triffer** file is designed to control when Koiki responds in the "cooking" channel by specifying a list of trigger words. When this file is present, Koiki will only engage in conversations if one of the specified words appears in the user input. This approach ensures that Koiki's presence remains relevant and non-intrusive, focusing her responses on specific topics and avoiding unnecessary interruptions. By limiting interactions to defined keywords, this file helps manage the AI’s involvement, providing a moderation-like functionality that keeps the conversation targeted and prevents the AI from becoming overwhelming.
+The **Koiki.cooking.trigger** file is designed to control when Koiki responds in the "cooking" channel by specifying a list of trigger words. When this file is present, Koiki will only engage in conversations if one of the specified words appears in the user input. This approach ensures that Koiki's presence remains relevant and non-intrusive, focusing her responses on specific topics and avoiding unnecessary interruptions. By limiting interactions to defined keywords, this file helps manage the AI’s involvement, providing a moderation-like functionality that keeps the conversation targeted and prevents the AI from becoming overwhelming.
