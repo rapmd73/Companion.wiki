@@ -20,6 +20,7 @@ The **Koiki.cfg** file defines the configuration settings for the Koiki AI perso
 
 ```JSON
 { 
+    "Avatar":"https://rapmd.net/Companion/Koiki.png",
     "Engine":"Ollama,Ollama,Ollama,OpenAI",
     "Model":"llama3.1,adolf2,gemma2,gpt-3.5-turbo",
     "MaxTokens": "123000,32765,8190,16000",
@@ -32,19 +33,19 @@ The **Koiki.cfg** file defines the configuration settings for the Koiki AI perso
 
 #### Parameters
 
-Above is an example of the config file(s) for this persona. Here is a table that explains each item.
+| Item          | Example                                      | Description |
+| :------------ | :------------------------------------------: | :---------- |
+| Engine        | "Ollama,Ollama,Ollama,OpenAI"                | Specifies the AI engines in use, with support for multiple services. In this example, *Ollama* and *OpenAI* are included, but additional engines will be supported in the future. You can list several engines in the order you want to use them for different tasks. Each engine corresponds to the models and configurations specified in the other fields. |
+| Model         | "llama3.1,adolf2,gemma2,gpt-3.5-turbo"       | Defines the AI models to be used with the corresponding engines. Each model aligns with the order of the engines in the `Engine` field. For example, *llama3.1* corresponds to *Ollama* and *gpt-3.5-turbo* corresponds to *OpenAI*. |
+| MaxTokens     | "123000,32765,8190,16000"                    | Specifies the maximum number of tokens for each model. The token limits are listed in order, corresponding to the models in the `Model` field. |
+| FreqPenality  | 0.67                                         | A value between -2.0 and 2.0 to control how often the model repeats words. A positive value reduces repetition, making responses more varied, while a negative value encourages repetition. |
+| Temperature   | 0.31                                         | Sets the randomness of responses, where values closer to 0 produce more focused answers and values closer to 2 produce more creative, random outputs. |
+| DeveloperUID  | 1234567890                                   | A unique identifier for the developer. This can be used to personalize interactions between the bot and the developer, allowing for tailored behavior in responses. |
+| MaxMemory     | 50                                           | Defines how many conversation turns the bot stores for context. In this case, it will remember 50 interactions from both the user and the bot. |
+| Avatar        | "https://imgsrv.com/Koiki.png"               | This is the avatar or picture to represent the AI persona. It is a URL and must be hosted on a public server, according to Discord's rules. |
+| AllowVulgarity| Yes                                          | Enables the bot to use vulgar language in its responses. When this setting is disabled (default: *No*), a heuristic filter is applied to moderate vulgar language. If a vulgar message is detected when vulgarity is not allowed, the message will be deleted. Make sure this setting complies with Discord's **Terms of Service** and restricts vulgarity to appropriate channels or user groups. |
+| AllowBot      | Yes                                          | Allows the bot to respond to other bots. **Not recommended as a global setting**, as it can lead to undesired bot-to-bot conversations. However, it can be useful in specific automation or repeater setups. *Use cautiously, especially on paid services, as it may consume tokens unnecessarily.* |
 
-| Item | Example | Description |
-| :--  | :-: | :-- |
-| Engine| OpenAI |  Specifies the AI engines in use, with support for multiple services. In this example, *Ollama*, *OpenAI*, and *Together.AI* are included, but additional engines will be supported in the future. You can list several engines in the order you want to use them for different tasks. Each engine corresponds to the models and configurations specified in the other fields. |
-| Model | gpt-3.5-turbo | This is the supported model that OpenAI allows. If you use Ollama, GPT4ALL, or similar, it will match your AI engine. |
-| Encoding | cl100k_base | This is the encoding the model uses. Non OpenAI models will most likely need this over Model for proper token counting. |
-| FreqPenality | 2 | You can pick a number between -2.0 and 2.0 when you use the OpenAI API. If you choose a positive number, it means the system will penalize repeating the same words too often. This helps make the responses more varied and avoids repeating the same lines over and over again. |
-| Temperature | 1 |Choose a sampling temperature between 0 and 2. If you go for a higher number like 0.8, the output will be more random. But if you pick a lower number like 0.2, the output will be more focused and predictable. |
-| DeveloperUID | 123456789 | The developer, YOU. This is just a cutezy way for the bot to know if you that it is talking to. This can be used to add warmness and other mofifiers to behavior and responses. Its really a steping stone to developing "relation" between the bot and human |
-| MaxMemory | 50 | The number of previous user AND bot references to save in a file. Using the example, this will cause the bot to store 50 user AND 50 bot responses to disk for EACH user it interacts with. |
-| AlowVulgarity | Yes | This tells the bot to allow vulgarity. Be sure any area that allows this is appropriately protected according to the TOS. |
-| AllowBot | Yes | This tell the bot that it will respond to other bots. **Not recomentded as a global setting**, but can be very useful in repeater situations. *Use with care on paid services*. |
 
 ### Koiki.system
 
