@@ -82,33 +82,10 @@ cd /home/GitHub/Companion
 ### /home/Companion/Personas
 
 - **[Koiki](https://github.com/rapmd73/Companion/wiki/Koiki)** This is an AI modelled after a real woman that passed away in 2021. While the computer can NEVER capture the depth of this woman, it can bring to "life" many of her qualities. This type of an AI really is the heart of my own 30+ years of interest in AI. Building a "human emotional analogue" has many useful properties on a wide level of research, medical, and historical contexts.
-- **Marcus** The stoic mentor/teacher modelled after Marcus Aurelius. This persona is meant to demonstrate how a historical figure to bew brought to "life".
+- **Aurelius** The stoic mentor/teacher modelled after Marcus Aurelius. This persona is meant to demonstrate how a historical figure to be brought to "life".
 - **Tipsy** This is the playful side of AI. Completely whimsical at all times and makes for a really nice addition to any server.
 
-### /home/Companion/Personas/Tipsy
-
-- **Tipsy.broke** A list on responses where one will be given to the user is the OpenAI API doesn't respond. The more the better and one response per line. Responses should be in-line with the persona you are creating.
-- **Tipsy.cfg** Configuration settings, like how much to remember, for this persona.
-- **Tipsy.persona** The actual persona of the character you are creating. Consists os a system role that define the personality amd multiple user/assissant line the refine/shape the persona with mock questions/responses.
-- **Tipsy.persona.nsfw** The NSFW version of the persona. It is only loaded if the channel is age restricted.
-- **Tipsy.png** Any PNG allowed by the Discord TOS. This one was created by an AI generator.
-- **Tipsy.vulgarity** A list of responses when the user uses vulgarities, one per line and the more responses the better.
-
-### /home/Companion/Personas/Overmind
-
-- **Overmind.broke** These files are the same meaning as **Tipsy**
-- Overmind.cfg
-- Overmind.persona
-- Overmind.png
-- Overmind.vulgarity
-
-### /home/Companion/Personas/Marcus
-
-- **Marcus.broke** These files are the same meaning as **Tipsy**
-- Marcus.cfg
-- Marcus.persona
-- Marcus.png
-- Marcus.vulgarity
+All models follow the same basic file layout.
 
 ## Configuring
 
