@@ -125,21 +125,21 @@ Creating an AI persona involves a multifaceted approach that combines careful pl
 
 ### Companion configuration
 
-The **Companion.cfg** file is used to configure the behavior of Companion. It contains settings that define
-default behavior and assign personas to specific channels within a Discord server.
+The `Companion.cfg` file is crucial for configuring the behavior of the Companion system, offering detailed customization for AI interactions within a Discord server. This file includes settings that define default behavior, assign specific personas to various channels, and manage server interactions.
 
-Default Persona: The "Default" parameter specifies the default persona to be used when a message is received
-from a channel that is not explicitly defined in the "Channels" section. This ensures consistent behavior
-across channels if no specific persona is assigned.
+- **Default Persona**: The `"Default"` parameter specifies the AI persona responsible for managing any situation or message received from a channel that is not explicitly assigned to another persona in the `"Channels"` section. This ensures that there is a consistent and predictable response style across channels when no specific persona is designated.
 
-Channel Assignments: The "Channels" section maps each channel name to its corresponding persona. This allows
-for tailored interactions based on the context of the conversation within each channel. For example,
-channels dedicated to specific topics or themes can have personas assigned to match those themes, enhancing
-engagement and immersion for users.
+- **Welcome Persona**: The `"Welcome"` element defines the AI persona that will greet users upon their arrival in the server. This persona is responsible for creating a welcoming atmosphere, ensuring that new users receive a friendly and engaging introduction to the community.
 
-**Important**: The default persona is used for **moderation** only. Personas will chat with users *ONLY* if
-they are explicitly listed with a channel. AI chatting can become annoying very quickly with constant
-responsing that may not be wanted or solicited.
+- **Moderation Channel**: The `"Moderation"` element designates the channel used for communication between the program and server moderators. This channel is crucial for managing moderation tasks and coordinating with human moderators to maintain order and address any issues that arise.
+
+- **Channel Assignments**: The `"Channels"` section maps each channel name to its corresponding AI persona. This customization allows for tailored interactions based on the specific context or theme of each channel. For example, a channel dedicated to a particular topic might have a persona assigned to match that theme, enhancing the relevance and immersion of user interactions.
+
+- **Interaction Control**: The default persona is used for overarching management and moderation, while personas will only engage with users in channels where they are explicitly listed. This prevents excessive or unsolicited responses from the AI, helping to maintain a focused and relevant interaction experience.
+
+By configuring the `Companion.cfg` file effectively, you ensure that each channel and interaction is managed by the appropriate persona, enhancing user engagement and maintaining control over the frequency and context of AI responses.
+
+#### Example
 
 ```JSON
 {
