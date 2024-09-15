@@ -36,7 +36,7 @@ Above is an example of the config file(s) for this persona. Here is a table that
 
 | Item | Example | Description |
 | :--  | :-: | :-- |
-| Engine| OpenAI | Currently *OpenAI* and *Ollama* are the only engines supported. More to come. |
+| Engine| OpenAI |  Specifies the AI engines in use, with support for multiple services. In this example, *Ollama*, *OpenAI*, and *Together.AI* are included, but additional engines will be supported in the future. You can list several engines in the order you want to use them for different tasks. Each engine corresponds to the models and configurations specified in the other fields. |
 | Model | gpt-3.5-turbo | This is the supported model that OpenAI allows. If you use Ollama, GPT4ALL, or similar, it will match your AI engine. |
 | Encoding | cl100k_base | This is the encoding the model uses. Non OpenAI models will most likely need this over Model for proper token counting. |
 | FreqPenality | 2 | You can pick a number between -2.0 and 2.0 when you use the OpenAI API. If you choose a positive number, it means the system will penalize repeating the same words too often. This helps make the responses more varied and avoids repeating the same lines over and over again. |
