@@ -155,6 +155,17 @@ By configuring the `Companion.cfg` file effectively, you ensure that each channe
 }
 ```
 
+## Logging
+
+This software logs **all**, including other bots, interactions on the server in the logging folder (**/home/Companion/Logs**) by channel. While this may be disturbing to many, Discord, OpenAI, Ollama, and many other services have requirements
+that must be fulfilled for any given legal jurisdiction. The Discord bot *Clyde* is an example of how bad AI
+can go down the wrong path. These logs serve to ensure that any public server can quickly address and
+correct any errors caused by any AI engine or model as quickly as possible. It is important to remember that
+this software does/will have *automated* moderation abilities. Such measures must be carefully monitored.
+The only difference between this bot and any other moderation bot available for Discord is that I have
+deliberately and publicly made this information openly known. Additionally, direct messages that do not
+involve the bot cannot be monitored by this software.
+
 ## Reboot startup
 
 For Companion to auto start after a reboot, the following line needs to be added to your crontab. **It is absolutely critical that you are root user or run crontab with sudo privileges. Companion must be in the crontab root level to work correctly**.
