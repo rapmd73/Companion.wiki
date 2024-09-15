@@ -17,8 +17,8 @@ suit your server's unique vibe without ever missing a beat.
 
 ## Requirements
 
-This software requires a VPS with with a minimum of 1 core (2 cores is heavily recomended), 1 gig of RAM (4
-recomended), 2 gigs of swap, 40 gigs of SSD storage. This software was developed for the intention of using
+This software requires a VPS with with a minimum of 1 core (2 cores is heavily recommended), 1 gig of RAM (4
+recommended), 2 gigs of swap, 40 gigs of SSD storage. This software was developed for the intention of using
 a VPS to its fullest extent. If you wish to use a virtual environment, please consult your VPS
 documentation. 
 
@@ -67,9 +67,9 @@ cd /home/GitHub/Companion
 - **Companion** Main program
 - **Companion.cfg** JSON file of the channel name (text only) and the persona for that channel. Each channel can have its own persona or can share a persona.
 - **Companion.tokens** This file doesn't exist until YOU create it. **JSON** format. Please see below for file layout.
-- **Companion.autofilter** Not neccessarily vulgarity, but text that should be automatically remove. Example: URL shorteners.
+- **Companion.autofilter** Not necessarily vulgarity, but text that should be automatically remove. Example: URL shorteners.
 - **Companion.scam-urls** This is an example file for domains that are scams/frauds/malicious.
-- **install** The inataller that create the /home/Companion folder
+- **install** The installer that create the /home/Companion folder
 - **requirements.txt** The pip3 requirements that will load the neccessry packages.
 - **README.md** This file.
 - **CODE_OF_CONDUCT.md** GitHub required files.
