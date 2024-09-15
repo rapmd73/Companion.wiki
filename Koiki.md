@@ -16,6 +16,36 @@ All files for Koiki need to be in **/home/Companion/Personas/Koiki**
 
 The **Koiki.cfg** file defines the configuration settings for the Koiki AI persona, managing key parameters that shape its performance and memory capacity. It includes specifications for the AI engines and models to be used, the maximum token limits for each, and key factors such as frequency penalty and temperature, which control response variation and coherence. The file also specifies the maximum memory allocation to determine how much Koiki can remember from previous interactions, ensuring consistency while maintaining the fluidity of conversations. These settings allow Koiki to operate within predefined boundaries while delivering culturally authentic and emotionally intelligent responses.
 
+#### Example
+
+```JSON
+{ 
+    "Engine":"Ollama,Ollama,Ollama,OpenAI",
+    "Model":"llama3.1,adolf2,gemma2,gpt-3.5-turbo",
+    "MaxTokens": "123000,32765,8190,16000",
+    "FreqPenality":0.67,
+    "Temperature":0.31,
+    "DeveloperUID":1234567890, 
+    "MaxMemory":50 
+}
+```
+
+#### Parameters
+
+Above is an example of the config file(s) for this persona. Here is a table that explains each item.
+
+| Item | Example | Description |
+| :--  | :-: | :-- |
+| Engine| OpenAI | Currently *OpenAI* and *Ollama* are the only engines supported. More to come. |
+| Model | gpt-3.5-turbo | This is the supported model that OpenAI allows. If you use Ollama, GPT4ALL, or similar, it will match your AI engine. |
+| Encoding | cl100k_base | This is the encoding the model uses. Non OpenAI models will most likely need this over Model for proper token counting. |
+| FreqPenality | 2 | You can pick a number between -2.0 and 2.0 when you use the OpenAI API. If you choose a positive number, it means the system will penalize repeating the same words too often. This helps make the responses more varied and avoids repeating the same lines over and over again. |
+| Temperature | 1 |Choose a sampling temperature between 0 and 2. If you go for a higher number like 0.8, the output will be more random. But if you pick a lower number like 0.2, the output will be more focused and predictable. |
+| DeveloperUID | 123456789 | The developer, YOU. This is just a cutezy way for the bot to know if you that it is talking to. This can be used to add warmness and other mofifiers to behavior and responses. Its really a steping stone to developing "relation" between the bot and human |
+| MaxMemory | 50 | The number of previous user AND bot references to save in a file. Using the example, this will cause the bot to store 50 user AND 50 bot responses to disk for EACH user it interacts with. |
+| AlowVulgarity | Yes | This tells the bot to allow vulgarity. Be sure any area that allows this is appropriately protected according to the TOS. |
+| AllowBot | Yes | This tell the bot that it will respond to other bots. **Not recomentded as a global setting**, but can be very useful in repeater situations. *Use with care on paid services*. |
+
 ### Koiki.system
 
 The **Koiki.system** file defines the core personality and beliefs of the Koiki AI model, specifically tailored for safe-for-work (SFW) interactions. It serves as an organized alternative to embedding a system role within the Persona file, allowing for more complex and manageable structuring of Koiki's character. This flat text file outlines Koiki’s foundational traits, ensuring her responses consistently reflect her identity as a traditional Cherokee woman, with adherence to cultural values and beliefs. By using this file, developers can efficiently manage Koiki's persona without cluttering the primary configuration, ensuring clarity and ease of modification.
