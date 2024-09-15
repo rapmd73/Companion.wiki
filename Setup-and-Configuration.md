@@ -143,15 +143,14 @@ By configuring the `Companion.cfg` file effectively, you ensure that each channe
 
 ```JSON
 {
-    "Default":"Overmind",
-    "Welcome":"Tipsy",
+    "Default":"Koiki",
+    "Welcome":"Koiki",
     "Moderation":"negotiators",
     "Channels":
     {
-        "tipsys-room":"Tipsy",
-        "mugsys-place":"Mugsy",
-        "stoicism":"Marcus",
-        "testing":"Overmind"
+        "koiki":"Koiki",
+        "rabbit-patch":"Tipsy",
+        "stoicism":"Aurelius"
     }
 }
 ```
