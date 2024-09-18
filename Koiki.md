@@ -174,6 +174,10 @@ If moderators review the report and find it convincing due to the altered conver
 
 This file ensures that Koiki is prepared to handle and explain such situations, maintaining clarity and protecting users from manipulation related to age verification policies.
 
+### Koiki.yttags and Koiki.noyttags
+
+The **Koiki.yttags** file is designed to handle YouTube video interactions by reading the tags associated with a particular video. When Koiki detects relevant tags, this file facilitates a customized response based on the content, helping guide conversations and provide context in line with the tags found. On the other hand, the **Koiki.noyttags** file activates when no tags are detected, prompting Koiki to offer a response that acknowledges the lack of tag data, while still maintaining the conversation flow. These files enable Koiki to engage more meaningfully with media content, adapting responses based on the availability of video metadata.
+
 ## Channel specific files
 
 Channel-specific files are tailored to operate within designated Discord channels, enabling customized interactions based on the channel's unique focus. For example, in the context of the **cooking** channel, these files adjust Koiki's settings, personality, and response behaviors to better align with culinary discussions. Each file is designed to enhance relevance and engagement by catering to the specific needs and themes of the channel. Always ensure that the files you use match the exact channel name in your server to achieve the desired functionality and maintain a personalized experience for users.
