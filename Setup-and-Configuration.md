@@ -101,11 +101,12 @@ Companion now uses JSON for the tokens file. Below is an example:
 {
     "Discord":"11111111111111111111.2222222222222222222222",
     "OpenAI":"12-1234567890",
-    "TogetherAI":"111111111222222233333334444444444"
+    "TogetherAI":"111111111222222233333334444444444",
+    "YouTube":"11111222223333344444"
 }
 ```
 
-The **Discord** item is **REQUIRED**. OpenAI and TogetherAI are only required if you use that service.
+The **Discord** item is **REQUIRED**. OpenAI and TogetherAI are only required if you use that service. YouTube is required if you want to use that service for specific features.
 
 ### Logging
 
