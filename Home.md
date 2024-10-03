@@ -67,7 +67,7 @@ One of the significant challenges is ensuring that the AI can accurately reflect
 
 ### Emotional and Ethical Complexities
 
-The AI is designed to handle a wide range of emotional and ethical scenarios, from providing grief support to moderating conversations in a culturally sensitive manner. This introduces technical challenges in developing systems that can accurately interpret and respond to nuanced emotional cues, while also adhering to ethical guidelines that prevent the AI from overstepping boundaries or causing harm.
+The AI is designed to handle a wide range of emotional and ethical scenarios, from providing grief support to moderating conversations in a culturally sensitive manner. This introduces technical challenges in developing systems that can accurately interpret and respond to nuanced emotional cues, while also adhering to ethical guidelines to prevent the AI from overstepping boundaries or causing harm. To ensure compliance, the AI operates under a meticulously crafted system role that governs its interactions, constantly being tested, evaluated, and updated as necessary. This role is designed to reflect ethical standards, such as respecting emotional boundaries, maintaining cultural sensitivity, and avoiding harmful behavior, with ongoing adjustments based on real-world performance and user feedback.
 
 ### Contextual Awareness and Adaptability
 
