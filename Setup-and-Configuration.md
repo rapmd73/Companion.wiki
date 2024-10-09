@@ -89,9 +89,9 @@ All models follow the same basic file layout.
 
 ## Configuring
 
-Configuring Companion is technically easy. Lets start with the tokens (API keys) then the personas. These
-are what define the personalities of your bot. Each channel can have its own personality. We will use Tipsy
-as the blueprint for this demonstration. Each persona has its own folder to keep things easily organized.
+Configuring Companion is a straightforward process. We’ll begin by setting up the tokens (API keys), followed by configuring the personas that define the personalities of your bot. Each channel can be assigned its own unique personality, allowing for tailored interactions.
+
+For this demonstration, we’ll use Tipsy as our blueprint persona. Every persona is stored in its own folder, ensuring that the setup remains organized and easy to manage.
 
 ### Tokens
 
@@ -106,7 +106,7 @@ Companion now uses JSON for the tokens file. Below is an example:
 }
 ```
 
-The **Discord** item is **REQUIRED**. OpenAI and TogetherAI are only required if you use that service. YouTube is required if you want to use that service for specific features.
+The **Discord** item is **REQUIRED**. Any other services integrated via an API, including **OpenAI**, **TogetherAI**, **Cohere**, and **YouTube**, must also be listed here if you intend to use them for specific features. This requirement applies to any future services that may be added as well.
 
 ### Logging
 
