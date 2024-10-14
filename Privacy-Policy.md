@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** May 1, 2024
+**Effective Date:** June 1, 2024
 
 Thank you for using the Companion Discord AI chat and moderation bot (“Bot”). This Privacy Policy outlines how user data is handled when interacting with the Bot. By using the Bot, you agree to the collection and handling of your data as described below, under the standards and policies set by **Discord**.
 
