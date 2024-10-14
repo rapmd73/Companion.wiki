@@ -1,60 +1,39 @@
-# Terms of Service
+# Terms of Service (ToS) for Companion
 
-**Effective Date:** June 1, 2024
-
-Welcome to the Companion Discord AI chat and moderation bot (“Bot”). By accessing or using the Bot, you agree to comply with and be bound by the following Terms of Service (“Terms”). If you do not agree with these Terms, please do not use the Bot.
+**Effective Date: June 1, 2024**
 
 ## 1. Acceptance of Terms
 
-By using the Bot, you acknowledge that you have read, understood, and agree to these Terms and any policies referenced herein. You also agree to comply with all applicable laws and Discord's Terms of Service.
+By accessing or using Companion (the "Bot"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, you must not use the Bot.
 
 ## 2. User Registration
 
-To use the Bot, you must have a valid Discord account and have completed the Discord registration process. By using the Bot, you represent that you are at least 13 years old (or the applicable minimum age in your jurisdiction) and have the legal capacity to enter into these Terms.
+To use Companion, you must have a valid Discord account and have completed the Discord registration process. By using the Bot, you represent that you are at least 13 years old (or the applicable minimum age in your jurisdiction) and have the legal capacity to enter into these Terms. If you are under 13, you must obtain parental consent before using the Bot. Users must comply with Discord's zero-tolerance policy regarding age restrictions.
 
-## 3. Public Server Environment
+## 3. Data Usage and Sharing
 
-The Bot operates in a **public server environment**. All interactions with the Bot are visible to other users, and there is **no expectation of privacy**. You are solely responsible for the content you share while using the Bot.
+By using Companion, you acknowledge that all interactions are logged and shared with third-party AI service providers, including but not limited to OpenAI, Cohere, and TogetherAI. Data may also be shared with any server that is part of the Bot's functionality, including moderation services that verify content for compliance with community standards (e.g., checking for nudity, inappropriate language, spam, etc.). Data is retained indefinitely in accordance with Discord's policies. You consent to this data usage as part of your use of the Bot.
 
-## 4. User Responsibilities
+## 4. User Rights and Data Access
 
-You agree to:
+Access to your data is managed through Discord. You may request information regarding your data through the Discord platform, and any requests for data deletion or modification must comply with Discord's policies and processes.
 
-- Use the Bot in accordance with Discord's community standards and policies.
-- Not engage in any behavior that is abusive, harassing, or otherwise objectionable.
-- Not share any personal or sensitive information while using the Bot.
-- Be respectful of other users and their interactions with the Bot.
+## 5. User Conduct
 
-## 5. Data Usage and Sharing
+You agree to use Companion in a manner that is consistent with applicable laws and regulations and in accordance with Discord's Terms of Service. You are solely responsible for the content you share while using the Bot and for any consequences arising from your actions.
 
-By using the Bot, you acknowledge that all interactions are logged and shared with third-party AI service providers, including but not limited to:
+## 6. Limitation of Liability
 
-- OpenAI
-- Cohere
-- TogetherAI
+To the fullest extent permitted by law, the owner of Companion shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of data, arising out of or related to your use of the Bot or any third-party services. You acknowledge that AI services may be prone to errors, and any issues arising from the AI's functionality are beyond the control of the Bot or its owner.
 
-These interactions are necessary for the Bot's functionality. You consent to this data usage as part of your use of the Bot.
+## 7. Modifications to the Terms
 
-## 6. Limitations of Liability
+The Companion Terms of Service may be updated from time to time. Users will be notified of changes through the GitHub repository where the Bot is hosted. Your continued use of the Bot after any modifications will constitute your acceptance of the updated Terms.
 
-The Bot is provided on an "as-is" and "as-available" basis. The Bot’s owner, Discord, and any third-party service providers shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages arising from your use of the Bot or inability to access the Bot.
+## 8. Governing Law
 
-## 7. Indemnification
+These Terms shall be governed by and construed in accordance with the laws of the jurisdiction where the owner of Companion resides, without regard to its conflict of law provisions. Users are responsible for complying with local laws regarding their use of the Bot.
 
-You agree to indemnify, defend, and hold harmless the Bot’s owner, Discord, and any associated third-party service providers from any claims, liabilities, damages, losses, costs, or expenses (including reasonable attorneys' fees) arising out of your use of the Bot, violation of these Terms, or violation of any rights of another party.
+## 9. Contact Information
 
-## 8. Termination
-
-The Bot's owner reserves the right to suspend or terminate your access to the Bot at any time, without notice, for conduct that violates these Terms or is otherwise harmful to other users or the Bot.
-
-## 9. Changes to Terms
-
-The Bot's owner may modify these Terms at any time. Any changes will be communicated within the Bot or the public server(s) where the Bot operates. Continued use of the Bot following such changes indicates your acceptance of the updated Terms.
-
-## 10. Governing Law
-
-These Terms shall be governed by and construed in accordance with the laws of the jurisdiction where the Bot's owner resides, without regard to its conflict of law provisions.
-
-## 11. Contact Information
-
-For any questions or concerns regarding these Terms, please contact the owner of the server hosting the Bot or refer to Discord’s support channels for assistance.
+For any questions or concerns regarding these Terms, please contact the owner of Companion through the appropriate channels on Discord or GitHub.
