@@ -8,7 +8,7 @@ By accessing or using Companion (the "Bot"), you agree to be bound by these Term
 
 ## 2. User Registration
 
-To use Companion, you must have a valid Discord account and have completed the Discord registration process. By using the Bot, you represent that you are at least 13 years old (or the applicable minimum age in your jurisdiction) and have the legal capacity to enter into these Terms. If you are under 13, you must obtain parental consent before using the Bot. Users must comply with Discord's zero-tolerance policy regarding age restrictions.
+To use Companion, you must have a valid Discord account and have completed the Discord registration process. **You must be at least 13 years old to use the Bot, and there are no exceptions to this rule.** Accounts found to violate this age restriction will be permanently banned by Discord. By using the Bot, you represent that you are at least 13 years old and have the legal capacity to enter into these Terms.
 
 ## 3. Data Usage and Sharing
 
@@ -20,7 +20,7 @@ Access to your data is managed through Discord. You may request information rega
 
 ## 5. User Conduct
 
-You agree to use Companion in a manner that is consistent with applicable laws and regulations and in accordance with Discord's Terms of Service. You are solely responsible for the content you share while using the Bot and for any consequences arising from your actions.
+You agree to use Companion in a manner that is consistent with applicable laws and regulations and in accordance with Discord's Terms of Service. You are solely responsible for the content you share while using the Bot and for any consequences arising from your actions. **You are prohibited from using the Bot if you are under 13 years of age, and doing so may result in a permanent ban from Discord.**
 
 ## 6. Limitation of Liability
 
