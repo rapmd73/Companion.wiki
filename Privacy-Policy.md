@@ -4,21 +4,21 @@
 
 Thank you for using the Companion Discord AI chat and moderation bot (“Bot”). This Privacy Policy outlines how user data is handled when interacting with the Bot. By using the Bot, you agree to the collection and handling of your data as described below, in accordance with **Discord** policies.
 
-## No Expectation of Privacy
+## 1. No Expectation of Privacy
 
 By using this Bot, **you acknowledge that the server it operates on is public**. All interactions occur in a public environment and are visible to other users. There is **absolutely no expectation of privacy** while using the Bot. All messages, commands, and interactions are considered public and may be **logged** as necessary.
 
-## Data Controller
+## 2. Data Controller
 
 The Bot is **not independent of Discord** and operates solely within the Discord platform. As such, the **primary data controller** for any user interactions and data processing is **Discord**. By using the Bot, you agree to Discord’s data policies, which govern the handling of user data.
 
 - Discord’s privacy policy can be reviewed [here](https://discord.com/privacy).
 
-## User Registration
+## 3. User Registration
 
 All users of the Bot **must go through the Discord registration process**. This registration is necessary to use the Bot, and it ensures that all interactions adhere to Discord’s community standards and privacy guidelines.
 
-## Age Requirement
+## 4. Age Requirement
 
 Companion is intended for users who are at least 13 years old. **No one under the age of 13 is permitted to use the Bot, and there are no exceptions to this rule.** Any accounts found to violate this age restriction will be permanently banned by Discord. By using Companion, you affirm that you are at least 13 years old and have the legal capacity to enter into this agreement.
 
@@ -26,7 +26,7 @@ Companion is intended for users who are at least 13 years old. **No one under th
 
 The Bot **does not collect or store any additional personal data** beyond what is processed through Discord. All interactions with the Bot (including commands, messages, and other data shared) are logged in line with **Discord’s policies** and may be subject to moderation or legal requirements.
 
-## Data Usage and Sharing
+## 5. Data Usage and Sharing
 
 All data collected by the Bot is used strictly for:
 
@@ -43,15 +43,15 @@ All data collected by the Bot is used strictly for:
 
 By using the Bot, you **explicitly consent** to the sharing of your interactions with these third-party providers. **Discord**, as the primary platform, also holds responsibility for user data and its processing.
 
-## Public Server Environment
+## 6. Public Server Environment
 
 This Bot is used solely on **moderated public servers**. All interactions are governed by **Discord’s community standards**, and users should be aware that all communications are **publicly accessible**. There is **no guarantee** of privacy for any content shared with the Bot.
 
-## Data Retention
+## 7. Data Retention
 
 The Bot retains logs and interaction data in accordance with Discord’s policies and as necessary for the Bot’s functionality. These logs may also be retained for **moderation and auditing purposes**. Any data stored is subject to **Discord’s retention policies**.
 
-## Security
+## 8. Security
 
 While the Bot takes reasonable precautions to secure data within its control, users should understand that all interactions occur on a **public server**, and there is no absolute guarantee of security. Users should be mindful of the content they share publicly.
 
@@ -61,10 +61,10 @@ Since the Bot operates under **Discord’s consent standards**, any requests for
 
 Users may exercise their rights to access, delete, or modify data by following Discord’s processes, as described in Discord’s privacy policy.
 
-## Changes to this Privacy Policy
+## 10. Changes to this Privacy Policy
 
 This Privacy Policy may be updated periodically. Any changes will be announced within the public server(s) where the Bot operates. Continued use of the Bot after such changes will indicate your acceptance of the updated Privacy Policy.
 
-## Contact Information
+## 11. Contact Information
 
 For any inquiries regarding this Privacy Policy, please contact the owner of the server hosting the Bot or refer to Discord’s support channels for any data-related issues.
