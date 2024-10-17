@@ -10,6 +10,12 @@ In addition to its persona-building features, Companion functions as a dependabl
 
 If you find this software useful, please give it a star and consider [sponsoring](https://github.com/sponsors/rapmd73) its ongoing development and enhancement. You're also invited to join the [support server](https://discord.com/invite/8jFFQMgV8Z) to connect with the community and receive assistance.
 
+## Special Notice
+
+I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through Koiki, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
+
+With Cohere's backing, I’m eager to continue exploring the possibilities of emotional intelligence in AI, working towards building a companion that resonates with the richness of human experience. I sincerely appreciate the trust and resources they’ve provided, and I’m excited about how this grant will help advance my research in creating AI that comprehends and reflects the subtleties of human emotion.
+
 ## Videos
 
 Yes... We have videos! Please click on the link below:
