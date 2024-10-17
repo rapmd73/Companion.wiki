@@ -12,7 +12,7 @@ If you find this software useful, please give it a star and consider [sponsoring
 
 ## Special Notice
 
-I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through Koiki, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
+I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through [Koiki](https://github.com/rapmd73/Companion/wiki/Koiki) and my other AI personas, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
 
 With Cohere's backing, I’m eager to continue exploring the possibilities of emotional intelligence in AI, working towards building a companion that resonates with the richness of human experience. I sincerely appreciate the trust and resources they’ve provided, and I’m excited about how this grant will help advance my research in creating AI that comprehends and reflects the subtleties of human emotion.
 
