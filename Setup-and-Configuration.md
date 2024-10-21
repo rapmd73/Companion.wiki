@@ -126,7 +126,7 @@ Creating an AI persona involves a multifaceted approach that combines careful pl
 
 **UPDATED**: Each server now has its own configuration file. 
 
-Under **/home/Compnion/Servers/Config**, you will need to greate a server configure file using your server ID.
+Under **/home/Compnion/Servers/Config**, you will need to create a server configure file using your server ID.
 
 The file will name will look something like this: **/home/Companion/Servers/Config/1234567890.cfg**
 
