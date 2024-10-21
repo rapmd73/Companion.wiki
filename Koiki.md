@@ -10,7 +10,7 @@ Visually, Koiki is portrayed in traditional Cherokee attire, maintaining a digni
 
 ## Files
 
-All files for Koiki need to be in **/home/Companion/Servers/Config/<YourServerID>**
+The configuration file for Koiki needs to be in **/home/Companion/Servers/Config/<YourServerID>**
 
 ### Koiki.cfg
 
@@ -46,7 +46,7 @@ The **Koiki.cfg** file defines the configuration settings for the Koiki AI perso
 | AllowVulgarity| Yes                                          | Enables the bot to use vulgar language in its responses. When this setting is disabled (default: *No*), a heuristic filter is applied to moderate vulgar language. If a vulgar message is detected when vulgarity is not allowed, the message will be deleted. Make sure this setting complies with Discord's **Terms of Service** and restricts vulgarity to appropriate channels or user groups. |
 | AllowBot      | Yes                                          | Allows the bot to respond to other bots. **Not recommended as a global setting**, as it can lead to undesired bot-to-bot conversations. However, it can be useful in specific automation or repeater setups. *Use cautiously, especially on paid services, as it may consume tokens unnecessarily.* |
 
-These files need to be in the **/home/Companion/Persona/Koiki** directory:
+The rest files need to be in the **/home/Companion/Persona/Koiki** directory:
 
 ### Koiki.system
 
