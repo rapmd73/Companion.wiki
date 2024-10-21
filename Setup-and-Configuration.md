@@ -65,7 +65,6 @@ cd /home/GitHub/Companion
 
 - **Personas** This is where the various personas (personalities) are kept.
 - **Companion** Main program
-- **Companion.cfg** JSON file of the channel name (text only) and the persona for that channel. Each channel can have its own persona or can share a persona.
 - **Companion.tokens** This file doesn't exist until YOU create it. **JSON** format. Please see below for file layout.
 - **Companion.autofilter** Not necessarily vulgarity, but text that should be automatically remove. Example: URL shorteners.
 - **Companion.scam-urls** This is an example file for domains that are scams/frauds/malicious.
@@ -95,18 +94,17 @@ For this demonstration, we’ll use Tipsy as our blueprint persona. Every person
 
 ### Tokens
 
-Companion now uses JSON for the tokens file. Below is an example:
+Companion uses JSON for the tokens file. Below is an example:
 
 ```JSON
 {
     "Discord":"11111111111111111111.2222222222222222222222",
-    "OpenAI":"12-1234567890",
-    "TogetherAI":"111111111222222233333334444444444",
-    "YouTube":"11111222223333344444"
 }
 ```
 
-The **Discord** item is **REQUIRED**. Any other services integrated via an API, including **OpenAI**, **TogetherAI**, **Cohere**, and **YouTube**, must also be listed here if you intend to use them for specific features. This requirement applies to any future services that may be added as well.
+The **Discord** item is **REQUIRED**. Nothing else goes here now.
+
+**UPDATED**: Any other services integrated via an API, including **OpenAI**, **TogetherAI**, **Cohere**, and **YouTube**, must be listed in a special server config file (see below) if you intend to use them for specific features. This requirement applies to any future services that may be added as well.
 
 ### Logging
 
@@ -126,7 +124,15 @@ Creating an AI persona involves a multifaceted approach that combines careful pl
 
 ### Companion configuration
 
-The `Companion.cfg` file is crucial for configuring the behavior of the Companion system, offering detailed customization for AI interactions within a Discord server. This file includes settings that define default behavior, assign specific personas to various channels, and manage server interactions.
+**UPDATED**: Each server now has its own configuration file. 
+
+Under **/home/Compnion/Servers/Config**, you will need to greate a server configure file using your server ID.
+
+The file will name will look something like this: **/home/Companion/Servers/Config/1234567890.cfg**
+
+Be sure to follow [https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID](this article) to get your server ID.
+
+The configuration file is crucial for configuring the behavior of the Companion system, offering detailed customization for AI interactions within a Discord server. This file includes settings that define default behavior, assign specific personas to various channels, and manage server interactions.
 
 - **Default Persona**: The `"Default"` parameter specifies the AI persona responsible for managing any situation or message received from a channel that is not explicitly assigned to another persona in the `"Channels"` section. This ensures that there is a consistent and predictable response style across channels when no specific persona is designated.
 
@@ -136,9 +142,11 @@ The `Companion.cfg` file is crucial for configuring the behavior of the Companio
 
 - **Channel Assignments**: The `"Channels"` section maps each channel name to its corresponding AI persona. This customization allows for tailored interactions based on the specific context or theme of each channel. For example, a channel dedicated to a particular topic might have a persona assigned to match that theme, enhancing the relevance and immersion of user interactions.
 
+- **MaxMemory**: This represents the number of days a memory file for an user is kept. If the user doesn't continue the conversation before this expiration, the memory is erased. This is need to conserve drive space on the hosting server.
+
 - **Interaction Control**: The default persona is used for overarching management and moderation, while personas will only engage with users in channels where they are explicitly listed. This prevents excessive or unsolicited responses from the AI, helping to maintain a focused and relevant interaction experience.
 
-By configuring the `Companion.cfg` file effectively, you ensure that each channel and interaction is managed by the appropriate persona, enhancing user engagement and maintaining control over the frequency and context of AI responses.
+By configuring the configuration file effectively, you ensure that each channel and interaction is managed by the appropriate persona, enhancing user engagement and maintaining control over the frequency and context of AI responses.
 
 #### Example
 
@@ -153,6 +161,20 @@ By configuring the `Companion.cfg` file effectively, you ensure that each channe
         "rabbit-patch":"Tipsy",
         "stoicism":"Aurelius"
     }
+}
+```
+
+Tokens for a given server now go in their own file as well.
+
+Under **/home/Compnion/Servers/Config**, you will need to create a server token file using your server ID.
+
+The file will name will look something like this: **/home/Companion/Servers/Config/1234567890.tokens**
+
+```JSON
+{
+    "OpenAI":"12-1234567890",
+    "TogetherAI":"111111111222222233333334444444444",
+    "YouTube":"11111222223333344444"
 }
 ```
 
