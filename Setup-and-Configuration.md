@@ -17,17 +17,13 @@ suit your server's unique vibe without ever missing a beat.
 
 ## Requirements
 
-This software requires a VPS with with a minimum of 1 core (2 cores is heavily recommended), 1 gig of RAM (4
-recommended), 2 gigs of swap, 40 gigs of SSD storage. This software was developed for the intention of using
-a VPS to its fullest extent. If you wish to use a virtual environment, please consult your VPS
+This software requires a VPS with with a minimum of 1 core (2 cores is heavily recommended), 1 gig of RAM (4 recommended), 2 gigs of swap, 40 gigs of SSD storage. This software was developed for the intention of using a VPS to its fullest extent. If you wish to use a virtual environment, please consult your VPS
 documentation. 
 
 If you choose to use Ollama as your AI engine, you will need a GPU for best performance. While the
-**tinyllama** model will work reasonable well without a GPU, there is a severe performance penality for the
-bot being able to respond to user requests.
+**tinyllama** model will work reasonable well without a GPU, there is a severe performance penality for the bot being able to respond to user requests.
 
-Companion requires Python 3 (version 3.8.10) and pip3. If you do not have pip3, the below link will show you
-how to install it.
+Companion requires Python 3 (version 3.8.10) and pip3. If you do not have pip3, the below link will show you how to install it.
 
     https://www.linuxscrew.com/install-pip
 
@@ -94,7 +90,7 @@ For this demonstration, we’ll use Tipsy as our blueprint persona. Every person
 
 ### Tokens
 
-Companion uses JSON for the tokens file. Below is an example:
+Companion uses JSON for the tokens file. Below is an example for the MAIN token file, `Companion.tokens`:
 
 ```JSON
 {
@@ -106,29 +102,17 @@ The **Discord** item is **REQUIRED**. Nothing else goes here now.
 
 **UPDATED**: Any other services integrated via an API, including **OpenAI**, **TogetherAI**, **Cohere**, and **YouTube**, must be listed in a special server config file (see below) if you intend to use them for specific features. This requirement applies to any future services that may be added as well.
 
-### Logging
-
-This software logs **all**, including other bots, interactions on the server in the logging folder by user
-ID. While this may be disturbing to many, Discord, OpenAI, Ollama, and many other services have requirements
-that must be fulfilled for any given legal jurisdiction. The Discord bot *Clyde* is an example of how bad AI
-can go down the wrong path. These logs serve to ensure that any public server can quickly address and
-correct any errors caused by any AI engine or model as quickly as possible. It is important to remember that
-this software does/will have *automated* moderation abilities. Such measures must be carefully monitored.
-The only difference between this bot and any other moderation bot available for Discord is that I have
-deliberately and publicly made this information openly known. Additionally, direct messages that do not
-involve the bot cannot be monitored by this software.
-
 ### Persona configuration
 
 Creating an AI persona involves a multifaceted approach that combines careful planning and detailed configuration to bring the character to life. For instance, with Koiki—a traditional Cherokee woman—crafting her persona requires a deep understanding of her cultural background, values, and the emotional nuances that define her interactions. The process begins with the **system role file**, which outlines Koiki’s core personality, speech patterns, and behavioral guidelines. This includes defining how she should respond in various scenarios, from offering empathetic support to addressing complex questions with cultural sensitivity. The **config file** specifies technical parameters such as the AI engine and model to be used, along with settings like frequency penalty and temperature that influence how her responses are generated. Furthermore, the **avatar** image file provides a visual representation, ensuring Koiki's presence is consistent with her character. Additional settings, such as **AllowVulgarity**, ensure compliance with Discord's TOS while moderating language, and **AllowBot** determines whether Koiki can interact with other bots. Together, these elements—meticulously designed and thoughtfully integrated—create a rich, immersive experience, allowing Koiki to engage users in a manner that is both authentic and resonant with her traditional values. For more detailed information about Koiki's design and implementation, visit the [Koiki Wiki Page](https://github.com/rapmd73/Companion/wiki/Koiki).
 
 ### Companion configuration
 
-**UPDATED**: Each server now has its own configuration file. 
+Each server now has its own configuration file. 
 
 Under **/home/Compnion/Servers/Config**, you will need to create a server configure file using your server ID.
 
-The file will name will look something like this: **/home/Companion/Servers/Config/1234567890.cfg**
+The file will name will look something like this: **/home/Companion/Servers/Config/1234567890/1234567890.cfg**
 
 Be sure to follow [https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID](this article) to get your server ID.
 
@@ -138,7 +122,7 @@ The configuration file is crucial for configuring the behavior of the Companion 
 
 - **Welcome Persona**: The `"Welcome"` element defines the AI persona that will greet users upon their arrival in the server. This persona is responsible for creating a welcoming atmosphere, ensuring that new users receive a friendly and engaging introduction to the community.
 
-- **Moderation Channel**: The `"Moderation"` element designates the channel used for communication between the program and server moderators. This channel is crucial for managing moderation tasks and coordinating with human moderators to maintain order and address any issues that arise.
+- **Moderation Channel**: The `"ModerationArea"` element designates the channel used for communication between the program and server moderators. This channel is crucial for managing moderation tasks and coordinating with human moderators to maintain order and address any issues that arise.
 
 - **Channel Assignments**: The `"Channels"` section maps each channel name to its corresponding AI persona. This customization allows for tailored interactions based on the specific context or theme of each channel. For example, a channel dedicated to a particular topic might have a persona assigned to match that theme, enhancing the relevance and immersion of user interactions.
 
@@ -168,7 +152,7 @@ Tokens for a given server now go in their own file as well.
 
 Under **/home/Compnion/Servers/Config**, you will need to create a server token file using your server ID.
 
-The file will name will look something like this: **/home/Companion/Servers/Config/1234567890.tokens**
+The file will name will look something like this: **/home/Companion/Servers/Config/1234567890/1234567890.tokens**
 
 ```JSON
 {
@@ -180,14 +164,7 @@ The file will name will look something like this: **/home/Companion/Servers/Conf
 
 ## Logging
 
-This software logs **all**, including other bots, interactions on the server in the logging folder (**/home/Companion/Logs**) by channel. While this may be disturbing to many, Discord, OpenAI, Ollama, and many other services have requirements
-that must be fulfilled for any given legal jurisdiction. The Discord bot *Clyde* is an example of how bad AI
-can go down the wrong path. These logs serve to ensure that any public server can quickly address and
-correct any errors caused by any AI engine or model as quickly as possible. It is important to remember that
-this software does/will have *automated* moderation abilities. Such measures must be carefully monitored.
-The only difference between this bot and any other moderation bot available for Discord is that I have
-deliberately and publicly made this information openly known. Additionally, direct messages that do not
-involve the bot cannot be monitored by this software.
+This software logs **all**, including other bots, interactions on the server in the logging folder (**/home/Companion/Server/Logs**) by channel. While this may be disturbing to many, Discord, OpenAI, Ollama, and many other services have requirements that must be fulfilled for any given legal jurisdiction. The Discord bot *Clyde* is an example of how bad AI can go down the wrong path. These logs serve to ensure that any public server can quickly address and correct any errors caused by any AI engine or model as quickly as possible. It is important to remember that this software does/will have *automated* moderation abilities. Such measures must be carefully monitored. The only difference between this bot and any other moderation bot available for Discord is that I have deliberately and publicly made this information openly known. Additionally, direct messages that do not involve the bot cannot be monitored by this software.
 
 ## Reboot startup
 
