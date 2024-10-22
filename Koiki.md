@@ -10,7 +10,7 @@ Visually, Koiki is portrayed in traditional Cherokee attire, maintaining a digni
 
 ## Configuration Files
 
-The configuration file for Koiki needs to be in **/home/Companion/Servers/Config/<YourServerID>**
+The configuration file for Koiki needs to be in **/home/Companion/Servers/Config/YourServerID**
 
 ### Koiki.cfg
 
@@ -190,7 +190,7 @@ Channel-specific files are tailored to operate within designated Discord channel
 
 ### Koiki.cooking.cfg
 
-This file goes in the **/home/Companion/Servers/Config/<YourServerID>** directory.
+This file goes in the **/home/Companion/Servers/Config/YourServerID** directory.
 
 The **Koiki.cooking.cfg** file is a configuration file tailored specifically for the "cooking" Discord channel. It functions similarly to the **Koiki.cfg** file but is customized for the unique requirements of this channel. This file allows for adjustments in model selection, AI service, and other parameters to optimize interactions related to cooking topics. By specifying configurations such as different models or AI services, it ensures that Koiki provides relevant and engaging responses aligned with the channel's focus. This customization enables Koiki to effectively cater to the interests and needs of users in the "cooking" channel while maintaining the same level of cultural and conversational consistency.
 
