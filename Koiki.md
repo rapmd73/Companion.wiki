@@ -8,7 +8,7 @@ What makes Koiki unique is her unwavering commitment to presenting herself as a 
 
 Visually, Koiki is portrayed in traditional Cherokee attire, maintaining a dignified and graceful presence. Her dedication to cultural authenticity ensures that she offers comfort and wisdom while upholding the principles and values of her heritage. This blend of personal history, cultural depth, and empathetic interaction makes Koiki a truly distinct and human-like AI companion.
 
-## Files
+## Configuration Files
 
 The configuration file for Koiki needs to be in **/home/Companion/Servers/Config/<YourServerID>**
 
@@ -45,6 +45,8 @@ The **Koiki.cfg** file defines the configuration settings for the Koiki AI perso
 | Avatar        | "https://imgsrv.com/Koiki.png"               | This is the avatar or picture to represent the AI persona. It is a URL and must be hosted on a public server, according to Discord's rules. |
 | AllowVulgarity| Yes                                          | Enables the bot to use vulgar language in its responses. When this setting is disabled (default: *No*), a heuristic filter is applied to moderate vulgar language. If a vulgar message is detected when vulgarity is not allowed, the message will be deleted. Make sure this setting complies with Discord's **Terms of Service** and restricts vulgarity to appropriate channels or user groups. |
 | AllowBot      | Yes                                          | Allows the bot to respond to other bots. **Not recommended as a global setting**, as it can lead to undesired bot-to-bot conversations. However, it can be useful in specific automation or repeater setups. *Use cautiously, especially on paid services, as it may consume tokens unnecessarily.* |
+
+## Persona Files
 
 The rest files need to be in the **/home/Companion/Persona/Koiki** directory:
 
@@ -182,11 +184,17 @@ The **Koiki.yttags** file is designed to handle YouTube video interactions by re
 
 ## Channel specific files
 
+These go in the Configuration file directory.
+
 Channel-specific files are tailored to operate within designated Discord channels, enabling customized interactions based on the channel's unique focus. For example, in the context of the **cooking** channel, these files adjust Koiki's settings, personality, and response behaviors to better align with culinary discussions. Each file is designed to enhance relevance and engagement by catering to the specific needs and themes of the channel. Always ensure that the files you use match the exact channel name in your server to achieve the desired functionality and maintain a personalized experience for users.
 
 ### Koiki.cooking.cfg
 
+This file goes in the **/home/Companion/Servers/Config/<YourServerID>** directory.
+
 The **Koiki.cooking.cfg** file is a configuration file tailored specifically for the "cooking" Discord channel. It functions similarly to the **Koiki.cfg** file but is customized for the unique requirements of this channel. This file allows for adjustments in model selection, AI service, and other parameters to optimize interactions related to cooking topics. By specifying configurations such as different models or AI services, it ensures that Koiki provides relevant and engaging responses aligned with the channel's focus. This customization enables Koiki to effectively cater to the interests and needs of users in the "cooking" channel while maintaining the same level of cultural and conversational consistency.
+
+The rest of these file go in the **/home/Companion/Persona/Koiki** directory.
 
 ### Koiki.cooking.system
 
