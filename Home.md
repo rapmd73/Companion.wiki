@@ -1,6 +1,6 @@
 # Welcome to the Companion wiki!
 
-**Introducing Companion**—a dynamic program that empowers users to create personalized personas for Discord servers. Companion goes beyond simple persona-building, offering limited moderation capabilities and a commitment to ongoing expansion and improvement.
+**Introducing Companion**—a dynamic program that empowers users to create personalized personas for Discord servers. Companion goes beyond simple persona-building, offering automated moderation capabilities and a commitment to ongoing expansion and improvement.
 
 Crafted to enrich interactions within Discord communities, Companion enables users to design personas that align with their preferences and the unique dynamics of their servers. Whether you're looking to add humor, provide guidance, or infuse a touch of whimsy, Companion equips you with the tools to bring your creative visions to life.
 
