@@ -1,5 +1,8 @@
 # Comprehensive Guide to Companion Bot Commands
 
+These commands empower both administrators and regular users alike! They enhance functionality while promoting engagement within our community space. Remember always consider how these actions may affect others—especially when managing sensitive data like conversation histories!
+
+By utilizing these commands effectively, everyone can contribute positively towards creating an interactive environment on our Discord server!
 
 ---
 
@@ -10,14 +13,14 @@
 ---
 
 ## %CheckBot
-- **Purpose**: This command checks if the bot has permission to operate in a specific channel.
+- **Purpose**: This command checks if the bot has permission to operate in a specific channel. For administrators.
 - **How to Use**: Type `%CheckBot` in a channel where you want to verify the bot's permissions. The bot will respond with either "Allowed" if it can send messages or "Not Allowed" if it lacks necessary permissions.
 
 ---
 
 ## %SecurityAudit
-- **Purpose**: This command performs a security check on your server, ensuring that important safety measures are in place.
-- **How to Use**: Enter `%SecurityAudit` when you want an overview of your serverâ€™s security settings. The bot will review aspects like role permissions, verification levels, and content filters, then report back on any issues found along with suggestions for improvement.
+- **Purpose**: This administrator command performs a security check on your server, ensuring that important safety measures are in place.
+- **How to Use**: Enter `%SecurityAudit` when you want an overview of your server's security settings. The bot will review aspects like role permissions, verification levels, and content filters, then report back on any issues found along with suggestions for improvement.
 
 ---
 
