@@ -34,8 +34,6 @@ By utilizing these commands effectively, everyone can contribute positively towa
 
 The `%http` command is a powerful research and analysis tool that allows users to interact with the Discord bot by providing it with a web link. This command is designed to fetch, analyze, and summarize content from various types of online resources, making it easier for users to access and evaluate information without having to leave the chat.
 
-### How It Works
-
 When you use the `%http` command followed by a URL, the bot will leverage artificial intelligence to retrieve and process the content from that link. Here's how it can be utilized:
 
 1. **Reading Web Pages**: 
