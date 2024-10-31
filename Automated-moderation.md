@@ -78,11 +78,15 @@ When a message is deemed vulnerable, it is deleted and replaced with a wrapped v
 
 ### Leet Code Filtering
 
-The **leet code filter** identifies disguised age-related inquiries that may be phrased in unconventional ways to evade detection. For instance, a question like "How old are you?" could be obscured as "h0w 01d r u," using numbers and alternate characters.
+The **leet code filter** is a vital mechanism designed to identify and notify moderators of disguised age-related inquiries that attackers may phrase in unconventional ways to evade detection by moderation systems. Leet speak, often known as "leet" or "1337," utilizes alternative characters, numbers, and symbols to replace standard letters. For example, a seemingly innocuous question like "How old are you?" might be altered to "h0w 01d r u," effectively obscuring its true intent.
 
-#### Purpose
+The primary aim of this filtering system is to protect users, especially those aged 13 to 18, from potential grooming and exploitation. Malicious actors may attempt to manipulate conversations by rephrasing age-related questions to avoid detection, posing a significant risk to younger users. By recognizing these variations, the leet code filter can effectively prevent potential exploitation and help maintain compliance with international laws regarding child and minor protection.
 
-The purpose of this filtering system is to protect users, particularly those who may be under 13, from age exploitation. Attackers might try to manipulate conversations by rephrasing age-related questions to avoid detection. By recognizing these variations, the bot can effectively prevent potential exploitation and ensure compliance with Discord's TOS, which strictly prohibits any user under 13 from accessing the platform. This proactive measure helps maintain a safe environment for all users by filtering out harmful inquiries that could lead to age-related reporting or permanent bans.
+The filter scans messages for common leet speak substitutions and variations, detecting numbers used in place of letters (e.g., "0" for "o," "1" for "l," "3" for "e," etc.) and other unconventional character substitutions. It assesses the context of the message to determine whether it contains potential inquiries about age. By evaluating patterns and combinations of characters that suggest a question about age, the system can identify disguised inquiries.
+
+When a message is flagged as a potential age-related inquiry, moderators are alerted, allowing them to review the context and take appropriate action. This may include issuing a warning in the channel or conducting further investigation into the user’s activity. Such measures ensure adherence to Discord's Terms of Service (TOS) and international regulations designed to protect minors from exploitation.
+
+The leet code filter plays a crucial role in maintaining a safe environment for all users. By intercepting disguised inquiries and notifying moderators, the bot actively promotes user safety and reinforces community standards against grooming and exploitation.
 
 ### Heuristic Vulgarity Filters
 
