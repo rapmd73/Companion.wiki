@@ -1,4 +1,4 @@
-# Comprehensive Guide to Companion Bot Commands
+# Comprehensive Guide to Companion's Commands
 
 These commands empower both administrators and regular users alike! They enhance functionality while promoting engagement within our community space. Remember always consider how these actions may affect others—especially when managing sensitive data like conversation histories!
 
@@ -58,7 +58,7 @@ When you use the `%http` command followed by a URL, the bot will leverage artifi
 
 ## %#>
 - **Purpose**: This special prefix indicates that a message should not be remembered by the AI after processing.
-- **How to Use**: When sending a message prefixed by `'%#>'`, such as `'%#> Your message here'`, it instructs the AI not to retain this interaction in memory while still responding appropriately.
+- **How to Use**: When sending a message prefixed by `'%#>'`, such as `'%#> Your message here'`, it instructs the AI not to retain this interaction in memory while still responding appropriately. *This does NOT bypass server logging and forensics. It is meant to test different questions with affecting current AI memory with a specific user.
 
 ---
 
