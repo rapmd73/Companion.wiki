@@ -50,8 +50,6 @@ This automated moderation methodology is essential for sustaining order across a
 
 ### Age Exploit Detection
 
-# Wiki Description: Age Exploit Attack Prevention
-
 This feature is designed to identify and mitigate the risks associated with messages that consist solely of numbers or lack sufficient context, which can leave users vulnerable to manipulation and exploitation.
 
 For example, consider a situation where a user is asked a seemingly harmless question like, "How many sides does an octagon have?" If the user responds with just the number "8," it may appear innocent at first. However, because this response lacks additional context or explanation, it becomes susceptible to misuse.
