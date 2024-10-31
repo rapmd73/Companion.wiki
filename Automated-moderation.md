@@ -50,7 +50,27 @@ This automated moderation methodology is essential for sustaining order across a
 
 ### Age Exploit Detection
 
-This feature identifies messages that consist solely of numbers or lack context, making users vulnerable to manipulation. For example, if a user responds with "8" to the question "How many sides does an octagon have?" this response can be exploited if later edited to "How old are you?" Given Discord's TOS, which prohibits any user under 13 from accessing the platform, this feature is essential to prevent malicious abuse and protect vulnerable members.
+# Wiki Description: Age Exploit Attack Prevention
+
+This feature is designed to identify and mitigate the risks associated with messages that consist solely of numbers or lack sufficient context, which can leave users vulnerable to manipulation and exploitation.
+
+For example, consider a situation where a user is asked a seemingly harmless question like, "How many sides does an octagon have?" If the user responds with just the number "8," it may appear innocent at first. However, because this response lacks additional context or explanation, it becomes susceptible to misuse.
+
+Here’s how the exploitation process typically unfolds:
+
+1. **Initial Interaction**: An attacker (User A) engages in conversation with another user (User B) and asks a simple question that encourages a straightforward answer. The question appears harmless, allowing User B to respond without suspicion.
+
+2. **Vulnerable Response**: User B replies with just the number "8." While this answer seems appropriate to the original question, its lack of context makes it easy for the attacker to exploit later.
+
+3. **Manipulation Phase**: After receiving the response, User A can wait a moment to create distance from the original question, which helps avoid raising any immediate suspicion. User A then edits their original question to something potentially harmful, such as "How old are you?" This alteration transforms the original innocent interaction into a misleading scenario.
+
+4. **Misleading Evidence**: With this edited question, it now appears as though User B has responded to a question about their age with "8." This gives the false impression that User B is claiming to be 8 years old, violating Discord's strict policies regarding age restrictions.
+
+5. **Reporting Consequences**: User A takes a screenshot of the conversation, which shows both the original innocent response and the edited question. They then report User B to Discord for allegedly breaching the age policy. Given Discord's zero-tolerance approach to users under 13 years old, this misleading evidence can lead to serious consequences for User B.
+
+6. **Enforcement Action**: If moderators review the report and find it convincing based on the altered conversation, they may ban User B without giving them the chance to explain or defend themselves against these false accusations.
+
+This feature is essential to prevent malicious abuse and protect vulnerable members of the community. By identifying messages that are contextually lacking or consist solely of numbers, the system helps safeguard users from manipulation, ensuring a safer environment on the platform.
 
 ### Message Deletion and Wrapping
 
