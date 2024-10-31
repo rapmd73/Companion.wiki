@@ -30,9 +30,25 @@ By utilizing these commands effectively, everyone can contribute positively towa
 
 ---
 
-## %http
-- **Purpose**: This command allows users to read content from URLs provided in their messages.
-- **How to Use**: Type `%http <URL>` (replacing `<URL>` with an actual web address) when you want the AI bot to fetch information from that link. The bot will attempt to retrieve and summarize or extract relevant text from web pages, YouTube transcripts, or PDFs.
+### Command: %http
+
+The `%http` command is a powerful tool that allows users to interact with the Discord bot by providing it with a web link. This command is designed to fetch and summarize content from various types of online resources, making it easier for users to access information without having to leave the chat.
+
+#### How It Works
+
+When you use the `%http` command followed by a URL, the bot will attempt to retrieve the content from that link. Here's how it can be utilized:
+
+1. **Reading Web Pages**: 
+   - If you provide a link to a standard web page, the bot will visit that page and extract relevant text. This means you can quickly get summaries or key points from articles, blog posts, or any other type of written content available online.
+   - For example, if you share an article about recent news events, typing `%http <URL>` will prompt the bot to read through that article and present you with a concise summary or important details right in your chat.
+
+2. **Extracting YouTube Transcripts**:
+   - The `%http` command can also be used with YouTube video links. When you provide a link to a YouTube video, the bot will fetch its transcript (if available). This is particularly useful for users who want to review what was said in a video without watching it entirely.
+   - For instance, if someone shares an educational video on cooking techniques, using `%http <YouTube URL>` allows the bot to pull out and display the transcript of that video so everyone can read along or reference specific parts easily.
+
+3. **Reading PDFs**:
+   - Additionally, if you provide a link pointing directly to a PDF document, the bot has the capability to read through this file as well. It extracts text from PDF files and presents it in an easy-to-read format.
+   - This feature is beneficial when sharing research papers or reports; simply linking them with `%http <PDF URL>` lets others access important information quickly without needing specialized software.
 
 ---
 
