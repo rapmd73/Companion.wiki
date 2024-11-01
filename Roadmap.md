@@ -34,9 +34,9 @@
   - Vertex AI
   - AI21 Labs
   - Azure
-  - Anyscale
-  - Replicate
-  - Octo.AI
+  - Anyscale 
+  - Replicate 
+  - Octo.AI 
   - OpenRouter.AI
 
 ---
@@ -45,49 +45,53 @@
 
 ### User Commands
 
-#### Completed
-- `%http` – Reads URLs, YouTube transcripts, and PDFs.
-- `%yttags` – Retrieves YouTube video tags (if available).
-- `%Forget` – Clears conversation memory in the current channel.
-- `%AnagramSolver` – Solves user-provided anagrams.
+#### Completed 
+- `%http` â€“ Reads URLs, YouTube transcripts, and PDFs.
+- `%yttags` â€“ Retrieves YouTube video tags (if available).
+- `%Forget` â€“ Clears conversation memory in the current channel.
+- `%AnagramSolver` â€“ Solves user-provided anagrams.
 
-### Admin Commands
+### Admin Commands 
 
-#### Completed
-- `%PurgeRequests` – Empties the server request queue.
-- `%CheckBot` – Verifies if the AI is allowed in a specific channel.
+#### Completed 
+- `%PurgeRequests` â€“ Empties the server request queue.
+- `%CheckBot` â€“ Verifies if the AI is allowed in a specific channel.
 
 ---
 
 ## 4. Core Functionalities and Automation
 
-### Implemented Functionalities
+### Implemented Functionalities 
 
-#### Completed
-- **Memory Purge** – Automatically deletes memories older than X days.
-- **Imposter Detection** – Detects impersonation attempts.
-- **Auto Slow Mode** – Activates slow mode in high-traffic channels to reduce spam.
+#### Completed 
+1. **Memory Purge** â€“ Automatically deletes memories older than X days.
+2. **Imposter Detection** â€“ Detects impersonation attempts.
+3. **Auto Slow Mode** â€“ Activates slow mode in high traffic channels to reduce spam.
+4. **Vulgarity Filtering** â€“ Filters out vulgar content based on user messages using profanity checks.
+5. **LEET Detection** â€“ Identifies altered forms of keywords using leetspeak substitutions to catch evasion attempts regarding sensitive topics like age or personal information.
+6. **Age Exploit Detection** â€“ Monitors messages containing only numeric input that could indicate attempts to bypass age restrictions.
 
-### Planned Functionalities
+### Planned Functionalities 
 
-#### Future/In-Progress
-- [ ] Develop personal information detection for privacy protection (e.g., emails, addresses, phone numbers).
-- [ ] Implement anti-raid/nuke protection to prevent mass message flooding and server raids.
-- [ ] Set up a ticket management system for handling support tickets within the server.
-- [ ] Integrate an anti-nudity verification system for image moderation.
-- [ ] Implement URL verification checks with AbuseIPDB or similar databases for identifying malicious links.
+#### Future/In-Progress 
+1. [ ] Implement anti raid/nuke protection to prevent mass message flooding and server raids.
+2. [ ] Set up a ticket management system for handling support tickets within the server.
+3. [ ] Integrate an anti-nudity verification system for image moderation.
+4. [ ] Implement URL verification checks with AbuseIPDB or similar databases for identifying malicious links.
 
 ---
 
 ## 5. Development and Maintenance
 
-### Current Challenges
+### Current Challenges 
 
-- **Forum and Thread Support**  
-  - Threads are handled similarly to channels but with limited functionality in webhooks, slowdown mode, and other features.
-  - Parent channels must often be retrieved for thread activities, adding complexity.
+1. **Forum and Thread Support**
+   * Threads are handled similarly to channels but with limited functionality in webhooks, slowdown mode, etc., adding complexity to implementation.
 
-### Future Refactoring
+2. **Configuration Management**
+   * Need improvements in managing settings consistently across different servers.
 
-- [ ] Reorganize scattered forum/thread detection code for improved readability and functionality.
-- [ ] Enhance configuration management to handle settings more consistently across different servers.
+### Future Refactoring 
+
+1. [ ] Reorganize scattered forum/thread detection code for improved readability and functionality.
+2. [ ] Enhance configuration management to handle settings more consistently across different servers.
