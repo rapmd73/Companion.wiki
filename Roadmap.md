@@ -46,16 +46,16 @@
 ### User Commands
 
 #### Completed 
-- `%http` â€“ Reads URLs, YouTube transcripts, and PDFs.
-- `%yttags` â€“ Retrieves YouTube video tags (if available).
-- `%Forget` â€“ Clears conversation memory in the current channel.
-- `%AnagramSolver` â€“ Solves user-provided anagrams.
+- `%http` - Reads URLs, YouTube transcripts, and PDFs.
+- `%yttags` - Retrieves YouTube video tags (if available).
+- `%Forget` - Clears conversation memory in the current channel.
+- `%AnagramSolver` - Solves user-provided anagrams.
 
 ### Admin Commands 
 
 #### Completed 
-- `%PurgeRequests` â€“ Empties the server request queue.
-- `%CheckBot` â€“ Verifies if the AI is allowed in a specific channel.
+- `%PurgeRequests` - Empties the server request queue.
+- `%CheckBot` - Verifies if the AI is allowed in a specific channel.
 
 ---
 
@@ -64,12 +64,12 @@
 ### Implemented Functionalities 
 
 #### Completed 
-1. **Memory Purge** â€“ Automatically deletes memories older than X days.
-2. **Imposter Detection** â€“ Detects impersonation attempts.
-3. **Auto Slow Mode** â€“ Activates slow mode in high traffic channels to reduce spam.
-4. **Vulgarity Filtering** â€“ Filters out vulgar content based on user messages using profanity checks.
-5. **LEET Detection** â€“ Identifies altered forms of keywords using leetspeak substitutions to catch evasion attempts regarding sensitive topics like age or personal information.
-6. **Age Exploit Detection** â€“ Monitors messages containing only numeric input that could indicate attempts to bypass age restrictions.
+1. **Memory Purge** - Automatically deletes memories older than X days.
+2. **Imposter Detection** - Detects impersonation attempts.
+3. **Auto Slow Mode** - Activates slow mode in high traffic channels to reduce spam.
+4. **Vulgarity Filtering** - Filters out vulgar content based on user messages using profanity checks.
+5. **LEET Detection** - Identifies altered forms of keywords using leetspeak substitutions to catch evasion attempts regarding sensitive topics like age or personal information.
+6. **Age Exploit Detection** - Monitors messages containing only numeric input that could indicate attempts to bypass age restrictions.
 
 ### Planned Functionalities 
 
