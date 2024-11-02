@@ -4,6 +4,24 @@ The **Companion Moderation System** is designed to enhance user safety and foste
 
 ## Key Features
 
+### Anti-Raid
+
+The program is like a vigilant guardian for Discord servers, always on the lookout for any signs of trouble. When a group of users tries to flood a channel with spam or inappropriate messages - often referred to as a raid - this bot springs into action.
+
+First and foremost, it keeps an eye on every message sent in the server. If someone uses offensive language or shares vulgar content, the bot can quickly identify it and take action right away. This means that harmful messages don't linger in the chat, helping to maintain a respectful environment.
+
+One of its clever features is called "slow mode." Imagine if everyone in a busy room started talking at once; it would be chaos! The bot senses when too many people are typing simultaneously and automatically slows down how quickly messages can be sent. This makes it much harder for raiders to overwhelm the chat with spammy posts.
+
+The bot also conducts regular security checks behind the scenes. It examines server settings and user roles to ensure everything is secure and that only trusted members have special permissions. This way, potential vulnerabilities are addressed before they can be exploited.
+
+If someone tries to impersonate an important member of the community - like pretending to be the server owner - the bot has built-in mechanisms to detect this kind of trickery. It acts quickly, ensuring that impersonators are dealt with before they can cause any harm or confusion.
+
+Another important role of this program is filtering out scam links. It actively scans messages for known malicious URLs and removes them immediately if detected. This helps protect users from falling victim to phishing attempts or other online scams.
+
+Additionally, every action taken by the bot is carefully logged, creating a record of events that administrators can review later. This transparency allows moderators to understand what happened during any incidents and helps them make informed decisions moving forward.
+
+By observing user behavior over time, the program can also spot unusual patterns that might indicate an impending raid or coordinated attack on the server. If something feels off, it's ready to respond proactively.
+
 ### Impersonation Detection
 
 The Impersonation Detection and Moderation System is crucial for maintaining the integrity and safety of our Discord server. It identifies attempts to impersonate the server owner, preventing confusion among members and protecting the community from trust exploitation.
