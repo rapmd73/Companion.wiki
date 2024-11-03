@@ -20,7 +20,7 @@ Listed below is the current AI services/products supported (in order of when add
 
 ## Special Notice
 
-I’m sincerely grateful to **Cohere** and **OpenAI** for their generous support, which has empowered my mission to expand the horizons of AI. Cohere’s credits grant powers *Magnus*, an AI with distinct analytical abilities that complements *Koiki* by providing sharp insights and nuanced understanding, while OpenAI’s credits grant powers *Koiki*, an AI persona grounded in traditional Cherokee values, designed to authentically embody empathy, emotional depth, and a human-like connection.
+I’m sincerely grateful to **[Cohere](http://www.cohere.com)** and **[OpenAI](http://www.openai.com)** for their generous support, which has empowered my mission to expand the horizons of AI. Cohere’s credits grant powers *Magnus*, an AI with distinct analytical abilities that complements *Koiki* by providing sharp insights and nuanced understanding, while OpenAI’s credits grant powers *Koiki*, an AI persona grounded in traditional Cherokee values, designed to authentically embody empathy, emotional depth, and a human-like connection.
 
 Thanks to Cohere and OpenAI’s combined trust and resources, I’m excited to further explore the possibilities of emotional intelligence and analytical depth in AI. This support propels my goal of creating AI companions that resonate deeply with the human experience, each reflecting unique strengths—Koiki with her empathetic connection and cultural wisdom, and Magnus with his incisive insights. I’m eager to see how these grants will shape my research, helping realize a suite of AIs that connect profoundly and bring a balance of warmth and understanding alongside sharp analytical prowess.
 
