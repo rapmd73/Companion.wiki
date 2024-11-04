@@ -20,9 +20,9 @@ Listed below is the current AI services/products supported (in order of when add
 
 ## Special Notice
 
-I’m sincerely grateful to **[Cohere](http://www.cohere.com)** and **[OpenAI](http://www.openai.com)** for their generous support, which has empowered my mission to expand the horizons of AI. Cohere’s credits grant powers *Magnus*, an AI with distinct analytical abilities that complements *Koiki* by providing sharp insights and nuanced understanding, while OpenAI’s credits grant powers *Koiki*, an AI persona grounded in traditional Cherokee values, designed to authentically embody empathy, emotional depth, and a human-like connection.
+I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com/). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through [Koiki](https://github.com/rapmd73/Companion/wiki/Koiki) and my other AI personas, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
 
-Thanks to Cohere and OpenAI’s combined trust and resources, I’m excited to further explore the possibilities of emotional intelligence and analytical depth in AI. This support propels my goal of creating AI companions that resonate deeply with the human experience, each reflecting unique strengths—Koiki with her empathetic connection and cultural wisdom, and Magnus with his incisive insights. I’m eager to see how these grants will shape my research, helping realize a suite of AIs that connect profoundly and bring a balance of warmth and understanding alongside sharp analytical prowess.
+With Cohere's backing, I’m eager to continue exploring the possibilities of emotional intelligence in AI, working towards building a companion that resonates with the richness of human experience. I sincerely appreciate the trust and resources they’ve provided, and I’m excited about how this grant will help advance my research in creating AI that comprehends and reflects the subtleties of human emotion.
 
 ## Videos
 
