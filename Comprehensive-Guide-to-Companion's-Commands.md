@@ -66,7 +66,7 @@ When you use the `%http` command followed by a URL, the bot will leverage artifi
 
 The `%AnagramSolver` command is a fun and engaging tool that allows users to explore their creativity with words! If you've ever found yourself curious about what words can be formed from a jumble of letters, this command is perfect for you.
 
-When you use the `%AnagramSolver` command followed by a set of letters, the bot will work its magic to find all possible words that can be created using those letters. Hereâ€™s how it enhances your experience:
+When you use the `%AnagramSolver` command followed by a set of letters, the bot will work its magic to find all possible words that can be created using those letters. Here's how it enhances your experience:
 
 1. **Unlocking Word Possibilities**:
    - Simply type `%AnagramSolver <letters>`, replacing `<letters>` with the characters you want to play with. For example, if you enter `%anagramsolver listen`, the bot will analyze those letters and reveal various words like "silent," "tinsel," and more!
