@@ -17,6 +17,7 @@ Listed below is the current AI services/products supported (in order of when add
 - Together.AI
 - Cohere
 - HuggingFace
+- Anthrop\c
 
 ## Special Notice
 
