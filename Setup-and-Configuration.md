@@ -152,12 +152,15 @@ Tokens for a given server now go in their own file as well.
 
 Under **/home/Compnion/Servers/Config**, you will need to create a server token file using your server ID.
 
-The file will name will look something like this: **/home/Companion/Servers/Config/1234567890/1234567890.tokens**
+The file will name will look something like this: **/home/Companion/Servers/Config/1234567890/1234567890.tokens**  Only list the services you **ACTUALLY USE**.
 
 ```JSON
 {
     "OpenAI":"12-1234567890",
     "TogetherAI":"111111111222222233333334444444444",
+    "HuggingFace":"xx12345678901234567890",
+    "Cohere":"12345678901234567890",
+    "Anthropic":"aabbccccdddddeeeeeeeeeeeeeeeeeeeeeeffffffffffffffffff",
     "YouTube":"11111222223333344444"
 }
 ```
