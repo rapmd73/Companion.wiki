@@ -139,6 +139,8 @@ By configuring the configuration file effectively, you ensure that each channel 
     "Default":"Koiki",
     "Welcome":"Koiki",
     "Moderation":"negotiators",
+    "AutoModeration":"Yes",
+    "PIIModeration":"Yes",
     "Channels":
     {
         "koiki":"Koiki",
