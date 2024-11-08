@@ -158,6 +158,12 @@ The **Koiki.scanurls** file contains a list of responses for handling scam or fr
 
 The **Koiki.autofilter** file activates a filtering system that automatically removes any text listed within it from the server. When this file is present, it ensures that content matching the specified criteria is promptly deleted. For example, if the file includes text about URL shorteners, Koiki might respond with: "Notice: The message you have posted contains content that is not permitted on this server, likely due to the use of an URL shortening service. Such links can obscure their true nature and pose risks to our community. The system moderators have been alerted, and your message will be automatically deleted. We appreciate your understanding as we strive to maintain a safe and secure environment for all members." This file helps maintain the integrity and safety of the server by filtering out unwanted or potentially harmful content.
 
+### Koiki.pii
+
+The Personally Identifiable Information (PII) detection system is a core part of the Companion's auto-moderation process, designed to protect user privacy by scanning shared messages for sensitive personal information. This system actively checks each message for specific types of PII, such as Social Security numbers, phone numbers, email addresses, credit card numbers, IP addresses, and Employer Identification Numbers (EINs). With advanced pattern recognition, it precisely detects PII even when similar number sequences appear in web links or Discord mentions, avoiding unnecessary flags.
+
+If PII is found, the system automatically removes the message from the channel to prevent exposure. It then posts a detailed warning, clearly notifying users that personal information was detected and removed. This notification emphasizes the importance of safeguarding sensitive data in shared spaces, reinforcing Companion’s commitment to user privacy and security.
+
 ### Koiki.ageexploit
 
 The **Koiki.ageexploit** file addresses a specific security issue related to Discord's strict age verification policies. It handles situations where a user might fall victim to an age exploit attack, where seemingly innocent interactions are manipulated to falsely suggest that a user is underage. An example response is: 
