@@ -124,6 +124,10 @@ The configuration file is crucial for configuring the behavior of the Companion 
 
 - **Moderation Channel**: The `"ModerationArea"` element designates the channel used for communication between the program and server moderators. This channel is crucial for managing moderation tasks and coordinating with human moderators to maintain order and address any issues that arise.
 
+- The **AutoModeration** parameter is a toggle that enables automatic content moderation features within Companion. When set to `"Yes"` or any value other than `"No"`, AutoModeration actively monitors user messages to enforce guidelines around vulgarity, spam, and other inappropriate or disruptive content. This feature enhances the server’s environment by automatically filtering out messages that do not align with community standards, ensuring that offensive language and spam do not disrupt conversations. AutoModeration is an essential tool for maintaining a respectful and welcoming space, freeing moderators from constant manual oversight while still allowing them to intervene as needed.
+
+The **PIIModeration** parameter is an optional feature that specifically targets messages containing Personally Identifiable Information (PII) within Companion. When set to `"Yes"` or any value other than `"No"`, PIIModeration actively scans user messages for sensitive information, such as phone numbers, credit card details, Social Security Numbers (SSNs), Employer Identification Numbers (EINs), and other identifiable data. This helps protect users' privacy by preventing the inadvertent or intentional sharing of confidential information in public channels. However, due to the specificity of its filters, PIIModeration may occasionally generate false positives, which is why it operates independently from general AutoModeration settings, allowing for more granular control by server administrators.
+
 - **Channel Assignments**: The `"Channels"` section maps each channel name to its corresponding AI persona. This customization allows for tailored interactions based on the specific context or theme of each channel. For example, a channel dedicated to a particular topic might have a persona assigned to match that theme, enhancing the relevance and immersion of user interactions.
 
 - **MaxMemory**: This represents the number of days a memory file for an user is kept. If the user doesn't continue the conversation before this expiration, the memory is erased. This is need to conserve drive space on the hosting server.
@@ -138,7 +142,7 @@ By configuring the configuration file effectively, you ensure that each channel 
 {
     "Default":"Koiki",
     "Welcome":"Koiki",
-    "Moderation":"negotiators",
+    "ModerationArea":"negotiators",
     "AutoModeration":"Yes",
     "PIIModeration":"Yes",
     "Channels":
