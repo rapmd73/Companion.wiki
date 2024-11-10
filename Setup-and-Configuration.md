@@ -128,6 +128,8 @@ The configuration file is crucial for configuring the behavior of the Companion 
 
 The **PIIModeration** parameter is an optional feature that specifically targets messages containing Personally Identifiable Information (PII) within Companion. When set to `"Yes"` or any value other than `"No"`, PIIModeration actively scans user messages for sensitive information, such as phone numbers, credit card details, Social Security Numbers (SSNs), Employer Identification Numbers (EINs), and other identifiable data. This helps protect users' privacy by preventing the inadvertent or intentional sharing of confidential information in public channels. However, due to the specificity of its filters, PIIModeration may occasionally generate false positives, which is why it operates independently from general AutoModeration settings, allowing for more granular control by server administrators.
 
+The **PIIWhitelist** parameter is an optional feature in Companion that enables server administrators to exempt specific channels and users from Personally Identifiable Information (PII) detection. By adding entries to this whitelist, administrators can control which channels and users are excluded from PII scanning. Channels are designated with the `#` prefix (e.g., `#in-the-news`), and users are identified with the `@` prefix (e.g., `@InTheNews`). For example, a configuration of `"PIIWhitelist": "#in-the-news,@InTheNews"` would bypass PII detection in messages posted in the `#in-the-news` channel or by the user `@InTheNews`. This functionality offers administrators the flexibility to manage privacy settings on a per-channel and per-user basis, helping reduce unnecessary scans in trusted environments or low-risk contexts.
+
 - **Channel Assignments**: The `"Channels"` section maps each channel name to its corresponding AI persona. This customization allows for tailored interactions based on the specific context or theme of each channel. For example, a channel dedicated to a particular topic might have a persona assigned to match that theme, enhancing the relevance and immersion of user interactions.
 
 - **MaxMemory**: This represents the number of days a memory file for an user is kept. If the user doesn't continue the conversation before this expiration, the memory is erased. This is need to conserve drive space on the hosting server.
@@ -145,6 +147,7 @@ By configuring the configuration file effectively, you ensure that each channel 
     "ModerationArea":"negotiators",
     "AutoModeration":"Yes",
     "PIIModeration":"Yes",
+    "PIIWhitelist":"#in-the-news,@InTheNews",
     "Channels":
     {
         "koiki":"Koiki",
