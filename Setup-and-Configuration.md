@@ -167,9 +167,10 @@ The file will name will look something like this: **/home/Companion/Servers/Conf
 {
     "OpenAI":"12-1234567890",
     "TogetherAI":"111111111222222233333334444444444",
-    "HuggingFace":"xx12345678901234567890",
+    "HuggingFace":"12345678901234567890",
     "Cohere":"12345678901234567890",
-    "Anthropic":"aabbccccdddddeeeeeeeeeeeeeeeeeeeeeeffffffffffffffffff",
+    "Anthropic":"aabbccccdddddeeeeeeeeeeeeeeeeeffffffffffffffffff",
+    "Perplexity":"11111111112222222222333333333444444444",
     "YouTube":"11111222223333344444"
 }
 ```
