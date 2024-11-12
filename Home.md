@@ -18,6 +18,7 @@ Listed below is the current AI services/products supported (in order of when add
 - Cohere
 - HuggingFace
 - Anthrop\c
+- Perplexity.AI (including citation URLs, if provided)
 
 ## Special Notice
 
