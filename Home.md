@@ -19,6 +19,7 @@ Listed below is the current AI services/products supported (in order of when add
 - HuggingFace
 - Anthrop\c
 - Perplexity.AI (including citation URLs, if provided)
+- OpenRouter.AI
 
 ## Special Notice
 
