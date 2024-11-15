@@ -92,5 +92,5 @@
 
 ### Future Refactoring 
 
-1. [ ] Reorganize scattered forum/thread detection code for improved readability and functionality.
-2. [ ] Enhance configuration management to handle settings more consistently across different servers.
+1. Reorganize scattered forum/thread detection code for improved readability and functionality.
+2. Enhance configuration management to handle settings more consistently across different servers.
