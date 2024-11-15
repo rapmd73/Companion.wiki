@@ -22,22 +22,21 @@
   - Together.AI
   - Cohere (trial key: 1000 free requests/month)
   - HuggingFace (free key: 1000 requests/day; fragmented responses may consume multiple requests per response)
+  - Anthrop\c
+  - Perplexity.AI (including citation URLs, if provided)
+  - OpenRouter.AI
 
 ### Future/In-Progress
-- [ ] Add support for additional AI engines:
-  - Anthropic
+- Add support for additional AI engines:
   - DeepInfra
-  - Google.AI (Genini)
-  - Perplexity.AI
+  - Google.AI (Genini) (Vertex AI)
   - Fireworks.AI
   - OctoML AI
-  - Vertex AI
   - AI21 Labs
   - Azure
   - Anyscale 
   - Replicate 
   - Octo.AI 
-  - OpenRouter.AI
 
 ---
 
