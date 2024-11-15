@@ -73,10 +73,10 @@
 ### Planned Functionalities 
 
 #### Future/In-Progress 
-1. [ ] Implement anti raid/nuke protection to prevent mass message flooding and server raids.
-2. [ ] Set up a ticket management system for handling support tickets within the server.
-3. [ ] Integrate an anti-nudity verification system for image moderation.
-4. [ ] Implement URL verification checks with AbuseIPDB or similar databases for identifying malicious links.
+1. Implement anti raid/nuke protection to prevent mass message flooding and server raids.
+2. Set up a ticket management system for handling support tickets within the server.
+3. Integrate an anti-nudity verification system for image moderation.
+4. Implement URL verification checks with AbuseIPDB or similar databases for identifying malicious links.
 
 ---
 
