@@ -98,7 +98,7 @@ Companion uses JSON for the tokens file. Below is an example for the MAIN token 
 
 ```JSON
 {
-    "Discord":"11111111111111111111.2222222222222222222222",
+    "Discord":"11111111111111111111.2222222222222222222222"
 }
 ```
 
