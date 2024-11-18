@@ -180,6 +180,16 @@ The file will name will look something like this: **/home/Companion/Servers/Conf
 }
 ```
 
+**IMPORTANT**: If you use only Ollama, you must have something like this:
+
+```JSON
+{
+    "Ollama":"No api required"
+}
+```
+
+The value doesn't matter, but the file can **NOT** be empty.
+
 ## Logging
 
 This software logs **all**, including other bots, interactions on the server in the logging folder (**/home/Companion/Server/Logs**) by channel. While this may be disturbing to many, Discord, OpenAI, Ollama, and many other services have requirements that must be fulfilled for any given legal jurisdiction. The Discord bot *Clyde* is an example of how bad AI can go down the wrong path. These logs serve to ensure that any public server can quickly address and correct any errors caused by any AI engine or model as quickly as possible. It is important to remember that this software does/will have *automated* moderation abilities. Such measures must be carefully monitored. The only difference between this bot and any other moderation bot available for Discord is that I have deliberately and publicly made this information openly known. Additionally, direct messages that do not involve the bot cannot be monitored by this software.
