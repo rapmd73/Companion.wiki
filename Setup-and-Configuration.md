@@ -68,6 +68,7 @@ cd /home/GitHub/Companion
 - **Companion.tokens** This file doesn't exist until YOU create it. **JSON** format. Please see below for file layout.
 - **Companion.autofilter** Not necessarily vulgarity, but text that should be automatically remove. Example: URL shorteners.
 - **Companion.scam-urls** This is an example file for domains that are scams/frauds/malicious.
+- **Companion.PIIinstructions** This file is an instruction set that is used to verify is a detection of a phone number has occured. It is meant to ensure false posivives are kept to a minimum. It is CRITICAL that these i nstructions tell the AI that **ONLY** a YES or a NO is resurned. Should not be modifie unless the model does NOT follow these instructions.
 - **install** The installer that create the /home/Companion folder
 - **requirements.txt** The pip3 requirements that will load the neccessry packages.
 - **README.md** This file.
