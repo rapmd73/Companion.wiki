@@ -153,6 +153,14 @@ By configuring the configuration file effectively, you ensure that each channel 
     "AutoModeration":"Yes",
     "PIIModeration":"Yes",
     "PIIWhitelist":"#in-the-news,@InTheNews",
+    "PIIClassifier":
+    {                                                                                     
+        "Instructions":"/home/Companion/Companion.PIIinstructions",
+        "Engine":"OpenRouter",
+        "Model":"meta-llama/llama-3.2-3b-instruct:free",
+        "MaxTokens":"8191",
+        "Timeout":120
+    },
     "Channels":
     {
         "koiki":"Koiki",
