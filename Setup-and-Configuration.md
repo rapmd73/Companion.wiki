@@ -116,11 +116,11 @@ Creating an AI persona involves a multifaceted approach that combines careful pl
 
 Each server now has its own configuration file. 
 
-Under **/home/Compnion/Servers/Config**, you will need to create a server configure file using your server ID.
+Under **/home/Compnion/Servers/Config**, you will need to create a server configure file using **your server (Guild) ID**.
 
 The file will name will look something like this: **/home/Companion/Servers/Config/1234567890/1234567890.cfg**
 
-Be sure to follow [https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID](this article) to get your server ID.
+Be sure to follow [https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID](this article) to get **your** server ID. *Do NOT use the example numbers*.
 
 The configuration file is crucial for configuring the behavior of the Companion system, offering detailed customization for AI interactions within a Discord server. This file includes settings that define default behavior, assign specific personas to various channels, and manage server interactions.
 
