@@ -68,6 +68,7 @@ cd /home/GitHub/Companion
 - **Companion.tokens** This file doesn't exist until YOU create it. **JSON** format. Please see below for file layout.
 - **Companion.autofilter** Not necessarily vulgarity, but text that should be automatically remove. Example: URL shorteners.
 - **Companion.scam-urls** This is an example file for domains that are scams/frauds/malicious.
+- **Companion.EmotionInstructions** This file is a set of instructions carefully crafted to evaluate the emotional resonance of user input. Two macros are in the file so the program can set upper and lower limit of the expected classification. Should not be modified unless the model does NOT follow these instructions.
 - **Companion.PIIinstructions** This file is an instruction set that is used to verify is a detection of a phone number has occured. It is meant to ensure false posivives are kept to a minimum. It is CRITICAL that these instructions tell the AI that **ONLY** a YES or a NO is returned. Should not be modified unless the model does NOT follow these instructions.
 - **install** The installer that create the /home/Companion folder
 - **requirements.txt** The pip3 requirements that will load the neccessry packages.
@@ -137,6 +138,8 @@ The configuration file is crucial for configuring the behavior of the Companion 
 
 - The **PIIClassifier** is set up to verify whether a message contains a phone number by analyzing the context of the text. Since phone numbers are often written in shortened or local formats, there can be a high chance of incorrect results (false positives). To address this, the system uses AI to better understand the context of the message, helping to more accurately determine if a phone number is actually present. The AI engine being used for this task is configurable, allowing any AI engine supported by the Companion platform to be chosen. However, to control costs, free models are recommended.
 
+- **EmotionClassifier**: The emotional classifier is a system that evaluates the emotional tone of a conversation by analyzing the text input. It uses an AI model to assess the sentiment, such as whether the message is positive, negative, or neutral. The system can work with different models and follows instructions stored in a file to guide the analysis. It processes the text within certain limits, such as a maximum number of words and a set time for processing. Based on this analysis, the classifier adjusts the emotional score, allowing the system to respond appropriately and dynamically to the emotional context of the conversation.
+
 - **Channel Assignments**: The `"Channels"` section maps each channel name to its corresponding AI persona. This customization allows for tailored interactions based on the specific context or theme of each channel. For example, a channel dedicated to a particular topic might have a persona assigned to match that theme, enhancing the relevance and immersion of user interactions.
 
 - **MaxMemory**: This represents the number of days a memory file for an user is kept. If the user doesn't continue the conversation before this expiration, the memory is erased. This is need to conserve drive space on the hosting server.
@@ -158,6 +161,14 @@ By configuring the configuration file effectively, you ensure that each channel 
     "PIIClassifier":
     {                                                                                     
         "Instructions":"/home/Companion/Companion.PIIinstructions",
+        "Engine":"OpenRouter",
+        "Model":"meta-llama/llama-3.2-3b-instruct:free",
+        "MaxTokens":"8191",
+        "Timeout":120
+    },
+    "EmotionClassifier":
+    {
+        "Instructions":"/home/Companion/Companion.EmotionInstructions",
         "Engine":"OpenRouter",
         "Model":"meta-llama/llama-3.2-3b-instruct:free",
         "MaxTokens":"8191",
