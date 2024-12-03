@@ -15,9 +15,11 @@ For the purposes of demonstration, please watch this video on how to get an Open
 
 [Getting an OpenAI token](https://youtu.be/c0-lFHtE-bo?si=cMXaF9rWquqTSit2)
 
-1. You **MUST** have the AI (artificial intelligence) API or service set up **BEFORE** you can complete the setup and configuration. Ideally, you should do that **NOW**.
+You **MUST** have the AI (artificial intelligence) API or service set up **BEFORE** you can complete the setup and configuration. Ideally, you should do that **NOW**.
 
-1. **ALWAYS keep backps of your coniguration files... ALWAYS!**
+**CRITICAL**: **ALWAYS keep backps of your coniguration files... ALWAYS!**
+
+You can easily spend months working on and building AI personas. The level of detail and work that goes into each persona is extensive. Do **NOT** take chances. There is nothing worse then getting a persona to *finally* come together, just to have something catastrophic happen. Also, please consider the time and effort to collect your tokens for each of the services you use. *Take the time*, ***make the time***, to keep backups of these files.
 
 ## Unique Features
 
