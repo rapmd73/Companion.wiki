@@ -11,6 +11,10 @@ You must have your Discord token. Please watch this video, starting at the 7:12 
 
 [Getting a Discord token](https://youtu.be/RKSVx3V6CsU?si=84mIPwLNH8YA1E3D&t=7m12s)
 
+For the purposes of demonstration, please watch this video on how to get an OpenAI token. New accounts get some free credits, so its a wonderful way to get started.
+
+[Getting an OpenAI token](https://youtu.be/c0-lFHtE-bo?si=cMXaF9rWquqTSit2)
+
 1. You **MUST** have the AI (artificial intelligence) API or service set up **BEFORE** you can complete the setup and configuration. Ideally, you should do that **NOW**.
 
 1. **ALWAYS keep backps of your coniguration files... ALWAYS!**
