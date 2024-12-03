@@ -7,6 +7,10 @@ use all supported services simultaneously. Companion also supports multiple mode
 
 **IMPORTANT**: 
 
+You must have your Discord token. Please watch this video, starting at the 7:12 mark, to learn how to get your token.
+
+[Getting a Discord token](https://youtu.be/RKSVx3V6CsU?si=84mIPwLNH8YA1E3D&t=7m12s)
+
 1. You **MUST** have the AI (artificial intelligence) API or service set up **BEFORE** you can complete the setup and configuration. Ideally, you should do that **NOW**.
 
 1. **ALWAYS keep backps of your coniguration files... ALWAYS!**
