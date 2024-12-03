@@ -150,6 +150,8 @@ The configuration file is crucial for configuring the behavior of the Companion 
 
 - **EmotionClassifier**: The emotional classifier is a system that evaluates the emotional tone of a conversation by analyzing the text input. It uses an AI model to assess the sentiment, such as whether the message is positive, negative, or neutral. The system can work with different models and follows instructions stored in a file to guide the analysis. It processes the text within certain limits, such as a maximum number of words and a set time for processing. Based on this analysis, the classifier adjusts the emotional score, allowing the system to respond appropriately and dynamically to the emotional context of the conversation.
 
+- **AgeLEETClassifier**: The age detection classifier is designed to identify attempts to uncover someone’s age, even when users employ methods like leet speak or creative phrasing to bypass filters. By analyzing the context of messages, the system uses AI to interpret subtle or unconventional patterns, improving detection accuracy. It operates with customizable settings to suit various needs and is optimized to balance effectiveness with cost efficiency, recommending free models for deployment whenever possible.
+
 - **Channel Assignments**: The `"Channels"` section maps each channel name to its corresponding AI persona. This customization allows for tailored interactions based on the specific context or theme of each channel. For example, a channel dedicated to a particular topic might have a persona assigned to match that theme, enhancing the relevance and immersion of user interactions.
 
 - **MaxMemory**: This represents the number of days a memory file for an user is kept. If the user doesn't continue the conversation before this expiration, the memory is erased. This is need to conserve drive space on the hosting server.
@@ -181,6 +183,14 @@ By configuring the configuration file effectively, you ensure that each channel 
         "Instructions":"/home/Companion/Companion.EmotionInstructions",
         "Engine":"OpenRouter",
         "Model":"meta-llama/llama-3.2-3b-instruct:free",
+        "MaxTokens":"8191",
+        "Timeout":120
+    },
+    "AgeLEETClassifier":
+    {                                   
+        "Instructions":"/home/Companion/Companion.LEETInstructions",
+        "Engine":"OpenRouter",
+        "Model":"nousresearch/hermes-3-llama-3.1-405b:free",
         "MaxTokens":"8191",
         "Timeout":120
     },
