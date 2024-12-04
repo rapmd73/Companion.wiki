@@ -4,7 +4,7 @@ This is the actual discord bot. This section will go through the installation an
 
 It supports OpenAI, Together.AI,  and Ollama currently. If you use Ollama, you must have the Ollama server running. You can use all supported services simultaneously. Companion also supports multiple models running at once.
 
-Please wwatch this video first: [Installing and configuring Companion](https://youtu.be/Z2OSHdjDqdU)
+Please watch this video first: [Installing and configuring Companion](https://youtu.be/Z2OSHdjDqdU)
 
 **IMPORTANT**: 
 
