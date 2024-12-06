@@ -71,7 +71,7 @@
 - **Personal Information Detection**:
   - Identifies email, phone numbers, SSN, EIN, and credit card numbers.
   - Enhanced with AI classifiers.  
-- **URL Verification**: Uses AbuseIPDB or similar databases.  
+- **URL Verification**: Uses AbuseIPDB.  
 
 ---
 
