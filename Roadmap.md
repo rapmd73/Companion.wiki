@@ -77,7 +77,9 @@
 
 ## Classifiers for Moderation
 
-### Categories (Planned), Still considering classifiers that add reactions or take action. Perhaps a combination based upon Discord policies. Profanity is filtered already in SFW channels.
+### Categories (Planned),
+
+Still considering classifiers that add reactions or take action. Perhaps a combination based upon Discord policies. Profanity is filtered already in SFW channels.
 
 - **Toxicity**  
 - **Severe Toxicity**  
