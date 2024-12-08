@@ -1,4 +1,4 @@
-# **CIMS Classifier User Guide**
+# **Content Identification/Moderation System**
 
 This guide provides detailed instructions and explanations for configuring, using, and understanding the CIMS Classifier. The classifier is a tool designed to evaluate messages based on pre-defined categories and take specific actions based on its configuration.
 
