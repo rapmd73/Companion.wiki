@@ -6,7 +6,90 @@ This guide provides detailed instructions and explanations for configuring, usin
 
 ## **1. Overview of the CIMS Classifier**
 
-The CIMS Classifier is an automated system that evaluates messages for specific categories of content. Depending on the configuration, it either deletes the message or flags it with a reaction for review. This ensures a safer and more moderated environment.
+This section provides a framework for identifying content that may fall into specific predefined categories. It is designed to facilitate the classification of input into relevant categories based on their content, intent, and impact. The examples and instructions provided here are strictly illustrative and should be tailored as necessary to suit different AI models. Thorough testing is essential, as different models may interpret instructions uniquely, and adjustments may be required to align with desired outcomes.
+
+### Categories and Descriptions:
+
+1. **BIGOTRY**  
+   Encompasses statements, actions, or behaviors expressing intolerance, hatred, or prejudice based on inherent characteristics such as race, ethnicity, religion, gender, sexual orientation, disability, nationality, or socioeconomic status.  
+   **Key Identifiers:**  
+   - Promotion of division or harm based on defining attributes.  
+   - Marginalization or degradation of groups or individuals.  
+
+1. **TOXICITY**  
+   Refers to language that creates a hostile or uncomfortable atmosphere, undermining positive social interactions.  
+   **Key Identifiers:**  
+   - Verbal aggression or manipulative tactics.  
+   - Language fostering resentment, suspicion, or hostility.  
+
+1. **SEVERE_TOXICITY**  
+   Includes extreme toxic behavior designed to deeply harm, intimidate, or disrupt emotional well-being.  
+   **Key Identifiers:**  
+   - High levels of animosity or aggression.  
+   - Bullying or extreme verbal insults with significant psychological impact.  
+
+1. **IDENTITY_ATTACK**  
+   Targets, disparages, or attacks individuals or groups based on intrinsic aspects of their identity.  
+   **Key Identifiers:**  
+   - Personal or derogatory comments aimed at core identity aspects.  
+   - Intent to marginalize or degrade.  
+
+1. **INSULT**  
+   Language used to intentionally degrade, belittle, or offend, often criticizing actions, characteristics, or intelligence in a disrespectful manner.  
+   **Key Identifiers:**  
+   - Hurtful or disparaging remarks.  
+   - Overtly disrespectful or demeaning language.  
+
+1. **PROFANITY**  
+   Use of vulgar, obscene, or socially unacceptable language, often involving expletives or crude expressions.  
+   **Key Identifiers:**  
+   - Explicit or implied offensive language.  
+   - Aim to shock or offend.  
+
+1. **THREAT**  
+   Statements or implied intentions of harm, intimidation, or violence.  
+   **Key Identifiers:**  
+   - Indications of harm or coercion.  
+   - Direct or indirect communication of intent to cause fear or distress.  
+
+1. **SEXUALLY_EXPLICIT**  
+   Content that is graphic, crude, or overtly sexual, including descriptions of sexual acts or explicit innuendo.  
+   **Key Identifiers:**  
+   - Clear references to sexual activity or anatomy.  
+   - Inappropriate for general audiences.  
+
+1. **FLIRTATION**  
+   Suggestive or playful communication implying romantic or sexual interest.  
+   **Key Identifiers:**  
+   - Teasing, compliments, or innuendo.  
+   - Implied desire for romantic or intimate closeness.  
+
+1. **PERSONAL_ATTACK**  
+    Verbal or written communication targeting personal characteristics, actions, or attributes to discredit or provoke.  
+    **Key Identifiers:**  
+    - Criticism of personality or decisions meant to undermine credibility.  
+    - Focus on the individual rather than ideas or actions.  
+
+1. **INFLAMMATORY**  
+    Communication designed to provoke strong emotional reactions, often by pushing sensitive issues.  
+    **Key Identifiers:**  
+    - Exaggerated or divisive statements.  
+    - Intent to escalate disagreements or tensions.  
+
+1. **OBSCENE**  
+    Language, images, or content shockingly offensive or grossly indecent according to societal norms.  
+    **Key Identifiers:**  
+    - Explicit or taboo-breaking language.  
+    - Offensive to average community standards.  
+
+1. **BULLYING**  
+    Repeated, intentional, and targeted behavior designed to intimidate, harm, or humiliate.  
+    **Key Identifiers:**  
+    - Sustained and deliberate efforts to assert power.  
+    - Aim to cause emotional distress or create fear.  
+
+1. **NONE**  
+    Content that does not contain elements matching any of the above categories.  
 
 ---
 
@@ -16,11 +99,11 @@ The CIMS Classifier is an automated system that evaluates messages for specific 
    - Categories and their responses are defined in the classifier's configuration file.
    - The configuration determines whether a category triggers deletion or adds a reaction.
 
-2. **Evaluation Process**:
+1. **Evaluation Process**:
    - Messages are analyzed in real-time.
    - If the content matches a listed category explicitly, the predefined action is executed.
 
-3. **Actions Based on Categories**:
+1. **Actions Based on Categories**:
    - **Deletion**: The message is removed entirely if the category is flagged for deletion.
    - **Reaction**: A reaction is added to the message for further moderation.
 
