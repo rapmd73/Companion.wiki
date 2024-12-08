@@ -122,12 +122,12 @@ Below is an example configuration snippet with explanations:
 ```json
 "CIMSClassifier": 
 {
-    "Instructions": "/home/Companion/Companion.CIMSInstructions",  // Path to the instruction file
-    "Engine": "OpenAI",                                           // AI engine used for classification
-    "Model": "gpt-4o-mini",                                       // Model for message evaluation
-    "MaxTokens": "8191",                                          // Maximum tokens for processing
-    "SEVERE_TOXICITY": "Yes",                                     // Category trigger for deletion
-    "Timeout": 120                                                // Timeout in seconds for processing
+    "Instructions": "/home/Companion/Companion.CIMSInstructions",
+    "Engine": "OpenAI",
+    "Model": "gpt-4o-mini",
+    "MaxTokens": "8191",
+    "SEVERE_TOXICITY": "Yes",
+    "Timeout": 120
 }
 ```
 
