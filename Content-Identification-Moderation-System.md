@@ -121,6 +121,14 @@ This section provides a framework for identifying content that may fall into spe
 
 ## **3. Configuration Instructions**
 
+In configuring the Content Identification and Moderation System (CIMS), the CIMS instruction file plays a critical role in ensuring that the system operates as intended. This file serves as the foundational guide for how content should be classified, filtered, and processed. It outlines the rules and parameters that the system uses to determine what constitutes harmful, toxic, or inappropriate content, and it’s vital to verify that these instructions align precisely with the goals and standards you’ve set for your community. 
+
+The instructions provided within the CIMS file are strictly for example purposes. While they offer a general framework for building the system, they should not be implemented in any live environment without thorough testing and adjustment. The example instructions are designed to give you a starting point, but they are not universally applicable. Every community has unique needs, and the sensitivity and criteria for content classification can vary widely depending on the culture of the server, the types of discussions it hosts, and the specific boundaries set for acceptable behavior.
+
+Careful tuning is essential. It’s important to assess how the system responds to different inputs, especially edge cases or ambiguous content that may not be clearly defined in the instructions. Testing should focus on ensuring that content is classified correctly across all categories, from identifying harmful language to handling subtle variations in how offensive material may be expressed. Without careful testing, the instructions might inadvertently allow harmful content to slip through or cause false positives, where benign content is incorrectly flagged.
+
+Ultimately, the configuration of the CIMS instruction file must be approached with caution. The example instructions should serve only as a guide during the initial setup phase. It’s essential to tailor the file to fit the specific needs of your community, regularly testing and refining it to improve its accuracy and effectiveness. Only by ensuring that the instructions are thoroughly vetted and continuously adjusted can you maintain a moderation system that provides the best protection for your server.
+
 To set up and modify the classifier, follow these steps:
 
 ### **a. Locate the Configuration File**
