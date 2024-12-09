@@ -2,7 +2,7 @@
 
 This guide provides detailed instructions and explanations for configuring, using, and understanding the CIMS Classifier. The classifier is a tool designed to evaluate messages based on pre-defined categories and take specific actions based on its configuration.
 
-### Special note on testing different model carefully
+### Special note on testing different models carefully
 
 When selecting models for content moderation and classification, it’s important to focus on how well they adhere to the established instructions of the system. While minor issues, such as the occasional addition of symbols like asterisks or commas, can be easily addressed through simple filtration, the real challenge lies in models that fail to comply with the fundamental structure and classification requirements of the system. This type of failure is not just a technical hiccup; it can be extremely dangerous to the underlying purpose of the classifier.
 
