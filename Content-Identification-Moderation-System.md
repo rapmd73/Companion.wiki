@@ -117,7 +117,8 @@ To set up and modify the classifier, follow these steps:
 The configuration file is typically found at `/home/Companion/Companion.CIMSInstructions`.
 
 ### **b. Understand Configuration Parameters**
-Below is an example configuration snippet with explanations:
+
+This example would go in your server or AI persona config file. Below is an example configuration snippet with explanations:
 
 ```json
 "CIMSClassifier": 
