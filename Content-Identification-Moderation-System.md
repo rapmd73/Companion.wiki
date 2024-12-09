@@ -2,6 +2,16 @@
 
 This guide provides detailed instructions and explanations for configuring, using, and understanding the CIMS Classifier. The classifier is a tool designed to evaluate messages based on pre-defined categories and take specific actions based on its configuration.
 
+### Special note on testing different model carefully
+
+When selecting models for content moderation and classification, it’s important to focus on how well they adhere to the established instructions of the system. While minor issues, such as the occasional addition of symbols like asterisks or commas, can be easily addressed through simple filtration, the real challenge lies in models that fail to comply with the fundamental structure and classification requirements of the system. This type of failure is not just a technical hiccup; it can be extremely dangerous to the underlying purpose of the classifier.
+
+When a model ignores or misinterprets the classification system entirely, it risks allowing harmful content to slip through without being flagged. Content that should be categorized as **BIGOTRY**, **TOXICITY**, or **BULLYING** may go unnoticed, leaving users exposed to material that could be damaging or offensive. This undermines the core goal of the system, which is to create a safer, more respectful space for users. Such failures disrupt the trust users place in the platform, as the effectiveness of the moderation system becomes questionable. If harmful content is not appropriately identified and managed, the system’s ability to protect users diminishes, resulting in an environment where negative behaviors are either perpetuated or ignored.
+
+The impact of this can ripple throughout the platform, creating inconsistencies in how content is moderated. When some content is flagged while other harmful content is not, it leads to confusion and frustration, making the system seem unreliable or, worse, unjust. In the worst-case scenario, it may allow hate speech or toxic interactions to flourish, damaging the overall atmosphere of the platform. Over time, the failure to catch this kind of content erodes user trust, making them feel unsafe and unwelcome. Ultimately, these failures compromise the integrity of the system and threaten the safety of the community at large.
+
+Given these potential risks, it is absolutely critical to rigorously test the model within the classifier before it is deployed to ensure it functions properly and as expected. A model that does not behave as intended can have severe consequences, undermining the very purpose of content moderation. In the context of a Discord server, this testing is especially important to ensure that your community remains protected from harmful content. Without proper validation and fine-tuning, the model might fail to flag inappropriate material, leaving your server vulnerable to disruptive or toxic interactions. The safety of the members and the integrity of the community rely on a classifier that works seamlessly, consistently, and accurately.
+
 ---
 
 ## **1. Overview of the CIMS Classifier**
