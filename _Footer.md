@@ -1,0 +1,1 @@
+[ScrapingAnt](https://scrapingant.com/?ref=zmywy2i) is a web page retrieval service. This is an affiliate link. IF you puchase services from this company using the link provided on this page, I will receive a small amount of compensation. ALL received compensation goes strictly to covering the expenses of continued developement of this software, not personal profit.
