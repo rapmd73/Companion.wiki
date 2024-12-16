@@ -23,7 +23,7 @@ Listed below is the current AI services/products supported (in order of when add
 
 ## Supported Special Services
 
-[ScrapingAnt](https://scrapingant.com/?ref=zmywy2i) This service extend the http web serves available for Companion. It is **optional**, but can really enrich your community for more difficult web sites when using the %http command. The service offers a free plan this is quite generous. 
+[ScrapingAnt](https://scrapingant.com/?ref=zmywy2i) is a service that extends the http web functionality available for Companion. It is **optional**, but can really enrich your community for more difficult web sites when using the %http command. The service offers a free plan that is quite generous. 
 
 ## Special Notice
 
