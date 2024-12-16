@@ -218,9 +218,12 @@ The file will name will look something like this: **/home/Companion/Servers/Conf
     "Anthropic":"123456789012345678901111111111222222233333333",
     "Perplexity":"11111111112222222222333333333444444444",
     "OpenRouter":"111111111112222222222222223333333333333344444444444",
+    "ScrapingAnt":"1111112222222333333333444444",
     "YouTube":"11111222223333344444"
 }
 ```
+
+[ScrapingAnt](https://scrapingant.com/?ref=zmywy2i) is strictly **optional** and does ofer a free plan.
 
 **IMPORTANT**: If you use only Ollama, you must have something like this:
 
