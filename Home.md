@@ -21,6 +21,10 @@ Listed below is the current AI services/products supported (in order of when add
 - Perplexity.AI (including citation URLs, if provided)
 - OpenRouter.AI
 
+## Supported Special Services
+
+[ScrapingAnt](https://scrapingant.com/?ref=zmywy2i) This service extend the http web serves available for Companion. It is **optional**, but can really enrich your community for more difficult web sites when using the %http command. The service offers a free plan. Disclosure: This is an affiliate that helps cover the expenses of continued development of this software.
+
 ## Special Notice
 
 I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com/). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through [Koiki](https://github.com/rapmd73/Companion/wiki/Koiki) and my other AI personas, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
