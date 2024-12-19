@@ -16,10 +16,10 @@ As part of this initiative, Newshound ensures transparency by including links to
 
 For those interested in exploring AI legislation, here are some helpful resources:  
 
-- [[Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)  
-- [[US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)  
-- [[AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)  
-- [[FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)  
+- [Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)
+- [US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)  
+- [AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)
+- [FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)
 
 This research project, while personal in nature, stems from over 40 years of experience in programming, knowledge bases, and natural language processing. It does not claim ownership of original news content, ensuring proper attribution and maintaining copyright integrity.  
 
