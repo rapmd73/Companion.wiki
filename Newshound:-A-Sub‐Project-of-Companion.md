@@ -1,28 +1,28 @@
 # Newshound: A Sub-Project of Companion  
 
-Newshound is an extension of the Companion AI framework, designed to explore the humanization of artificial intelligence in news reporting. Operating on both Discord and Reddit, Newshound bridges the gap between emotionless automation and genuine, human-like interaction. While Companion focuses on dynamic persona creation and server moderation, Newshound delves into a specific domain—crafting AI-driven summaries of news articles that feel authentic and relatable.  
+Newshound is an extension of the Companion AI framework, created to examine the humanization of artificial intelligence in news reporting. Functioning on Discord, Newshound bridges the divide between emotionless automation and authentic, human-like interaction. While Companion focuses on dynamic persona creation and server moderation, Newshound targets a specific domain—producing AI-driven news summaries that feel natural and relatable.  
 
-The core goal of Newshound is not to replace human journalists but to demonstrate that machines can emulate human emotional analogs while performing specific tasks. In a world where AI is ubiquitous, Newshound serves as a proof of concept that technology can simulate empathy, engagement, and genuine interest in its interactions.  
+The primary objective of Newshound is not to replace human journalists but to showcase how machines can simulate human emotional responses while performing specialized tasks. In an age where AI is omnipresent, Newshound stands as a proof of concept that technology can reflect empathy, engagement, and genuine interest in its interactions.  
 
-This project raises critical questions about the future of AI, such as:  
+This project invites consideration of critical questions surrounding AI's future, such as:  
 
-- What defines life or humanity?  
-- How should we ethically integrate AI into our daily lives?  
-- How do we hold creators accountable for the impact of their tools?  
+- What defines humanity or life?  
+- How can we ethically integrate AI into daily life?  
+- How do we hold developers accountable for the effects of their creations?  
 
-These questions are central to ongoing technological progress and the societal challenges it introduces. Newshound encourages open discussion on these topics, aiming to prompt thoughtful dialogue about the roles and responsibilities tied to advancing AI.  
+These questions are at the heart of technological advancement and its associated societal challenges. Newshound seeks to foster open conversations on these issues, encouraging thoughtful dialogue on AI’s roles and the responsibilities tied to its progression.  
 
-As part of this initiative, Newshound ensures transparency by including links to original sources for all summarized articles. The AI models used are trained on language data several years old and are explicitly instructed to avoid regurgitating current events, except for numerical facts and figures. This ensures relevance and accuracy without compromising the integrity of copyrighted content.  
+To maintain transparency, Newshound includes links to original sources for all summarized articles. The AI models used are trained on data that is several years old and are programmed to avoid reproducing contemporary events, except for numerical facts and figures. This ensures relevance and accuracy while respecting the integrity of copyrighted material.  
 
-For those interested in exploring AI legislation, here are some helpful resources:  
+For further exploration of AI legislation, the following resources are available:  
 
-- [Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)
-- [US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)  
-- [AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)
-- [FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)
+- [[Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)  
+- [[US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)  
+- [[AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)  
+- [[FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)  
 
-This research project, while personal in nature, stems from over 40 years of experience in programming, knowledge bases, and natural language processing. It does not claim ownership of original news content, ensuring proper attribution and maintaining copyright integrity.  
+This initiative, while personal in scope, is grounded in over 40 years of experience in programming, knowledge systems, and natural language processing. It does not claim ownership of original news content, ensuring appropriate attribution and respect for copyright laws.  
 
-Newshound is more than a technical exercise—it is a philosophical exploration. By understanding AI's capabilities and limitations, we aim to equip humanity to use this technology wisely. As the saying goes: any tool in the hands of a master craftsman can create masterpieces, but in the hands of a psychopath, it can lead to disaster.  
+Newshound is more than a technical endeavor—it is a philosophical exploration. By delving into the capabilities and boundaries of AI, we hope to empower humanity to harness this technology responsibly. As the saying goes: a tool in the hands of a master craftsman can create masterpieces, but in the hands of a psychopath, it can lead to destruction.  
 
-I welcome your feedback, critiques, and insights into Newshound’s ability to summarize articles and emulate human-like interactions. Together, we can better understand this evolving technology and its potential impact on our world.  
+Your feedback, critiques, and insights into Newshound’s ability to summarize articles and emulate human-like interactions are invaluable. Together, we can deepen our understanding of this evolving technology and its potential to shape our world.
