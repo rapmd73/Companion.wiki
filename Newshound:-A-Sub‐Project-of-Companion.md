@@ -2,6 +2,8 @@
 
 Newshound is an extension of the Companion AI framework, created to examine the humanization of artificial intelligence in news reporting. Functioning on Discord, Newshound bridges the divide between emotionless automation and authentic, human-like interaction. While Companion focuses on dynamic persona creation and server moderation, Newshound targets a specific domain—producing AI-driven news summaries that feel natural and relatable.  
 
+![Newshound Demo](https://rapmd.net/Companion/NHDemo.jpg)
+
 The primary objective of Newshound is not to replace human journalists but to showcase how machines can simulate human emotional responses while performing specialized tasks. In an age where AI is omnipresent, Newshound stands as a proof of concept that technology can reflect empathy, engagement, and genuine interest in its interactions.  
 
 This project invites consideration of critical questions surrounding AI's future, such as:  
