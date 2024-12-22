@@ -25,8 +25,4 @@ This research project, while personal in nature, stems from over 40 years of exp
 
 Newshound is more than a technical exercise—it is a philosophical exploration. By understanding AI's capabilities and limitations, we aim to equip humanity to use this technology wisely. As the saying goes: any tool in the hands of a master craftsman can create masterpieces, but in the hands of a psychopath, it can lead to disaster.  
 
-We welcome your feedback, critiques, and insights into Newshound’s ability to summarize articles and emulate human-like interactions. Together, we can better understand this evolving technology and its potential impact on our world.  
-
----
-
-Discover the **[Newshound subreddit](https://www.reddit.com/r/NewshoundAI/)**, a subreddit dedicated to exploring the humanization of artificial intelligence in news reporting. Here, you’ll find a unique blend of AI-generated article summaries designed to emulate genuine, human-like engagement while sparking thoughtful discussions about the role of AI in our daily lives. Whether you're curious about cutting-edge technology, intrigued by the ethical questions surrounding AI, or simply looking to see how machines can mimic humanity, Newshound offers a space to learn, share, and engage. Join the conversation and help shape the future of AI!
+I welcome your feedback, critiques, and insights into Newshound’s ability to summarize articles and emulate human-like interactions. Together, we can better understand this evolving technology and its potential impact on our world.  
