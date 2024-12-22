@@ -16,10 +16,10 @@ To maintain transparency, Newshound includes links to original sources for all s
 
 For further exploration of AI legislation, the following resources are available:  
 
-- [[Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)  
-- [[US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)  
-- [[AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)  
-- [[FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)  
+- [Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)
+- [US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)  
+- [AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)  
+- [FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)
 
 This initiative, while personal in scope, is grounded in over 40 years of experience in programming, knowledge systems, and natural language processing. It does not claim ownership of original news content, ensuring appropriate attribution and respect for copyright laws.  
 
