@@ -162,8 +162,6 @@ The configuration file is crucial for configuring the behavior of the Companion 
 
 - The **AgeLEETWhitelist** parameter is an optional feature in Companion that enables server administrators to exempt specific channels and users from the AgeLEETClassifier’s detection of attempts to uncover someone’s age. By adding entries to this whitelist, administrators can control which channels and users are excluded from age detection scanning. Channels are designated with the `#` prefix (e.g., `#chat-room`), and roles are identified with the `@` prefix (e.g., `@visitor`). To specify an exact user ID, use the `!` prefix (e.g., `!123456789012345678`).  
 
-   **Using the exact user ID is the most secure approach, as Discord allows users to change their display names freely. By specifying the user ID, administrators ensure that only the intended individual is exempt from age detection scanning, regardless of any changes to their display name.**  
-
    **It is critical to note that the `AgeLEETWhitelist` should only be used for the most trusted individuals and channels on a server. Whitelisting bypasses an important safety mechanism, and improper use could compromise the effectiveness of age detection safeguards. Administrators should carefully evaluate whether exemptions are truly necessary in each case.**  
 
    For example, a configuration of `"AgeLEETWhitelist": "#chat-room,@visitor,!123456789012345678"` would bypass age detection scanning in messages posted in the `#chat-room` channel, by the role `@visitor`, or by the user with the exact ID `123456789012345678`.  
