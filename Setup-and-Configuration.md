@@ -186,6 +186,8 @@ The configuration file is crucial for configuring the behavior of the Companion 
 
 - **Interaction Control**: The default persona is used for overarching management and moderation, while personas will only engage with users in channels where they are explicitly listed. This prevents excessive or unsolicited responses from the AI, helping to maintain a focused and relevant interaction experience.
 
+- **AllowAnagramSolver**, **AllowYTTags**, **AllowHTTP**: The three items are like the whitelists above, but specify who or where Companion's special commands can be used. This can be restricted by users, roles, or channels to ensure Companion can not be used as a raid weapon.
+
 By configuring the configuration file effectively, you ensure that each channel and interaction is managed by the appropriate persona, enhancing user engagement and maintaining control over the frequency and context of AI responses.
 
 #### Example
@@ -222,6 +224,7 @@ By configuring the configuration file effectively, you ensure that each channel 
         "MaxTokens":"8191",
         "Timeout":120
     },
+    "AllowAnagramSolver":"#games",
     "Channels":
     {
         "koiki":"Koiki",
