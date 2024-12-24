@@ -158,6 +158,7 @@ This example would go in your server or AI persona config file. Below is an exam
 5. **Categories (e.g., `SEVERE_TOXICITY`)**:
    - If set to `Yes`, messages matching this category will be deleted.
    - If not explicitly listed, matching messages will be flagged with a reaction.
+   - Categories supported are [here](https://github.com/rapmd73/Companion/wiki/Content-Identification-Moderation-System#categories-and-descriptions). Case and spelling must match. If you would like an addition category added, please open a [support ticket](https://github.com/rapmd73/Companion/issues).
 6. **`Timeout`**: The maximum time allowed for a message to be processed.
 
 ---
