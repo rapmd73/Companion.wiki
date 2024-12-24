@@ -72,23 +72,15 @@
   - Identifies email, phone numbers, SSN, EIN, and credit card numbers.
   - Enhanced with AI classifiers.  
 - **URL Verification**: Uses AbuseIPDB.  
-
----
-
-## Classifiers for Moderation
-
-### Categories (Planned),
-
-Still considering classifiers that add reactions or take action. Perhaps a combination based upon Discord policies. Profanity is filtered already in SFW channels.
-
-- **Toxicity**  
-- **Severe Toxicity**  
-- **Identity Attack**  
-- **Insult**  
-- **Profanity**  
-- **Threat**  
-- **Sexually Explicit**  
-- **Flirtation**  
-- **Personal Attack**  
-- **Inflammatory**  
-- **Obscene**
+- Content Identification/Moderation system:
+  - **Toxicity**  
+  - **Severe Toxicity**  
+  - **Identity Attack**  
+  - **Insult**  
+  - **Profanity**  
+  - **Threat**  
+  - **Sexually Explicit**  
+  - **Flirtation**  
+  - **Personal Attack**  
+  - **Inflammatory**  
+  - **Obscene**
