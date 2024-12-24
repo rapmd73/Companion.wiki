@@ -72,7 +72,7 @@
   - Identifies email, phone numbers, SSN, EIN, and credit card numbers.
   - Enhanced with AI classifiers.  
 - **URL Verification**: Uses AbuseIPDB.  
-- Content Identification/Moderation system:
+- [Content Identification/Moderation system](https://github.com/rapmd73/Companion/wiki/Content-Identification-Moderation-System):
   - **Toxicity**  
   - **Severe Toxicity**  
   - **Identity Attack**  
