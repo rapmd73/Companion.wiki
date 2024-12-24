@@ -132,7 +132,7 @@ Ultimately, the configuration of the CIMS instruction file must be approached wi
 To set up and modify the classifier, follow these steps:
 
 ### **a. Locate the Configuration File**
-The configuration file is typically found at `/home/Companion/Companion.CIMSInstructions`.
+The configuration file is typically found at `/home/Companion/Companion.CIMSInstructions`. **IMPORTANT**: Please make a **COPY** as all files provided will be **OVERWRITTEN** when updates are done.
 
 ### **b. Understand Configuration Parameters**
 
