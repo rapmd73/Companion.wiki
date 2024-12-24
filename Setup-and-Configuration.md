@@ -20,6 +20,8 @@ You **MUST** have the AI (artificial intelligence) API or service set up **BEFOR
 
 You can easily spend months working on and building AI personas. The level of detail and work that goes into each persona is extensive. Do **NOT** take chances. There is nothing worse then getting a persona to *finally* come together, just to have something catastrophic happen. Also, please consider the time and effort to collect your tokens for each of the services you use. *Take the time*, ***make the time***, to keep backups of these files.
 
+**Please remember that files that come with the default installation WILL be OVERWRITTEN during updates. Please make copies and work with those for classifier instructions and personas.**
+
 ## Unique Features
 
 Unlock the full potential of Companion, your Discord chat bot, with seamless persona management.
