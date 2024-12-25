@@ -16,6 +16,22 @@ Newshound encourages the public to consider the following critical questions:
 
 By sparking dialogue around these questions, Newshound positions itself as both a technological tool and a catalyst for philosophical exploration.  
 
+## How Newshound Functions  
+
+When Newshound connects to a Discord server, it first checks if a **NewsHound** category exists. If not, this category is automatically created and set to **read-only** for public users, ensuring a controlled environment for news dissemination.  
+
+### Article Classification and Channel Management  
+
+1. **Dynamic Channel Creation:**  
+   As news articles are processed and summarized, each article is classified based on its content. Newshound uses these classifications to create dedicated channels as necessary, grouping related news topics for better organization.  
+
+2. **Automated Cleanup:**  
+   To maintain server cleanliness and adhere to Discord’s channel limits:  
+   - Channels that have not received a news update within **three days** are automatically removed.  
+   - If a server has reached its maximum allowed channels, the **channel with the oldest entries** is removed to make space for new channels.  
+
+This dynamic channel management ensures a streamlined user experience and prevents servers from becoming cluttered.  
+
 ## Key Features  
 
 1. **Natural and Relatable Summaries:**  
@@ -27,8 +43,8 @@ By sparking dialogue around these questions, Newshound positions itself as both 
 3. **Aging Data Sets for Neutrality:**  
    The AI models used in Newshound are trained on data that is several years old, excluding contemporary events from its database. This approach ensures that Newshound provides accurate, unbiased summaries without infringing on sensitive, real-time reporting.  
 
-4. **AI Ethics and Responsibility:**  
-   Newshound is designed with ethical AI practices in mind. It avoids sensationalism, refrains from spreading misinformation, and emphasizes user education on how the technology works.  
+4. **Dynamic Server Integration:**  
+   Newshound’s ability to classify articles and manage channels dynamically allows for seamless integration into Discord servers, making it adaptable to varying server sizes and configurations.  
 
 ## Technical Insights  
 
@@ -69,7 +85,7 @@ Through innovation and introspection, Newshound seeks to empower humanity to wie
 
 For those interested in exploring the ethical, legal, and societal aspects of AI, the following resources provide valuable insights:  
 - [Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)
-- [US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html)  
+- [US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html) 
 - [AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)
 - [FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)
 
