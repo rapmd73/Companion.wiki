@@ -33,7 +33,9 @@ This analysis focuses on the relationship between cost and average response time
 This table is not intended to reflect the comprehensiveness of the models or their capabilities. For instance, models such as OpenAI's GPT-4 and Anthropic's Claude feature **128K token context windows**, far exceeding smaller models like Ollama's TinyLlama, which offers an **8K token limit**. This comparison is purely based on cost and response time relative to usage frequency.  
 
 ## **Cost vs. Usage**  
-Usage trends reveal that more frequently used models, like OpenAI's GPT-4o-mini, tend to be more cost-effective. However, certain models, such as Ollama’s TinyLlama, incur additional expenses due to self-hosting factors like electricity, maintenance, and infrastructure.  
+Usage trends reveal that more frequently used models, like OpenAI's GPT-4o-mini, tend to be more cost-effective. However, certain models, such as Ollama’s TinyLlama, incur additional expenses due to self-hosting factors like electricity, maintenance, and infrastructure.
+
+Considerations were also based on **rate limits** and the **functionality within those limits**. Some models have strict usage caps or throttling that impact how efficiently they can be leveraged over time. For example, models with lower rate limits may require more careful management to avoid disruptions, while models with higher limits may allow for more continuous use without encountering performance bottlenecks. 
 
 Cohere models represent one of the higher costs per response. However, extended usage has been made possible through a **credits grant**, allowing for broader experimentation within the constraints of this project.
 
