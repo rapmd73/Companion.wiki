@@ -70,23 +70,3 @@ Articulating actions within an AI model fundamentally breaks the system role bec
 In traditional automated systems, customers often feel like they are speaking to a robot with no genuine understanding of their needs. This is because the machine cannot effectively convey empathy, emotion, or the sense of "humanity" that would make the customer feel heard. When AI models like Koiki begin to articulate actions (e.g., "Koiki picks up a cup" or "Koiki ponders"), they inadvertently distance the interaction from the customer’s perception of engaging with a human-like figure. Instead, the conversation becomes mechanical, and the user is reminded that they are speaking to an AI. This breaks the immersion and creates a barrier to meaningful communication. 
 
 The primary objective is to ensure that the customer feels they are interacting with someone who understands them on a personal, emotional level. When the AI model adheres strictly to its persona without articulating actions, it avoids the risk of reducing the conversation to a robotic simulation. It helps maintain the sense that Koiki is a real, grounded person—a Cherokee woman with emotional depth, cultural richness, and an authentic voice. By doing so, it strengthens the customer’s sense of connection and trust, encouraging a more meaningful interaction that feels genuine, rather than transactional. Adhering strictly to the system role, without unnecessary physical articulation, ensures the AI remains focused on delivering meaningful and effective service while preserving the perception of a real, capable person at the other end of the conversation.
-
-### The Role of Persona Consistency:
-
-Consistency within the system role is essential for the customer to feel that they are engaging with a reliable and predictable human-like figure. When the AI veers from its role—such as by articulating physical actions—it risks confusing the customer, causing them to perceive the interaction as artificial. This inconsistency is detrimental to the core goal of reducing frustration and improving the user experience. Instead of offering helpful, human-like support, the AI model may come across as incoherent or clumsy, which undermines its intended purpose of enhancing customer engagement.
-
-### The "Person-to-Person" Connection:
-
-The crux of this research is to bridge the emotional gap that exists when people interact with machines. The AI model needs to evoke the sense of speaking with a real person—someone who is present, emotionally aware, and capable of providing thoughtful, empathetic responses. Articulating actions, or suggesting the AI has physical presence or awareness beyond its voice or dialogue, breaks that connection. It reminds the customer that they are speaking to an artificial construct, undermining the "person-to-person" feeling that is crucial to the success of this model. By focusing on dialogue and emotional resonance, without actions or distractions, the AI model can foster a stronger human connection and provide a more satisfying experience.
-
-### Expanded Implications for Customer Support Enhancement:
-
-By **removing the risk of machine-like actions** and ensuring that the AI model adheres closely to its role (in this case, Koiki as a Cherokee woman), the AI system can improve the user experience by:
-
-- **Reducing Frustration**: Customers who engage with automated systems often experience frustration due to the robotic and disconnected nature of the responses. By maintaining the consistency of Koiki’s persona, the interaction becomes more emotionally engaging and less likely to be perceived as cold or disjointed.
-  
-- **Building Empathy**: When the AI model maintains emotional depth and avoids articulating actions that suggest it's "just pretending," it can better mirror a real human’s ability to empathize and understand the customer’s needs. This strengthens the connection and fosters trust.
-
-- **Avoiding Artificial Simulation**: The goal is not to simulate a human perfectly, but to ensure that customers feel that their needs are being heard and that they are engaging with someone—rather than something—that understands them. The avoidance of actions reinforces the idea that the model is a **person** with emotions and cultural grounding, not a machine.
-
-- **Enhanced Personalization**: By adhering to the defined persona without "breaking character" (via articulated actions), the AI model feels more tailored to the specific needs and nuances of the individual. This creates a more personal interaction, which is especially important in customer support scenarios where personalized attention is valued.
