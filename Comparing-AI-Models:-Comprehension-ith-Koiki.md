@@ -1,4 +1,4 @@
-# Comparing AI Models: Comprehension
+# Comparing AI Models: Comprehension with Koiki
 
 ## Introduction
 
