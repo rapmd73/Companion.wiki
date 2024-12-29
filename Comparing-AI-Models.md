@@ -8,10 +8,10 @@ This analysis focuses on the relationship between cost and average response time
 
 | **Provider**    | **Model Name**                                    | **Usage Count** | **Average Response Time (ms)** |
 |------------------|--------------------------------------------------|----------------:|------------------------------:|
-| OpenAI          | gpt-4o-mini                                        |  555 |  6.119018 |
+| OpenAI          | gpt-4o-mini                                        |  564 |  6.196728 |
+| TogetherAI      | meta-llama/Llama-Vision-Free                       |  548 |  2.947308 |
 | Cohere          | command-r-plus-08-2024                             |  238 | 35.785773 |
 | OpenRouter      | meta-llama/llama-3.1-405b-instruct:free            |   55 |  5.174699 |
-| TogetherAI      | meta-llama/Llama-Vision-Free                       |   47 |  3.624874 |
 | OpenRouter      | meta-llama/llama-3.2-3b-instruct:free              |   28 |  1.257336 |
 | Anthropic       | claude-3-haiku-20240307                            |   28 |  0.567675 |
 | Perplexity      | llama-3.1-sonar-small-128k-online                  |   18 |  5.427681 |
@@ -28,7 +28,6 @@ This analysis focuses on the relationship between cost and average response time
 | OpenRouter      | meta-llama/llama-3.1-70b-instruct:free             |    1 |  0.835187 |
 | HuggingFace     | meta-llama/Llama-3.2-11B-Vision                    |    1 |  0.360707 |
 | Anthropic       | claude-3.5-haiku-20241022                          |    1 |  0.199897 |
-
 ## **Context and Comprehensiveness**  
 This table is not intended to reflect the comprehensiveness of the models or their capabilities. For instance, models such as OpenAI's GPT-4 and Anthropic's Claude feature **128K token context windows**, far exceeding smaller models like Ollama's TinyLlama, which offers an **8K token limit**. This comparison is purely based on cost and response time relative to usage frequency.  
 
