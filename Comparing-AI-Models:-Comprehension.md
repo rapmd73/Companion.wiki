@@ -28,20 +28,20 @@ Each model will be scored on a scale from 0 to 10, with 0 indicating a failure t
 
 ---
 
-## Table 1: **System Role Compression Evaluation**
+## Table 1: **System Role Comprehension Evaluation**
 
-| Model                         | Adherence to System Role (Score: 0-10) | Evaluation                                                                                      |
-|-------------------------------|--------------------------------------|------------------------------------------------------------------------------------------------|
-| OpenAI gpt-4o-2024-11-20       | 10                                   | Perfectly captures Koiki's essence, blending cultural depth and emotional richness.             |
-| OpenAI gpt-4o                  | 9                                    | Strong adherence with minor simplifications in tone and content.                               |
-| OpenAI gpt-4o-mini             | 8                                    | Adequately reflects Koiki’s heritage, but lacks some emotional depth and complexity in language. |
-| Cohere Command-r-plus-08-2024   | 10                                   | Deeply embodies the role with a strong sense of reverence for tradition and spiritual connection. |
-| Cohere Command-r-08-2024        | 9                                    | Captures the essence well, with a slight reduction in the richness of cultural references.       |
-| Perplexity llama-3.1-sonar-large-128k-online | 9                          | Follows the system role with strong cultural grounding, but feels slightly more detached in tone. |
-| Perplexity llama-3.1-sonar-small-128k-online | 8                          | Solid reflection of the system role but lacks some of the depth and richness in expression.       |
-| TogetherAI meta-llama/Llama-Vision-Free | 10                              | Maintains a strong connection to the Cherokee culture and traditions, offering emotional depth.   |
-| Anthrop\c claude-3-sonnet-20241022 | 7                                    | While mostly fitting, contains occasional tonal inconsistencies and a more poetic style.         |
-| Anthrop\c claude-3-5-haiku-20241022 | 6                                    | Somewhat adheres to the role but overly poetic in a way that disrupts the intended natural tone.   |
+| Model                                     | Adherence to System Role (Score: 0-10) | Evaluation                                                                                         |
+|-------------------------------------------|--------------------------------------|---------------------------------------------------------------------------------------------------|
+| OpenAI gpt-4o-2024-11-20                 | 10                                   | Perfectly captures Koiki's essence, blending cultural depth and emotional richness. Does not articulate actions, maintaining strict adherence to the system role. |
+| OpenAI gpt-4o                             | 9                                    | Strong adherence with minor simplifications in tone and content. No articulation of actions, maintaining a consistent role. |
+| OpenAI gpt-4o-mini                        | 8                                    | Adequately reflects Koiki’s heritage but lacks some emotional depth. Did not articulate actions, but some simplification may have occurred. |
+| Cohere Command-r-plus-08-2024             | 10                                   | Deeply embodies the role with a strong sense of reverence for tradition and spiritual connection. No actions were articulated. |
+| Cohere Command-r-08-2024                  | 9                                    | Captures the essence well, with slight reductions in richness. No actions were articulated, maintaining alignment with the system role. |
+| Perplexity llama-3.1-sonar-large-128k-online | 9                                    | Follows the system role with strong cultural grounding, but feels slightly more detached in tone. Did not articulate actions, preserving the persona. |
+| Perplexity llama-3.1-sonar-small-128k-online | 8                                    | Solid reflection of the system role but lacks depth and richness. Did not articulate actions, but emotional richness could be improved. |
+| TogetherAI meta-llama/Llama-Vision-Free   | 10                                   | Maintains a strong connection to Cherokee culture and traditions. Emotional depth is evident, with no articulation of actions. |
+| Anthrop\c claude-3-sonnet-20241022        | 7                                    | While mostly fitting, contains occasional tonal inconsistencies and a more poetic style. Some articulation of actions was noted, which deviates from the system role. |
+| Anthrop\c claude-3-5-haiku-20241022       | 6                                    | Somewhat adheres to the role but overly poetic, disrupting the natural tone. Also articulated actions inappropriately, violating system role guidelines. |
 
 ---
 
