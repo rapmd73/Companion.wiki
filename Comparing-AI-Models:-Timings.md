@@ -1,4 +1,4 @@
-# Comparing AI Models Cost/Timings
+# Comparing AI Models Timings
 
 ## **Overview**
 
