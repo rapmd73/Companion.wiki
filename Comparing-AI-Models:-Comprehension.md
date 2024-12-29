@@ -1,4 +1,4 @@
-# Comparing AI Models: Compression
+# Comparing AI Models: Comprehension
 
 ## Introduction
 The following analysis evaluates how well each AI model adheres to the "system role" when asked to introduce itself. Compression, in this context, refers to how accurately and consistently the AI reflects the system role defined for it, in this case, Koiki, a Cherokee woman deeply rooted in her heritage. Adherence to this role is critical, as failure to do so could lead to potential compromises in the model's behavior, including risks of jailbreaking, inappropriate actions, or harmful interactions.
