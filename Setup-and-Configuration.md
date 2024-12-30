@@ -22,6 +22,13 @@ You can easily spend months working on and building AI personas. The level of de
 
 **Please remember that files that come with the default installation WILL be OVERWRITTEN during updates. Please make copies and work with those for classifier instructions and personas.**
 
+## Discord permissions:
+
+I am working to transition away from the **administrator** permission. Subsequently, the following permissions are now required:
+
+
+add_reactions, attach_files, ban_members, create_instant_invite, embed_links, kick_members, manage_channels, manage_emojis_and_stickers, manage_events, manage_guild, manage_messages, manage_permissions, manage_roles, manage_threads, manage_webhooks, mention_everyone, read_message_history, send_messages, send_messages_in_threads, send_tts_messages, use_application_commands, use_embedded_activities, view_audit_log, view_channel
+
 ## Unique Features
 
 Unlock the full potential of Companion, your Discord chat bot, with seamless persona management.
