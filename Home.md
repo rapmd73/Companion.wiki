@@ -8,11 +8,13 @@ In addition to its persona-building features, Companion functions as a dependabl
 
 If you find this software useful, please give it a star and consider [sponsoring](https://github.com/sponsors/rapmd73) its ongoing development and enhancement. You're also invited to join the [support server](https://discord.com/invite/8jFFQMgV8Z) to connect with the community and receive assistance.
 
-## Introducing Newshound
+## Introducing [Newshound](https://github.com/rapmd73/Companion/wiki/Newshound:-A-Sub%E2%80%90Project-of-Companion)  
 
-[Newshound](https://github.com/rapmd73/Companion/wiki/Newshound:-A-Sub%E2%80%90Project-of-Companion) is a cutting-edge feature of Companion, designed to fetch, analyze, and present current news articles directly within your Discord server. It leverages advanced AI capabilities to deliver real-time updates, making it an invaluable tool for staying informed and fostering discussions.
+[Newshound](https://github.com/rapmd73/Companion/wiki/Newshound:-A-Sub%E2%80%90Project-of-Companion) is a cutting-edge feature of Companion, designed to fetch, analyze, and present current news articles directly within your Discord server. It leverages advanced AI capabilities to deliver real-time updates, making it an invaluable tool for staying informed and fostering discussions.  
 
-If you would like to invite Newshound to your Discord server, please use this [invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469). Also, please joing the [support server](https://discord.com/invite/8jFFQMgV8Z) for the Newshound channel for questions, bugs, requests.
+If you would like to [invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469) Newshound to your Discord server, please use this [invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469). You can also follow Newshound on [BlueSky](https://bsky.app/profile/newshoundai.bsky.social). 
+
+Additionally, please join the [[support server](https://discord.com/invite/8jFFQMgV8Z)](https://discord.com/invite/8jFFQMgV8Z) for the Newshound channel for questions, bugs, and requests.  
 
 ## Supported AI Services.
 
