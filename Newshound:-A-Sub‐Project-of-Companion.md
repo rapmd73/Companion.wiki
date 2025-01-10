@@ -46,6 +46,16 @@ This dynamic channel management ensures a streamlined user experience and preven
 4. **Dynamic Server Integration:**  
    Newshound’s ability to classify articles and manage channels dynamically allows for seamless integration into Discord servers, making it adaptable to varying server sizes and configurations.  
 
+Got it. Here's a draft for the section discussing BlueSky implementation based on the provided details:
+
+---
+
+## BlueSky Implementation
+
+Newshound operates within BlueSky's strict rate limits and adheres to all recommended best practices for bots on the platform. BlueSky enforces a hard cap of **11,666 posts per day**, which translates to a safe posting interval of **one post every 10 seconds** to avoid exceeding this limit. 
+
+Due to these constraints, Newshound cannot deliver news in real time but ensures consistent, high-quality updates while staying fully compliant with BlueSky's guidelines. This approach prioritizes reliability and adherence to platform policies, reflecting a commitment to responsible bot operation. 
+
 ## Technical Insights  
 
 Newshound leverages over four decades of expertise in programming, knowledge systems, and natural language processing. The system uses carefully curated training data and advanced language models to strike a balance between informativeness and engagement.  
