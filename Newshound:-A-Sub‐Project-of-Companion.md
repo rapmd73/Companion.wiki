@@ -4,6 +4,16 @@ Newshound is an extension of the **Companion AI framework**, designed to explore
 
 ![Newshound Demo](https://rapmd.net/Companion/NHDemo.jpg)  
 
+## Disclaimer: News Timing and Rate Limitations  
+
+This system is designed to deliver accurate and relevant news content, but real-time updates are not possible due to several constraints. The first limitation arises from the data sources themselves. Many news agencies impose strict rules on how often their feeds can be accessed. For instance, some providers only allow access once every eight hours, regardless of breaking events. Attempting to access these feeds more frequently can result in permanent bans, which would prevent any future updates from those sources.  
+
+In addition to the limitations on data retrieval, there is a need to prioritize and process the news. With a high volume of content flowing in, careful curation is essential to ensure that the most important and relevant stories are selected for publication. This step, while necessary for maintaining quality, adds to the time it takes for news to reach users.  
+
+Finally, the platform where the news is published also imposes rate limits. For example, on BlueSky, posts are restricted to a specific number per day, requiring careful scheduling to ensure compliance. These limits mean that even once news is curated and ready for sharing, it cannot always be posted immediately.  
+
+These restrictions are in place to ensure that the system remains functional and compliant with the policies of all involved platforms. While delays are inevitable, the focus is placed on prioritizing accuracy and relevance within these boundaries, offering the best possible experience despite the constraints.
+
 ## Mission and Vision  
 
 The mission of Newshound is not to replace human journalists but to challenge perceptions of AI’s capabilities in reflecting empathy, engagement, and nuance. The project demonstrates how AI can simulate human emotional responses while performing specialized tasks, presenting a prototype for responsible, empathetic technology.  
