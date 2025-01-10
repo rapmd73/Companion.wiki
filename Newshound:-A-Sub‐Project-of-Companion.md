@@ -6,7 +6,7 @@ Newshound is an extension of the **Companion AI framework**, designed to explore
 
 ## Disclaimer: News Timing and Rate Limitations  
 
-This system is designed to deliver accurate and relevant news content, but real-time updates are not possible due to several constraints. The first limitation arises from the data sources themselves. Many news agencies impose strict rules on how often their feeds can be accessed. For instance, some providers only allow access once every eight hours, regardless of breaking events. Attempting to access these feeds more frequently can result in permanent bans, which would prevent any future updates from those sources.  
+This system is designed to deliver accurate and relevant news summaries, but real-time updates are not possible due to several constraints. The first limitation arises from the data sources themselves. Many news agencies impose strict rules on how often their feeds can be accessed. For instance, some providers only allow access once every eight hours, regardless of breaking events. Attempting to access these feeds more frequently can result in permanent bans, which would prevent any future updates from those sources.  
 
 In addition to the limitations on data retrieval, there is a need to prioritize and process the news. With a high volume of content flowing in, careful curation is essential to ensure that the most important and relevant stories are selected for publication. This step, while necessary for maintaining quality, adds to the time it takes for news to reach users.  
 
