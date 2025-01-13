@@ -133,29 +133,6 @@ Due to these constraints, Newshound does not provide real-time updates but inste
 
 The project’s approach reflects its commitment to responsible bot operation, always staying within the bounds of BlueSky's guidelines while still providing valuable, well-crafted news content to its users.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Addressing Challenges  
 
 The integration of AI into media and communication raises important societal challenges:  
