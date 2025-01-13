@@ -83,6 +83,83 @@ Newshound encourages the public to consider the following critical questions:
 
 By sparking dialogue around these questions, Newshound positions itself as both a technological tool and a catalyst for philosophical exploration.  
 
+
+## Discord Integration and Management  
+
+Newshound's seamless integration with Discord allows it to operate efficiently within servers, creating a user-friendly environment for news dissemination and interaction. Here, we delve into the specific features and processes that make Newshound's Discord presence robust and effective.  
+
+### Server Setup and Channel Management  
+
+1. **Dynamic Channel Creation:**  
+   Upon connecting to a Discord server, Newshound first checks for the existence of a **NewsHound** category. If this category is not found, it is automatically created to house news-related content. The category is set to **read-only** for regular users to ensure a controlled, organized environment.  
+
+2. **Classifying and Grouping News:**  
+   Newshound processes incoming news articles, classifying them based on content and relevance. For each classified article, a dedicated channel is automatically generated, grouping related news topics to facilitate user interaction and discussion.  
+
+3. **Automated Cleanup:**  
+   To prevent server clutter and adhere to Discord’s channel limits, Newshound manages channel lifecycles:
+   - Channels that have not received a news update within **three days** are automatically deleted.
+   - If the server reaches its maximum allowed channels, Newshound removes the **oldest channel** to make space for new, timely news updates.
+
+This dynamic management of channels ensures that servers remain clean, organized, and responsive to ongoing events.  
+
+### Rate Limiting and Post Scheduling  
+
+Due to platform-specific restrictions, Newshound’s ability to post on Discord is subject to careful scheduling:
+- News summaries are shared within defined intervals to ensure that the posting rate remains within the allowed limits for the server.
+- Depending on the number of stories and the server's configuration, Newshound balances its output to avoid spamming or overwhelming users with constant updates.  
+
+This disciplined approach ensures that users receive timely updates without the risk of overwhelming the server.  
+
+### User Interaction and Customization  
+
+1. **User-Friendly Summaries:**  
+   Newshound’s summaries are crafted to resonate with Discord users. These summaries use a conversational tone, ensuring that content feels natural and engaging. The empathetic language employed by Newshound fosters positive user interaction, creating a space where members feel heard and informed.  
+
+2. **Transparent Source Attribution:**  
+   Newshound always includes links to original sources, promoting transparency and ethical content sharing. This ensures that users not only receive summaries but also have direct access to the full stories, should they wish to explore them further.
+
+### Integration in Communities and Discussions  
+
+Newshound is designed to encourage collaborative engagement within Discord servers:
+- As new news articles are processed, users are invited to discuss and analyze the stories, promoting conversation and critical thinking.  
+- Community channels can be dedicated to specific themes or topics, with Newshound acting as both a facilitator of information and a springboard for discussions.  
+
+By integrating AI-powered news with social interaction, Newshound fosters a dynamic and informed community that blends technology with human connection.  
+
+### Ethical Considerations and Compliance  
+
+Newshound's integration with Discord operates with a strict adherence to ethical standards:
+- **Moderation:** The system ensures that content is appropriate, relevant, and respectful of community guidelines.
+- **Rate Limiting Compliance:** By adhering to rate limits, Newshound ensures that it operates responsibly within Discord’s framework, preventing overload or spamming.
+- **Transparency:** Every news summary is linked to the original source, ensuring proper credit is given to journalists and content creators.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## How Newshound Functions  
 
 When Newshound connects to a Discord server, it first checks if a **NewsHound** category exists. If not, this category is automatically created and set to **read-only** for public users, ensuring a controlled environment for news dissemination.  
