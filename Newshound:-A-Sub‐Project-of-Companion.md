@@ -6,6 +6,12 @@ While the technology behind Newshound is advanced, its focus is on a clear missi
 
 Through its development, Newshound seeks to spark broader conversations about the role of AI in society, encouraging reflection on the ethical use of technology, the balance between automation and human oversight, and the responsibilities of AI creators in shaping a more thoughtful and connected future. The project’s commitment to creating ethical, neutral, and responsible summaries highlights its dedication to adding value to public discourse, providing news in a way that is both accurate and deeply human.
 
+## Sponsorship and Support
+
+Newshound thrives due to the generous support of private [sponsors](https://github.com/sponsors/rapmd73), ensuring that it remains free from the influence of academia or corporate grants. This independence allows Newshound to continue its mission of delivering unbiased, thoughtful, and accurate news coverage without external pressures. Every [sponsorship](https://github.com/sponsors/rapmd73) contribution goes directly towards the continued development and enhancement of Newshound, helping to refine its capabilities and expand its reach.
+
+The future of Newshound is bright, with plans for a multi-language expansion on the horizon. As support grows, so too will its potential to serve a wider audience, offering a more inclusive and accessible news experience across the globe.
+
 ## Source Removal Requests
 
 If your website content has been summarized and you wish to have your site excluded from future summaries, please submit a request via a GitHub issue. This process is intended *only* for websites that have already been summarized.  
