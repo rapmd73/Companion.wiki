@@ -4,6 +4,18 @@ Newshound is an extension of the **Companion AI framework**, designed to explore
 
 ![Newshound Demo](https://rapmd.net/Companion/NHDemo.jpg)  
 
+## Source Removal Requests
+
+If your website content has been summarized and you wish to have your site excluded from future summaries, please submit a request via a GitHub issue. This process is intended *only* for websites that have already been summarized.  
+
+Once your request is received, I will promptly review it and remove your website from the summarization process. No further summaries will be generated for your site following the removal.  
+
+Please ensure your request includes: 
+1. The URL of the summarized content.  
+2. Confirmation that you are the authorized representative of the site.  
+
+I am committed to addressing removal requests swiftly and respectfully.
+
 ## Disclaimer: News Timing and Rate Limitations  
 
 This system is designed to deliver accurate and relevant news summaries, but real-time updates are not possible due to several constraints. The first limitation arises from the data sources themselves. Many news agencies impose strict rules on how often their feeds can be accessed. For instance, some providers only allow access once every eight hours, regardless of breaking events. Attempting to access these feeds more frequently can result in permanent bans, which would prevent any future updates from those sources.  
