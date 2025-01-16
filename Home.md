@@ -12,7 +12,9 @@ If you find this software useful, please give it a star and consider [sponsoring
 
 [Newshound](https://github.com/rapmd73/Companion/wiki/Newshound:-A-Sub%E2%80%90Project-of-Companion) is a cutting-edge feature of Companion, designed to fetch, analyze, and present current news articles directly within your Discord server. It leverages advanced AI capabilities to deliver real-time updates, making it an invaluable tool for staying informed and fostering discussions. All summaries are provided in English, regardless of the original language of the source.
 
-If you would like to [invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469) Newshound to your Discord server, please use this [invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469). You can also follow Newshound on [BlueSky](https://bsky.app/profile/newshoundai.bsky.social). 
+If you would like to [invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469) Newshound to your Discord server, please use this [invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469). 
+
+You can also follow Newshound on [BlueSky](https://bsky.app/profile/newshoundai.bsky.social). Please be aware that BlueSky does **NOT** receive all the available news as Discord does because to rate limits.
 
 Additionally, please join the [support server](https://discord.com/invite/8jFFQMgV8Z) for the Newshound channel for questions, bugs, and requests.  
 
