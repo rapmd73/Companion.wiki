@@ -6,6 +6,8 @@ While the technology behind Newshound is advanced, its focus is on a clear missi
 
 Through its development, Newshound seeks to spark broader conversations about the role of AI in society, encouraging reflection on the ethical use of technology, the balance between automation and human oversight, and the responsibilities of AI creators in shaping a more thoughtful and connected future. The project’s commitment to creating ethical, neutral, and responsible summaries highlights its dedication to adding value to public discourse, providing news in a way that is both accurate and deeply human.
 
+Please use this [invite link](https://discord.com/oauth2/authorize?client_id=1317570248928657469) to invite Newshound to your Discord server.
+
 ## Sponsorship and Support
 
 Newshound thrives due to the generous support of private [sponsors](https://github.com/sponsors/rapmd73), ensuring that it remains free from the influence of academia or corporate grants. This independence allows Newshound to continue its mission of delivering unbiased, thoughtful, and accurate news coverage without external pressures. Every [sponsorship](https://github.com/sponsors/rapmd73) contribution goes directly towards the continued development and enhancement of Newshound, helping to refine its capabilities and expand its reach.
@@ -97,6 +99,12 @@ Newshound's seamless integration with Discord allows it to operate efficiently w
    To prevent server clutter and adhere to Discord’s channel limits, Newshound manages channel lifecycles:
    - Channels that have not received a news update within **three days** are automatically deleted.
    - If the server reaches its maximum allowed channels, Newshound removes the **oldest channel** to make space for new, timely news updates.
+
+4. Command to control [Newshound](https://discord.com/oauth2/authorize?client_id=1317570248928657469) in your Discord server. IMPORTANT: Check your typing before you submit your command. Newshound **IMMEDIATELY** deletes any command the server owner issues. Only server owners can issue commands.
+      - **#nh#** - Verify server permissions
+      - **#nh+**
+      - **#nh-**
+      - **#nh\***
 
 This dynamic management of channels ensures that servers remain clean, organized, and responsive to ongoing events.  
 
