@@ -51,7 +51,7 @@ To address these challenges, we must consider the role of technology beyond mere
 5. [HELPING COMPUTERS PERCEIVE HUMAN EMOTIONS | MIT NEWS | MASSACHUSETTS INSTITUTE OF TECHNOLOGY](https://news.mit.edu/2018/helping-computers-perceive-human-emotions-0724)
 6. [HEALTH BENEFITS OF SOCIAL INTERACTION - MERCY MEDICAL CENTER](https://www.mercycare.org/bhs/employee-assistance-program/eapforemployers/resources/health-benefits-of-social-interaction/)
 7. [THE MYSTERY OF THE DECLINING U.S. BIRTH RATE | ECONOFACT](https://econofact.org/the-mystery-of-the-declining-u-s-birth-rate)
-8. [https://econofact.org/the-mystery-of-the-declining-u-s-birth-rate](https://www.uschamber.com/workforce/understanding-americas-labor-shortage)
+8. [The-Mystery of The-Declining US-Birth Rate](https://www.uschamber.com/workforce/understanding-americas-labor-shortage)
 9. [WHAT DOES THE GLOBAL DECLINE OF THE FERTILITY RATE LOOK LIKE?](https://www.weforum.org/stories/2022/06/global-decline-of-fertility-rates-visualised/)
 10. [THE LONG-TERM DECLINE IN FERTILITY—AND WHAT IT MEANS FOR STATE BUDGETS | THE PEW CHARITABLE TRUSTS](https://www.pewtrusts.org/en/research-and-analysis/issue-briefs/2022/12/the-long-term-decline-in-fertility-and-what-it-means-for-state-budgets)
 11. []()
