@@ -46,7 +46,7 @@ To address these challenges, we must consider the role of technology beyond mere
 
 ---
 
-1. [The Relationship Between the Responsive Cargiving and Child Outcomes](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-6571-1)
+1. [The Relationship Between the Responsive Caregiving and Child Outcomes](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-6571-1)
 2. [Balancing Technology and Human Interaction in Banking](https://www.cuinsight.com/balancing-technology-human-interaction-in-banking/)
 3. [Applications and Benefits of Human Sensing Technology](https://www.electronicsforu.com/technology-trends/applications-benefits-emotion-sensing-technology)
 4. [Human Interaction in a Digital World](https://bankingjournal.aba.com/2017/11/human-interaction-in-a-digital-world/)
