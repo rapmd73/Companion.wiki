@@ -1,5 +1,7 @@
 # The Importance of Humanizing Machines and Imparting Human Emotions
 
+*Work in progress*
+
 ## Introduction
 
 In an increasingly digital world, it is important to consider the impact of technology on human interaction and emotions. This article will explore the history of declining birth rates, workforce shortages, and reduced caregivers for isolated or aged individuals, and how these issues can be addressed by humanizing machines and imparting human emotions onto them. 1 2
@@ -44,14 +46,13 @@ To address these challenges, we must consider the role of technology beyond mere
 
 ---
 
-1. [THE RELATIONSHIP BETWEEN RESPONSIVE CAREGIVING AND CHILD OUTCOMES: EVIDENCE FROM DIRECT OBSERVATIONS OF MOTHER-CHILD DYADS IN PAKISTAN | BMC PUBLIC HEALTH | FULL TEXT](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-6571-1)
-2. [BALANCING TECHNOLOGY & HUMAN INTERACTION IN BANKING - CUINSIGHT](https://www.cuinsight.com/balancing-technology-human-interaction-in-banking/)
-3. [APPLICATIONS AND BENEFITS OF EMOTION-SENSING TECHNOLOGY](https://www.electronicsforu.com/technology-trends/applications-benefits-emotion-sensing-technology)
-4. [HUMAN INTERACTION IN A DIGITAL WORLD | ABA BANKING JOURNAL](https://bankingjournal.aba.com/2017/11/human-interaction-in-a-digital-world/)
-5. [HELPING COMPUTERS PERCEIVE HUMAN EMOTIONS | MIT NEWS | MASSACHUSETTS INSTITUTE OF TECHNOLOGY](https://news.mit.edu/2018/helping-computers-perceive-human-emotions-0724)
-6. [HEALTH BENEFITS OF SOCIAL INTERACTION - MERCY MEDICAL CENTER](https://www.mercycare.org/bhs/employee-assistance-program/eapforemployers/resources/health-benefits-of-social-interaction/)
-7. [THE MYSTERY OF THE DECLINING U.S. BIRTH RATE | ECONOFACT](https://econofact.org/the-mystery-of-the-declining-u-s-birth-rate)
-8. [The-Mystery of The-Declining US-Birth Rate](https://www.uschamber.com/workforce/understanding-americas-labor-shortage)
-9. [WHAT DOES THE GLOBAL DECLINE OF THE FERTILITY RATE LOOK LIKE?](https://www.weforum.org/stories/2022/06/global-decline-of-fertility-rates-visualised/)
-10. [THE LONG-TERM DECLINE IN FERTILITY—AND WHAT IT MEANS FOR STATE BUDGETS | THE PEW CHARITABLE TRUSTS](https://www.pewtrusts.org/en/research-and-analysis/issue-briefs/2022/12/the-long-term-decline-in-fertility-and-what-it-means-for-state-budgets)
-11. []()
+1. [The Relationship Between the Responsive Cargiving and Child Outcomes](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-6571-1)
+2. [Balancing Technology and Human Interaction in Banking](https://www.cuinsight.com/balancing-technology-human-interaction-in-banking/)
+3. [Applications and Benefits of Human Sensing Technology](https://www.electronicsforu.com/technology-trends/applications-benefits-emotion-sensing-technology)
+4. [Human Interaction in a Digital World](https://bankingjournal.aba.com/2017/11/human-interaction-in-a-digital-world/)
+5. [Helping Computers Perceive Human Emotions](https://news.mit.edu/2018/helping-computers-perceive-human-emotions-0724)
+6. [Health Benefits of Social Interaction](https://www.mercycare.org/bhs/employee-assistance-program/eapforemployers/resources/health-benefits-of-social-interaction/)
+7. [The Mystry of the Declining U.S. Birth Rate](https://econofact.org/the-mystery-of-the-declining-u-s-birth-rate)
+8. [Understanding America's Labor Shortge](https://www.uschamber.com/workforce/understanding-americas-labor-shortage)
+9. [What Does the Global Decline of Fertility Rate Look Like?](https://www.weforum.org/stories/2022/06/global-decline-of-fertility-rates-visualised/)
+10. [The Long Term Decline in Fertility and What It Means For State Budgets](https://www.pewtrusts.org/en/research-and-analysis/issue-briefs/2022/12/the-long-term-decline-in-fertility-and-what-it-means-for-state-budgets)
