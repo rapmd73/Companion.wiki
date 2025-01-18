@@ -1,4 +1,4 @@
-# The Importance of Humanizing Machines and Imparting Human Emotions
+# Research: The Importance of Humanizing Machines and Imparting Human Emotions
 
 *Working draft in progress. Feel free to submit an issue to improve it.*
 
