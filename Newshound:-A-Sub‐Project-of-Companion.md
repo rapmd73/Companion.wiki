@@ -46,10 +46,9 @@ The use of news content as a testing ground for AI has been well litigated as fa
 
 The public testing of Newshound AI also underscores the value of learning from mistakes in a setting where consequences are manageable. A flawed summary or an unpopular source choice may prompt criticism, but it offers invaluable insights for improvement without risking harm. Encouraging readers to engage with original sources not only builds trust but also helps maintain a broader understanding of the context, reducing the risk of misinformation. Unlike self-driving cars, which failed to undergo sufficient scrutiny before being allowed on roads, Newshound prioritizes transparency and public involvement, demonstrating how AI development can be conducted responsibly. It is far better to face constructive criticism over a news summary than to grapple with the life-threatening consequences of deploying inadequately tested technology, making Newshound a model for ethical innovation.
 
-[1](https://fairuse.stanford.edu/overview/fair-use/cases/)
-[2]https://www.oyez.org/cases/1963/39)
-[3]https://ipwatchdog.com/2012/10/05/copyright-fair-use-cases-of-the-united-states-supreme-court/id=26225/)
-[4]https://fairuse.stanford.edu/overview/fair-use/cases/)
+[Summaries of Fair Use Cases](https://fairuse.stanford.edu/overview/fair-use/cases/)
+[New York Times Company v. Sullivan](https://www.oyez.org/cases/1963/39)
+[Copyright Fair Use Cases of the United States Supreme Court](https://ipwatchdog.com/2012/10/05/copyright-fair-use-cases-of-the-united-states-supreme-court/id=26225/)
 
 ## The Impact of AI Summaries on Traffic Growth  
 
