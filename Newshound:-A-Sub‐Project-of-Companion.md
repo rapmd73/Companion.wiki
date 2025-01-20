@@ -38,6 +38,14 @@ Finally, the platform where the news is published also imposes rate limits. For 
 
 These restrictions are in place to ensure that the system remains functional and compliant with the policies of all involved platforms. While delays are inevitable, the focus is placed on prioritizing accuracy and relevance within these boundaries, offering the best possible experience despite the constraints.
 
+
+## Why News?
+
+https://fairuse.stanford.edu/overview/fair-use/cases/
+https://www.oyez.org/cases/1963/39
+https://ipwatchdog.com/2012/10/05/copyright-fair-use-cases-of-the-united-states-supreme-court/id=26225/
+https://fairuse.stanford.edu/overview/fair-use/cases/
+
 ## The Impact of AI Summaries on Traffic Growth  
 
 AI-generated summaries have demonstrated significant potential to enhance website and platform traffic by addressing two key factors: accessibility and user engagement. Newshound aims to harness these benefits to empower communities and content creators while maintaining ethical and transparent practices.  
