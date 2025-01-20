@@ -38,13 +38,18 @@ Finally, the platform where the news is published also imposes rate limits. For 
 
 These restrictions are in place to ensure that the system remains functional and compliant with the policies of all involved platforms. While delays are inevitable, the focus is placed on prioritizing accuracy and relevance within these boundaries, offering the best possible experience despite the constraints.
 
-
 ## Why News?
 
-https://fairuse.stanford.edu/overview/fair-use/cases/
-https://www.oyez.org/cases/1963/39
-https://ipwatchdog.com/2012/10/05/copyright-fair-use-cases-of-the-united-states-supreme-court/id=26225/
-https://fairuse.stanford.edu/overview/fair-use/cases/
+Testing Newshound AI through news summaries exemplifies the best practices for ethical and transparent AI development. Unlike many other technologies, such as self-driving cars that were deployed with minimal public testing and dire consequences, Newshound operates in a controlled, low-risk environment. News articles serve as the ideal dataset, offering diverse, real-world content that challenges the AI’s ability to identify key points and present concise, unbiased summaries. Importantly, these articles are *never* used for training the AI, ensuring its outputs are generated dynamically and free from any pre-ingested biases. Furthermore, Newshound always cites the original source, encouraging readers to verify the integrity of the summaries by visiting the source material directly. This not only reinforces accountability but also fosters critical engagement with the information presented.
+
+The use of news content as a testing ground for AI has been well litigated as fair use, making it a legally sound and ethically responsible choice. News articles are inherently public and created for broad dissemination, making them an ideal medium for evaluating AI capabilities without infringing on intellectual property rights. This stands in stark contrast to the development of self-driving cars, where testing has often been conducted in secrecy, resulting in unproven systems being deployed in real-world scenarios with devastating consequences. By comparison, Newshound AI’s transparent approach ensures that every iteration is tested openly, with feedback from users shaping its refinement.
+
+The public testing of Newshound AI also underscores the value of learning from mistakes in a setting where consequences are manageable. A flawed summary or an unpopular source choice may prompt criticism, but it offers invaluable insights for improvement without risking harm. Encouraging readers to engage with original sources not only builds trust but also helps maintain a broader understanding of the context, reducing the risk of misinformation. Unlike self-driving cars, which failed to undergo sufficient scrutiny before being allowed on roads, Newshound prioritizes transparency and public involvement, demonstrating how AI development can be conducted responsibly. It is far better to face constructive criticism over a news summary than to grapple with the life-threatening consequences of deploying inadequately tested technology, making Newshound a model for ethical innovation.
+
+[1](https://fairuse.stanford.edu/overview/fair-use/cases/)
+[2]https://www.oyez.org/cases/1963/39)
+[3]https://ipwatchdog.com/2012/10/05/copyright-fair-use-cases-of-the-united-states-supreme-court/id=26225/)
+[4]https://fairuse.stanford.edu/overview/fair-use/cases/)
 
 ## The Impact of AI Summaries on Traffic Growth  
 
