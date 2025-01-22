@@ -157,7 +157,7 @@ Newshound's integration with Discord operates with a strict adherence to ethical
 
 ## BlueSky Implementation
 
-Newshound operates within the framework and guidelines set by BlueSky, a platform known for its strict policies and rate limits on bot activity. To ensure smooth and compliant functionality, Newshound adheres to BlueSky's specific requirements, notably its hard cap of **11,666 posts per day**, which translates to a posting frequency limit of **one post every 10 seconds**. This stringent restriction is designed to prevent excessive strain on the platform's infrastructure and ensure fair usage.
+[Newshound](http://newshoundai.bsky.social) operates within the framework and guidelines set by BlueSky, a platform known for its strict policies and rate limits on bot activity. To ensure smooth and compliant functionality, Newshound adheres to BlueSky's specific requirements, notably its hard cap of **11,666 posts per day**, which translates to a posting frequency limit of **one post every 10 seconds**. This stringent restriction is designed to prevent excessive strain on the platform's infrastructure and ensure fair usage.
 
 Due to these constraints, Newshound does not provide real-time updates but instead delivers curated, high-quality news summaries within the platform’s limits. While this means that updates may not be instantaneous, Newshound’s design prioritizes reliability and consistency, ensuring that news summaries are delivered on time and in compliance with BlueSky's policies. The careful scheduling and management of posts ensure that the platform can continue to operate smoothly, without violating the established limits or risking penalties.
 
