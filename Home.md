@@ -35,7 +35,15 @@ Listed below is the current AI services/products supported (in order of when add
 
 [ScrapingAnt](https://scrapingant.com/?ref=zmywy2i) is a service that extends the http web functionality available for Companion. It is **optional**, but can really enrich your community for more difficult web sites when using the %http command. The service offers a free plan that is quite generous. 
 
-## Special Notice
+## Special Notices
+
+I would like to take this opportunity to acknowledge and express my heartfelt gratitude to [Together.AI](https://www.together.ai) for their remarkable dedication in providing a free AI model that has significantly impacted the research community. Their commitment to making advanced technology accessible has empowered researchers, enabling us to explore new avenues of inquiry that would have otherwise been unattainable.
+
+For those engaged in private unfunded research, the generosity of Together.AI is truly invaluable. Their support allows individuals like myself to pursue academic goals without the burden of financial constraints, fostering innovation and collaboration within our fields. The resources and capabilities offered by Together.AI have enhanced the quality and depth of our work, facilitating meaningful contributions across various disciplines.
+
+I deeply appreciate Together.AI's role in advancing research efforts and their unwavering commitment to supporting the community. Their initiative exemplifies how accessible technology can drive progress and inspire future discoveries. Thank you, Together.ai, for your invaluable contributions!
+
+---
 
 I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com/). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through [Koiki](https://github.com/rapmd73/Companion/wiki/Koiki) and my other AI personas, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
 
