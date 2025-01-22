@@ -37,17 +37,15 @@ Listed below is the current AI services/products supported (in order of when add
 
 ## Special Notices
 
-I would like to take this opportunity to acknowledge and express my heartfelt gratitude to [Together.AI](https://www.together.ai) for their remarkable dedication in providing a free AI model that has significantly impacted the research community. Their commitment to making advanced technology accessible has empowered researchers, enabling us to explore new avenues of inquiry that would have otherwise been unattainable.
+1. I would like to take this opportunity to acknowledge and express my heartfelt gratitude to [Together.AI](https://www.together.ai) for their remarkable dedication in providing a free AI model that has significantly impacted the research community. Their commitment to making advanced technology accessible has empowered researchers, enabling us to explore new avenues of inquiry that would have otherwise been unattainable.
 
-For those engaged in private unfunded research, the generosity of Together.AI is truly invaluable. Their support allows individuals like myself to pursue academic goals without the burden of financial constraints, fostering innovation and collaboration within our fields. The resources and capabilities offered by Together.AI have enhanced the quality and depth of our work, facilitating meaningful contributions across various disciplines.
+   For those engaged in private unfunded research, the generosity of Together.AI is truly invaluable. Their support allows individuals like myself to pursue academic goals without the burden of financial constraints, fostering innovation and collaboration within our fields. The resources and capabilities offered by Together.AI have enhanced the quality and depth of our work, facilitating meaningful contributions across various disciplines.
 
-I deeply appreciate Together.AI's role in advancing research efforts and their unwavering commitment to supporting the community. Their initiative exemplifies how accessible technology can drive progress and inspire future discoveries. Thank you, Together.ai, for your invaluable contributions!
+   I deeply appreciate Together.AI's role in advancing research efforts and their unwavering commitment to supporting the community. Their initiative exemplifies how accessible technology can drive progress and inspire future discoveries. Thank you, Together.ai, for your invaluable contributions!
 
----
+2. I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com/). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through [Koiki](https://github.com/rapmd73/Companion/wiki/Koiki) and my other AI personas, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
 
-I’m truly grateful to receive a credits grant from [Cohere](https://www.cohere.com/). Their support is a significant boost for my mission to expand the horizons of AI—developing a system that not only mimics human interaction but also genuinely embodies empathy and emotional depth. Through [Koiki](https://github.com/rapmd73/Companion/wiki/Koiki) and my other AI personas, my aim has always been to create an AI persona that can truly understand, respond to, and connect with users on a profound emotional level.
-
-With Cohere's backing, I’m eager to continue exploring the possibilities of emotional intelligence in AI, working towards building a companion that resonates with the richness of human experience. I sincerely appreciate the trust and resources they’ve provided, and I’m excited about how this grant will help advance my research in creating AI that comprehends and reflects the subtleties of human emotion.
+   With Cohere's backing, I’m eager to continue exploring the possibilities of emotional intelligence in AI, working towards building a companion that resonates with the richness of human experience. I sincerely appreciate the trust and resources they’ve provided, and I’m excited about how this grant will help advance my research in creating AI that comprehends and reflects the subtleties of human emotion.
 
 ## Videos
 
