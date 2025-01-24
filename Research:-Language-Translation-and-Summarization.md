@@ -1,5 +1,7 @@
 # Research: Language Translation and Summarization: Enhancing Cross-Linguistic Communication through a Multi-Stage Approach
 
+*Work in progress*
+
 ## Introduction: The Importance of Language Translation and Summarization
 
 In today's globalized world, efficient and accurate language translation and summarization tools are essential for facilitating cross-cultural communication and understanding. With the exponential growth of information and the increasing diversity of our audiences, these processes have become increasingly vital. Language translation involves accurately conveying the meaning and context of a source text in a different language, while summarization aims to condense lengthy content into concise and comprehensible summaries.
