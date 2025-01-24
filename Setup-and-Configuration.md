@@ -2,8 +2,6 @@
 
 This is the actual discord bot. This section will go through the installation and setup process.
 
-ALL new versions of Companion now use a virtual environment. Plesae follow these instructions to set up your [virtual environment](https://github.com/rapmd73/Companion/wiki/Creating-a-Virtual-Environment). This must be done **BEFORE CONTINUING**.
-
 Please watch this video first: [Installing and configuring Companion](https://youtu.be/Z2OSHdjDqdU)
 
 **IMPORTANT**: 
@@ -62,7 +60,11 @@ Ubuntu.you will need to use the package manager appropriate to your VPS.
 
 ## Installing and setting up
 
-**IMPORTANT**: You need to be ***root*** user for the installation to work properly.
+**IMPORTANT**: You need to be ***root*** user for the installation to work properly. These instructions **MUST** be followed TOP DOWN for the software to work propery. Please double check every step before continuing.
+
+ALL new versions of Companion now use a virtual environment. Plesae follow these instructions to set up your [virtual environment](https://github.com/rapmd73/Companion/wiki/Creating-a-Virtual-Environment). This must be done **BEFORE CONTINUING**.
+
+ALL new versions of Companion now use a virtual environment. Plesae follow these instructions to set up your [virtual environment](https://github.com/rapmd73/Companion/wiki/Creating-a-Virtual-Environment). This must be done **BEFORE CONTINUING**.
 
 Start with these shell commands
 
