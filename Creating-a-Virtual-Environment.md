@@ -6,7 +6,7 @@ This guide outlines the steps for setting up a Python virtual environment, empha
 
 ## The Instructions
 
-These instructions are for Ubuntu 20.04, but should easily be adaptable to other methodoloies.
+These instructions are for Ubuntu 20.04, but should easily be adaptable to other methodoloies. **These instructions only need to be done ONCE**
 
 ### 1. `apt upgrade`
 
