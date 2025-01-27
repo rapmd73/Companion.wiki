@@ -1,5 +1,7 @@
 # Research: Dehumanization of Society Through AI Abuse by Institutional Bureaucracies: An In-Depth Analysis
 
+*Working draft in progress. Feel free to submit an issue to improve it.*
+
 ## Introduction
 
 The integration of artificial intelligence (AI) into various aspects of society has had a profound impact on the way we live, work, and interact. While AI has the potential to bring about significant benefits and improvements, there are also growing concerns about its unintended consequences and potential for abuse. This article will explore the dehumanizing effects of AI misuse by institutional bureaucracies, which refer to the administrative systems governing large public or private institutions. We will define key terms, set the tone, and establish the focus and significance of this critical issue.
