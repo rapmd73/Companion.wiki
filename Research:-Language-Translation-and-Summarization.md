@@ -1,6 +1,6 @@
 # Research: Language Translation and Summarization: Enhancing Cross-Linguistic Communication through a Multi-Stage Approach
 
-*Work in progress*
+*Working draft in progress. Feel free to submit an issue to improve it*
 
 ## Introduction: The Importance of Language Translation and Summarization
 
