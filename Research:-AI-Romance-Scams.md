@@ -44,9 +44,8 @@ AI romance scams pose a significant threat to mental health research and the pot
 
 Sources:
 
-1. https://www.chargeflow.io/blog/romance-scam-role-of-artificial-intelligence-ai
-2. https://www.cbsnews.com/amp/chicago/news/romance-scams-investigation/
-3. https://www.cbc.ca/news/canada/british-columbia/artificial-intelligence-online-romance-scams-1.6745912
-4. https://abc7chicago.com/ai-character-generator-photo-enhancer-romance-scam-dating-apps/14070758/
-5. https://www.businessinsider.com/romance-scams-ai-deepfakes-yahoo-boys-nigeria-fraud-2024-4
-6. https://www.cbsnews.com/news/online-dating-scams-chatbots/
+1. [Romance Scam & Role of AI](https://www.chargeflow.io/blog/romance-scam-role-of-artificial-intelligence-ai)
+2. [Romance scams involving AI-generated images, cryptocurrency on the rise in Chicago](https://www.cbsnews.com/amp/chicago/news/romance-scams-investigation/)
+3. [Online romance scammers may have a new wingman — artificial intelligence](https://www.cbc.ca/news/canada/british-columbia/artificial-intelligence-online-romance-scams-1.6745912)
+4. [AI generated women steal thousands from men looking for love in dating app and social media scams](https://abc7chicago.com/ai-character-generator-photo-enhancer-romance-scam-dating-apps/14070758/)
+5. [Online dating scams peak ahead of Valentine's Day. Here are warning signs you may be falling for a chatbot.](https://www.cbsnews.com/news/online-dating-scams-chatbots/)
