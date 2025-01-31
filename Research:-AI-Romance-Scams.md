@@ -42,7 +42,15 @@ AI romance scams pose a significant threat to mental health research and the pot
 
 ---
 
-Sources:
+### Important Addendum
+
+While this article primarily focuses on Japan's aging population and the associated caregiver shortage due to declining birth rates, it is essential to recognize that these challenges are not unique to Japan. Countries worldwide are grappling with similar demographic shifts that lead to increased isolation among elderly individuals and a growing demand for caregiving resources.
+
+Japan serves as a prominent example due to the availability of credible information and research on this pressing issue. However, the implications of AI romance scams and the need for effective mental health support extend far beyond its borders, affecting nations globally as they navigate their own demographic transitions.
+
+---
+
+### Sources
 
 1. [Romance Scam & Role of AI](https://www.chargeflow.io/blog/romance-scam-role-of-artificial-intelligence-ai)
 2. [Romance scams involving AI-generated images, cryptocurrency on the rise in Chicago](https://www.cbsnews.com/amp/chicago/news/romance-scams-investigation/)
