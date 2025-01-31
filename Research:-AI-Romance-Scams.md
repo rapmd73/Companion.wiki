@@ -1,5 +1,7 @@
 # Research: AI Romance Scams: An Emerging Threat to Mental Health and Society
 
+*Working draft in progress. Feel free to submit an issue to improve it.*
+
 ## Introduction
 
 AI romance scams are an increasingly prevalent and sophisticated form of fraud, exploiting the vulnerabilities of individuals seeking companionship and love. This article aims to comprehensively explore the intricate world of AI romance scams and their far-reaching implications for mental health research and society at large. With the integration of AI in mental health services, it is crucial to examine how scammers misuse human emotional analogues, undermining their potential as effective therapeutic tools. The situation is particularly dire in Japan, facing a caregiver crisis and a rising population of isolated elderly citizens, rendering them susceptible to these scams. This article will delve into the mechanics of AI romance scams, their mental health consequences, the unique context of Japan, the benefits and challenges of AI in mental health, ethical considerations, mitigation strategies, and legal responses.
