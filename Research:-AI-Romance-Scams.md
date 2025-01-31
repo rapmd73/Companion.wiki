@@ -63,6 +63,7 @@ Japan serves as a prominent example due to the availability of credible informat
 1. [Desperate for workers, aging Japan turns to robots for healthcare](https://www.latimes.com/world-nation/story/2019-07-25/desperate-for-workers-aging-japan-turns-to-robots-for-healthcare)
 1. [Aging Japan: Robots may have role in future of elder care](https://www.reuters.com/article/technology/aging-japan-robots-may-have-role-in-future-of-elder-care-idUSKBN1H33AB/)
 1. [Are robots the solution to Japan’s care crisis?](https://www.oii.ox.ac.uk/news-events/videos/are-robots-the-solution-to-japans-care-crisis/)
+1. [Romance scammers’ favorite lies exposed](https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed)
 1. [Romance Scam & Role of AI](https://www.chargeflow.io/blog/romance-scam-role-of-artificial-intelligence-ai)
 1. [Romance scams involving AI-generated images, cryptocurrency on the rise in Chicago](https://www.cbsnews.com/amp/chicago/news/romance-scams-investigation/)
 1. [Online romance scammers may have a new wingman — artificial intelligence](https://www.cbc.ca/news/canada/british-columbia/artificial-intelligence-online-romance-scams-1.6745912)
