@@ -120,12 +120,6 @@ In an era where AI is increasingly intertwined with our daily lives, these regul
 
 ## Conclusion and Future Directions
 
-In the rapidly evolving landscape of artificial intelligence, a concerning trend has emerged, casting a shadow over the promising future of AI in mental healthcare: the rise of AI romance scams. These scams not only jeopardize the trust between technology and users but also pose a significant challenge to the mental health sector, particularly in the context of Japan's unique societal issues.
-
-The essence of AI's potential in mental health lies in its ability to simulate human-like emotional connections, offering support and companionship to those in need. However, the very strength of this technology can be manipulated to exploit vulnerable individuals, especially the elderly who often face social isolation. AI romance scams, where malicious actors use AI to deceive and manipulate users emotionally, erode the foundation of trust that is essential for effective therapeutic interventions.
-
-Japan, a country grappling with a caregiver crisis, is particularly susceptible to the adverse effects of these scams. As the aging population increases and the availability of human caregivers decreases, the reliance on AI-assisted mental health services becomes more prominent. This situation inadvertently exposes a vulnerable demographic to the risks associated with AI romance scams. The emotional manipulation employed by these scams can have severe consequences on the mental well-being of individuals who are already isolated and in need of genuine care.
-##
 The psychological impact of falling victim to such scams can be profound. It can lead to heightened feelings of loneliness, betrayal, and mistrust, exacerbating existing mental health issues or triggering new ones. The very idea that a trusted companion or confidant could be a sophisticated scam undermines the sense of security and emotional safety that is crucial for mental well-being.
 
 To combat this emerging threat, a multi-faceted approach is necessary. Firstly, extensive research is required to comprehend the full scope of the problem. Understanding the psychological effects of AI romance scams will enable the development of targeted interventions and support systems. This research should explore the unique vulnerabilities of different demographics, especially the elderly, and propose strategies to enhance their resilience against such scams.
