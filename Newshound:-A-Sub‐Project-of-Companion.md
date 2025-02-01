@@ -157,11 +157,11 @@ Newshound's integration with Discord operates with a strict adherence to ethical
 
 ## BlueSky Implementation
 
-[Newshound](http://newshoundai.bsky.social) operates within the framework and guidelines set by BlueSky, a platform known for its strict policies and rate limits on bot activity. To ensure smooth and compliant functionality, Newshound adheres to BlueSky's specific requirements, notably its hard cap of **11,666 posts per day**, which translates to a posting frequency limit of **one post every 10 seconds**. This stringent restriction is designed to prevent excessive strain on the platform's infrastructure and ensure fair usage.
+[Newshound](http://newshoundai.bsky.social/) operates within BlueSky’s strict guidelines, adhering to its hard cap of **11,666 posts per day**—a limit of **one post every 10 seconds** (rounded for safety). This ensures fair usage and prevents excessive strain on the platform.  
 
-Due to these constraints, Newshound does not provide real-time updates but instead delivers curated, high-quality news summaries within the platform’s limits. While this means that updates may not be instantaneous, Newshound’s design prioritizes reliability and consistency, ensuring that news summaries are delivered on time and in compliance with BlueSky's policies. The careful scheduling and management of posts ensure that the platform can continue to operate smoothly, without violating the established limits or risking penalties.
+To further uphold responsible data management, Newshound employs an **auto-delete function** that maintains a fixed number of active threads. This prevents outdated news summaries from lingering unnecessarily, ensuring BlueSky remains a space for relevant, high-quality content rather than a dumping ground for obsolete information. Since news has a limited shelf life, retaining excess summaries serves no purpose and needlessly consumes storage.  
 
-The project’s approach reflects its commitment to responsible bot operation, always staying within the bounds of BlueSky's guidelines while still providing valuable, well-crafted news content to its users.
+This approach reflects a commitment to **ethical data stewardship**—minimizing digital clutter while delivering valuable, well-timed updates. By carefully managing both posting and deletion, Newshound prioritizes **platform integrity, sustainability, and meaningful information sharing** over excess and waste.
 
 ## Addressing Challenges  
 
