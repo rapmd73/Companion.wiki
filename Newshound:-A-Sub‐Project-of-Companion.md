@@ -166,9 +166,14 @@ This approach reflects a commitment to **ethical data stewardship**—minimizing
 ## Addressing Challenges  
 
 The integration of AI into media and communication raises important societal challenges:  
+
 - **Bias and Neutrality:** By training on historical data, Newshound minimizes bias while providing accurate summaries.  
 - **Ethical Considerations:** A strict adherence to copyright laws and ethical AI guidelines ensures the integrity of the system.  
-- **Human Accountability:** Newshound is designed to complement, not replace, human journalists, recognizing the irreplaceable value of human oversight in content creation.  
+- **Human Accountability and Accessibility:** Newshound is designed to complement, not replace, human journalists, recognizing the irreplaceable value of human oversight in content creation. Additionally, it serves as a tool for **linguistic accessibility**, helping individuals who may struggle with complex language. This includes **non-native speakers** who need simplified explanations and **individuals with learning or cognitive disorders** such as dyslexia, where dense or complex text may be difficult to process. By breaking down information into clearer, more digestible summaries, Newshound enhances comprehension and ensures broader access to news.  
+- **Instruction Adherence:** Ensuring the system role properly follows classification instructions presents a significant challenge. AI often misinterprets nuances, such as labeling language as "American" instead of "English," highlighting the difficulties in accurate categorization.  
+- **Translation vs. Summarization Conflicts:** Managing language processing is particularly complex, as translation and summarization serve fundamentally different purposes. A frequent issue arises where the system summarizes without translating or translates without summarizing, disrupting the intended functionality.  
+
+These challenges require continuous refinement to improve AI accuracy, maintain ethical standards, and ensure that Newshound delivers clear, properly classified, and meaningful content while remaining **inclusive and accessible** to all users.
 
 ## Broader Implications  
 
