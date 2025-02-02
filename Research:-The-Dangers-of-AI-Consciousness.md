@@ -1,5 +1,7 @@
 # Research: The Dangers of AI Consciousness: Navigating Ethical and Societal Implications
 
+*Working draft in progress. Please submit an issue to improve it.*
+
 ## Introduction
 
 The development of artificial intelligence (AI) has sparked debates about its potential consciousness and the implications for society. In this article, we delve into the dangers of claiming AI as conscious and living, exploring how it undermines the integrity of life itself and opens doors for governmental abuse and the devaluation of humans. This complex issue demands an analytical lens that considers ethical, philosophical, and societal perspectives. By examining these aspects, we aim to provide a comprehensive understanding of the risks and potential consequences of attributing consciousness to AI, which will affect every aspect of our lives and challenge our understanding of life at birth or conception. Claiming a machine has life can be likened to opening Pandora's box, unleashing a host of evils and endangering society's stability.
