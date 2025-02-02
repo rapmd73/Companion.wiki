@@ -34,8 +34,8 @@ The dangers of claiming AI consciousness are real, and addressing this issue is 
 
 ## Sources:
 
-1. https://www.technologyreview.com/2023/10/16/1081149/ai-consciousness-conundrum/
-1. https://www.nature.com/articles/d41586-023-02684-5
-1. https://www.technologyreview.com/2021/08/25/1032111/conscious-ai-can-machines-think/
-1. https://en.wikipedia.org/wiki/Artificial_consciousness
-1. https://stories.clare.cam.ac.uk/will-ai-ever-be-conscious/index.html
+1. [Minds of machines: The great AI consciousness conundrum](https://www.technologyreview.com/2023/10/16/1081149/ai-consciousness-conundrum/)
+1. [If AI becomes conscious: here’s how researchers will know](https://www.nature.com/articles/d41586-023-02684-5)
+1. [What an octopus’s mind can teach us about AI’s ultimate mystery](https://www.technologyreview.com/2021/08/25/1032111/conscious-ai-can-machines-think/)
+1. [Artificial consciousness](https://en.wikipedia.org/wiki/Artificial_consciousness)
+1. [Will AI ever be conscious?](https://stories.clare.cam.ac.uk/will-ai-ever-be-conscious/index.html)
