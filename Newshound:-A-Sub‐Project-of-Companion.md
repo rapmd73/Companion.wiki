@@ -196,7 +196,7 @@ Through innovation and introspection, Newshound seeks to empower humanity to wie
 
 ### Additional Resources  
 
-For those interested in exploring the ethical, legal, and societal aspects of AI, the following resources provide valuable insights:  
+For those interested in exploring the ethical, legal, and societal aspects of AI, the following resources provide valuable insights: (This is **NOT** legal advice, only use as educational material)
 - [Artificial Intelligence, Free Speech, and the First Amendment](https://www.thefire.org/research-learn/artificial-intelligence-free-speech-and-first-amendment)
 - [US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html) 
 - [AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)
