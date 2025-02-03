@@ -80,4 +80,6 @@ In conclusion, while AI detectors offer benefits in detecting AI-generated conte
 
 ## Source
 
-1. [](https://medium.com/@chasegison/ai-generated-vs-human-written-content-a-comparative-analysis-775b0c7f8ae6)
+1. [AI-Generated Vs. Human-Written Content: A Comparative Analysis](https://medium.com/@chasegison/ai-generated-vs-human-written-content-a-comparative-analysis-775b0c7f8ae6)
+1. [The weaponization of artificial intelligence: What the public needs to be aware of](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2023.1154184/full)
+1. [The case against AI detectors](https://teach.its.uiowa.edu/news/2024/09/case-against-ai-detectors)
