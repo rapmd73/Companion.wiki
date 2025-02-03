@@ -210,4 +210,6 @@ For those interested in exploring the ethical, legal, and societal aspects of AI
  - [Brody v. Fox Broadcasting Co.](https://harvardlawreview.org/print/vol-137/brody-v-fox-broadcasting-co/)
  - [U.S. Copyright Office Fair Use Index](https://www.copyright.gov/fair-use/)
 
+https://artificialintelligenceact.eu/
+
 By engaging with Newshound, we take a step closer to understanding and shaping the future of AI-driven communication. Your contributions to this ongoing dialogue are both welcomed and essential.
