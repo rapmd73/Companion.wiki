@@ -201,5 +201,9 @@ For those interested in exploring the ethical, legal, and societal aspects of AI
 - [US State-by-State Artificial Intelligence Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/us-state-by-state-artificial-intelligence-legislation-snapshot.html) 
 - [AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)
 - [FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)
+ - [Authors Guild v. Google, Inc., No. 13-4829 (2d Cir. 2015)](https://law.justia.com/cases/federal/appellate-courts/ca2/13-4829/13-4829-2015-10-16.html?utm_source=chatgpt.com)
+ - [Insights from Court Orders in AI Copyright Infringement Cases](https://copyrightalliance.org/ai-copyright-infringement-cases-insights/?utm_source=chatgpt.com)
+ - [Case Tracker: Artificial Intelligence, Copyrights and Class Actions
+](https://www.bakerlaw.com/services/artificial-intelligence-ai/case-tracker-artificial-intelligence-copyrights-and-class-actions/?utm_source=chatgpt.com)
 
 By engaging with Newshound, we take a step closer to understanding and shaping the future of AI-driven communication. Your contributions to this ongoing dialogue are both welcomed and essential.
