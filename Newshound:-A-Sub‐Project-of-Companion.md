@@ -8,7 +8,7 @@ Through its development, Newshound seeks to spark broader conversations about th
 
 ### Inviting Newshound to your Discord server
 
-Please use this [invite link](https://discord.com/oauth2/authorize?client_id=1317570248928657469) to invite Newshound to your Discord server.
+Please use this [invite link](https://discord.com/oauth2/authorize?client_id=1317570248928657469) to invite Newshound to your Discord server. TL;DR: How do I use this thing? [Server setup and management](https://github.com/rapmd73/Companion/wiki/Newshound:-A-Sub%E2%80%90Project-of-Companion#server-setup-and-channel-management)
 
 ## Sponsorship and Support
 
