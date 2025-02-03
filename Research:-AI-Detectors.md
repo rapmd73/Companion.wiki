@@ -82,6 +82,6 @@ In conclusion, while AI detectors offer benefits in detecting AI-generated conte
 
 1. [AI-Generated Vs. Human-Written Content: A Comparative Analysis](https://medium.com/@chasegison/ai-generated-vs-human-written-content-a-comparative-analysis-775b0c7f8ae6)
 1. [The weaponization of artificial intelligence: What the public needs to be aware of](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2023.1154184/full)
-1. [The case against AI detectors](https://teach.its.uiowa.edu/news/2024/09/case-against-ai-detectors)1. []()
+1. [The case against AI detectors](https://teach.its.uiowa.edu/news/2024/09/case-against-ai-detectors)
 1. [Helping students understand the biases in generative AI](https://cte.ku.edu/addressing-bias-ai)
 1. [A Survey on LLM-Generated Text Detection: Necessity, Methods, and Future Directions](https://arxiv.org/html/2310.14724v3)
