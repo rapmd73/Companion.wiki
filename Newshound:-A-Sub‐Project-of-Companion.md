@@ -202,8 +202,12 @@ For those interested in exploring the ethical, legal, and societal aspects of AI
 - [AI Bill of Rights by the White House](https://www.whitehouse.gov/ostp/ai-bill-of-rights/)
 - [FCC Proposals for AI-Generated Calls and Texts](https://www.wiley.law/alert-FCC-Proposes-New-Rules-for-AI-Generated-Calls-and-Texts)
  - [Authors Guild v. Google, Inc., No. 13-4829 (2d Cir. 2015)](https://law.justia.com/cases/federal/appellate-courts/ca2/13-4829/13-4829-2015-10-16.html?utm_source=chatgpt.com)
- - [Insights from Court Orders in AI Copyright Infringement Cases](https://copyrightalliance.org/ai-copyright-infringement-cases-insights/?utm_source=chatgpt.com)
+ - [Insights from Court Orders in AI Copyright Infringement Cases](https://copyrightalliance.org/ai-copyright-infringement-cases-insights/)
  - [Case Tracker: Artificial Intelligence, Copyrights and Class Actions
-](https://www.bakerlaw.com/services/artificial-intelligence-ai/case-tracker-artificial-intelligence-copyrights-and-class-actions/?utm_source=chatgpt.com)
+](https://www.bakerlaw.com/services/artificial-intelligence-ai/case-tracker-artificial-intelligence-copyrights-and-class-actions/)
+ - [Fourth Circuit Rules Against News Org's Fair Use of Ted Nugent Photograph](https://www.hklaw.com/en/insights/publications/2024/02/fourth-circuit-rules-against-news-orgs-fair-use-of-nugent-photograph)
+ - [Key Copyright Decisions So Far and Cases to Watch in 2024](https://ipwatchdog.com/2024/06/24/key-copyright-decisions-far-cases-watch-2024/id%3D177962/)
+ - [Brody v. Fox Broadcasting Co.](https://harvardlawreview.org/print/vol-137/brody-v-fox-broadcasting-co/)
+ - [U.S. Copyright Office Fair Use Index](https://www.copyright.gov/fair-use/)
 
 By engaging with Newshound, we take a step closer to understanding and shaping the future of AI-driven communication. Your contributions to this ongoing dialogue are both welcomed and essential.
