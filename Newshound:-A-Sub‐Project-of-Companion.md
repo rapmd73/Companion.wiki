@@ -116,7 +116,7 @@ Newshound's seamless integration with Discord allows it to operate efficiently w
    - Channels that have not received a news update within **three days** are automatically deleted.
    - If the server reaches its maximum allowed channels, Newshound removes the **oldest channel** to make space for new, timely news updates.
 
-4. Commands to control [Newshound](https://discord.com/oauth2/authorize?client_id=1317570248928657469) in your Discord server. IMPORTANT: Check your typing before you submit your command. Newshound **IMMEDIATELY** deletes any command the server owner issues. Only server owners can issue commands.
+4. Commands to control [Newshound](https://discord.com/oauth2/authorize?client_id=1317570248928657469) in your Discord server. IMPORTANT: Check your typing before you submit your command. Newshound **IMMEDIATELY** deletes any command the server owner issues. Only **server owners** can issue commands. If anyone else tries, the command is ignored.
       - **#nh#** - Verify server permissions
       - **#nh+** - Add topic to exclusion list. If the channel is in your Newshound category, it will be deleted as well. Example: **#nh+cryptocurrencies** Case does not matter, nor does a space after the command.
       - **#nh-** - Remove a topic from the exclusion list. Same rules as addition. Example: **#nh-cryptocurrencies**
