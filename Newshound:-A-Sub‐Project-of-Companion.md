@@ -128,7 +128,7 @@ This dynamic management of channels ensures that servers remain clean, organized
 
 Newshound is **FREE** for 10 posts a day. The premium version has an average of 200 posts a day. You can subscribe to the **AI (Artificial Intelligence)** teir of my [support server](https://discord.com/servers/jackrabbit-664206005881536512) **[subscriptions](https://discord.com/channels/664206005881536512/role-subscriptions)** to gain access to premium functionality. From the support server, **#newshound-talk**, type the following command to register your server:
 
-- #nh!<ID> - replace the <ID> with **YOUR server ID**. If everything goes as it should, you will get a message that your server is verified.
+- #nh!\<ID\> - replace the <ID> with **YOUR server ID**. If everything goes as it should, you will get a message that your server is verified.
 
 ### Rate Limiting and Post Scheduling  
 
