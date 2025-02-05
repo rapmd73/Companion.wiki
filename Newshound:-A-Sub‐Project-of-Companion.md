@@ -122,9 +122,11 @@ Newshound's seamless integration with Discord allows it to operate efficiently w
       - **#nh-** - Remove a topic from the exclusion list. Same rules as addition. Example: **#nh-cryptocurrencies**
       - **#nh\*** - List current exclusions for this server.
 
-Newshound is **FREE** for 10 posts a day. The premium version has an average of 200 articles a day. You can subscribe to the **AI (Artificial Intelligence) teir of my support server **subscriptions** to gaain access to premium functionality. 
-
 This dynamic management of channels ensures that servers remain clean, organized, and responsive to ongoing events.  
+
+Newshound is **FREE** for 10 posts a day. The premium version has an average of 200 posts a day. You can subscribe to the **AI (Artificial Intelligence)** teir of my [support server](https://discord.com/servers/jackrabbit-664206005881536512) **[subscriptions](https://discord.com/channels/664206005881536512/role-subscriptions)** to gain access to premium functionality. From the support server, **#newshound-talk**, type the following command to register your server:
+
+- #nh!<ID> - replace the <ID> with **YOUR server ID**. If everything goes as it should, you will get a message that your server is verified.
 
 ### Rate Limiting and Post Scheduling  
 
