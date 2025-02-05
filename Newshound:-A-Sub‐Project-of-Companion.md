@@ -122,6 +122,8 @@ Newshound's seamless integration with Discord allows it to operate efficiently w
       - **#nh-** - Remove a topic from the exclusion list. Same rules as addition. Example: **#nh-cryptocurrencies**
       - **#nh\*** - List current exclusions for this server.
 
+Newshound is **FREE** for 10 posts a day. The premium version has an average of 200 articles a day. You can subscribe to the **AI (Artificial Intelligence) teir of my support server **subscriptions** to gaain access to premium functionality. 
+
 This dynamic management of channels ensures that servers remain clean, organized, and responsive to ongoing events.  
 
 ### Rate Limiting and Post Scheduling  
