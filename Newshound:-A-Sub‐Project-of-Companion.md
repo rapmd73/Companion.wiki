@@ -105,18 +105,20 @@ Newshound's seamless integration with Discord allows it to operate efficiently w
 
 ### Server Setup and Channel Management  
 
+1. **Invite Newshound to your server: [Invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469)
+
 1. **Dynamic Channel Creation:**  
    Upon connecting to a Discord server, Newshound first checks for the existence of a **NewsHound** category. If this category is not found, it is automatically created to house news-related content. The category is set to **read-only** for regular users to ensure a controlled, organized environment.  
 
-2. **Classifying and Grouping News:**  
+1. **Classifying and Grouping News:**  
    Newshound processes incoming news articles, classifying them based on content and relevance. For each classified article, a dedicated channel is automatically generated, grouping related news topics to facilitate user interaction and discussion.  
 
-3. **Automated Cleanup:**  
+1. **Automated Cleanup:**  
    To prevent server clutter and adhere to Discord’s channel limits, Newshound manages channel lifecycles:
    - Channels that have not received a news update within **three days** are automatically deleted.
    - If the server reaches its maximum allowed channels, Newshound removes the **oldest channel** to make space for new, timely news updates.
 
-4. Commands to control [Newshound](https://discord.com/oauth2/authorize?client_id=1317570248928657469) in your Discord server. IMPORTANT: Check your typing before you submit your command. Newshound **IMMEDIATELY** deletes any command the server owner issues. Only **server owners** can issue commands. If anyone else tries, the command is ignored.
+1. Commands to control [Newshound](https://discord.com/oauth2/authorize?client_id=1317570248928657469) in your Discord server. IMPORTANT: Check your typing before you submit your command. Newshound **IMMEDIATELY** deletes any command the server owner issues. Only **server owners** can issue commands. Please set channel permissionsappripriate to or moderation channel for issuing commands. If anyone else tries, the command is ignored.
       - **#nh#** - Verify server permissions
       - **#nh+** - Add topic to exclusion list. If the channel is in your Newshound category, it will be deleted as well. Example: **#nh+cryptocurrencies** Case does not matter, nor does a space after the command.
       - **#nh-** - Remove a topic from the exclusion list. Same rules as addition. Example: **#nh-cryptocurrencies**
