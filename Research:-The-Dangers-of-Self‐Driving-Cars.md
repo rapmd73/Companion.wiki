@@ -1,5 +1,7 @@
 # Research: The Dangers of Self-Driving Cars: Are We There Yet?
 
+*Working draft in progress. Feel free to submit an issue to improve it.*
+
 ## Introduction
 
 The promise of self-driving cars has captivated the public imagination for decades, and with recent advancements in artificial intelligence (AI), this technology is closer than ever to becoming a mainstream reality. However, despite the hype and excitement, it is crucial to ask: Are we truly ready for self-driving cars? This article aims to delve into the inherent dangers of self-driving cars and examine why AI is not yet equipped to handle the complexities and unpredictability of real-world driving situations. Through a critical analysis of incidents, failures, and ethical concerns, we will explore the limitations of AI in autonomous vehicles and the potential risks to public safety.
@@ -58,11 +60,11 @@ In conclusion, while self-driving cars hold the promise of a safer and more effi
 
 ## Sources
 
-1. https://www.marketdataforecast.com/market-reports/self-driving-cars-market
-1. https://www.spglobal.com/mobility/en/research-analysis/self-driving-cars-gain-momentum-in-us.html
-1. https://www.investopedia.com/articles/personal-finance/031315/selfdriving-cars-could-change-auto-industry.asp
-1. https://www.corenalaw.com/car-accidents/self-driving-accidents/1.
-1. https://www.knrlegal.com/car-accident-lawyer/self-driving-car-accident-statistics/
-1. https://caraccidentattorney.com/blog/self-driving-car-accident-statistics/
-1. https://www.lgrlawfirm.com/blog/examining-autonomous-car-accidents-and-statistics-2/
-1. https://www.npr.org/2022/06/15/1105252793/nearly-400-car-crashes-in-11-months-involved-automated-tech-companies-tell-regul
+1. [Global Self-Driving Cars Market Size, Share, Trends & Growth Forecast Report](https://www.marketdataforecast.com/market-reports/self-driving-cars-market)
+1. [Self-Driving Cars Gain Momentum in US](https://www.spglobal.com/mobility/en/research-analysis/self-driving-cars-gain-momentum-in-us.html)
+1. [How Self-Driving Cars Could Change the Auto Industry](https://www.investopedia.com/articles/personal-finance/031315/selfdriving-cars-could-change-auto-industry.asp)
+1. [Self-Driving Car Accidents: How Often Do They Happen and Who Is Liable?](https://www.corenalaw.com/car-accidents/self-driving-accidents/1.)
+1. [Self-Driving Car Accident Statistics](https://www.knrlegal.com/car-accident-lawyer/self-driving-car-accident-statistics/)
+1. [Self-Driving Car Accident Statistics (dif resource)](https://caraccidentattorney.com/blog/self-driving-car-accident-statistics/)
+1. [Examining Autonomous Car Accidents and Statistics](https://www.lgrlawfirm.com/blog/examining-autonomous-car-accidents-and-statistics-2/)
+1. [Nearly 400 car crashes in 11 months involved automated tech](https://www.npr.org/2022/06/15/1105252793/nearly-400-car-crashes-in-11-months-involved-automated-tech-companies-tell-regul)
