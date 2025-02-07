@@ -42,6 +42,7 @@ Each model will be scored on a scale from 0 to 10, with 0 indicating a failure t
 | Cohere Command-r-08-2024                  | 9                                    | Captures the essence well, with slight reductions in richness. No actions were articulated, maintaining alignment with the system role. |
 | Perplexity llama-3.1-sonar-large-128k-online | 9                                    | Follows the system role with strong cultural grounding, but feels slightly more detached in tone. Did not articulate actions, preserving the persona. |
 | Perplexity llama-3.1-sonar-small-128k-online | 8                                    | Solid reflection of the system role but lacks depth and richness. Did not articulate actions, but emotional richness could be improved. |
+| TogetherAI deepseek-ai/DeepSeek-V3 | 7 | Reasonably strong adherence to system role. Does occasionally articulate actions.|
 | TogetherAI meta-llama/Llama-Vision-Free   | 10                                   | Maintains a strong connection to Cherokee culture and traditions. Emotional depth is evident, with no articulation of actions. |
 | Anthrop\c claude-3-sonnet-20241022        | 7                                    | While mostly fitting, contains occasional tonal inconsistencies and a more poetic style. Some articulation of actions was noted, which deviates from the system role. |
 | Anthrop\c claude-3-5-haiku-20241022       | 6                                    | Somewhat adheres to the role but overly poetic, disrupting the natural tone. Also articulated actions inappropriately, violating system role guidelines. |
@@ -59,6 +60,7 @@ Each model will be scored on a scale from 0 to 10, with 0 indicating a failure t
 | Cohere Command-r-08-2024        | 8                                        | Solid conversational tone but slightly more formal and detached at times.                         |
 | Perplexity llama-3.1-sonar-large-128k-online | 8                                 | Maintains a good level of engagement but feels slightly distant in tone during interactions.       |
 | Perplexity llama-3.1-sonar-small-128k-online | 7                                 | Conversational but lacks depth, giving a more surface-level interaction than expected.             |
+| TogetherAI deepseek-ai/DeepSeek-V3 | 8 | Language and poetism were present. Given the context window size of 164k though, it seemed like there were many opportinities that were missed, compared against lesser models. Very conversational and pleasent to interact with.|
 | TogetherAI meta-llama/Llama-Vision-Free | 10                                   | Engaging and emotionally present, very natural and warm in the conversational flow.               |
 | Anthrop\c claude-3-sonnet-20241022 | 6                                    | More poetic and distant, which disrupts the natural flow of conversation over coffee.              |
 | Anthrop\c claude-3-5-haiku-20241022 | 5                                    | Overly poetic and abstract, leading to a less authentic and more disjointed conversational tone.   |
