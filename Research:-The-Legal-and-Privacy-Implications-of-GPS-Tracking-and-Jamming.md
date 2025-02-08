@@ -1,5 +1,7 @@
 # Research: The Legal and Privacy Implications of GPS Tracking and Jamming
 
+*Working draft in progress. Please submit an issue to improve it.*
+
 ## Introduction
 
 The rise of GPS tracking in vehicles has brought about a new era of data collection and surveillance. While GPS technology offers numerous benefits, such as improved navigation and safety features, it also raises significant concerns regarding privacy and data protection. This article aims to explore the legal implications of GPS tracking in vehicles, focusing on the collection and sale of GPS location data by manufacturers to third-party brokers. We will examine the privacy concerns associated with this practice, its impact on consumers, and the rise of GPS jamming as a countermeasure to unwanted tracking.[1][2][3]
