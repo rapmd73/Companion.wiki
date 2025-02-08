@@ -88,6 +88,6 @@ In conclusion, the legal and privacy implications of GPS tracking and jamming ar
 
 #### References
 
-[1]: [The Power of Place: Geolocation Tracking and Privacy - Business Law Today from ABA](https://businesslawtoday.org/2019/03/power-place-geolocation-tracking-privacy/)
-[2]: [Council Post: The Skeleton Key To Our Lives: The Risks And Consequences Of Consumer Location Data Tracking](https://www.forbes.com/councils/forbestechcouncil/2023/02/03/the-skeleton-key-to-our-lives-the-risks-and-consequences-of-consumer-location-data-tracking/)
-[3]: [Location Tracking: A Privacy Concern - United States Cybersecurity Magazine](https://www.uscybersecurity.net/location-tracking/)
+1. [The Power of Place: Geolocation Tracking and Privacy - Business Law Today from ABA](https://businesslawtoday.org/2019/03/power-place-geolocation-tracking-privacy/)
+2. [Council Post: The Skeleton Key To Our Lives: The Risks And Consequences Of Consumer Location Data Tracking](https://www.forbes.com/councils/forbestechcouncil/2023/02/03/the-skeleton-key-to-our-lives-the-risks-and-consequences-of-consumer-location-data-tracking/)
+3. [Location Tracking: A Privacy Concern - United States Cybersecurity Magazine](https://www.uscybersecurity.net/location-tracking/)
