@@ -64,8 +64,6 @@ Ubuntu.you will need to use the package manager appropriate to your VPS.
 
 ALL new versions of Companion now use a virtual environment. Plesae follow these instructions to set up your [virtual environment](https://github.com/rapmd73/Companion/wiki/Creating-a-Virtual-Environment). This must be done **BEFORE CONTINUING**.
 
-ALL new versions of Companion now use a virtual environment. Plesae follow these instructions to set up your [virtual environment](https://github.com/rapmd73/Companion/wiki/Creating-a-Virtual-Environment). This must be done **BEFORE CONTINUING**.
-
 Start with these shell commands
 
 ```bash
