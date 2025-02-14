@@ -169,6 +169,14 @@ To further uphold responsible data management, Newshound employs an **auto-delet
 
 This approach reflects a commitment to **ethical data stewardship**—minimizing digital clutter while delivering valuable, well-timed updates. By carefully managing both posting and deletion, Newshound prioritizes **platform integrity, sustainability, and meaningful information sharing** over excess and waste.
 
+## Telegram Implementation  
+
+[Newshound](https://t.me/NewshoundAI) operates within Telegram’s strict guidelines, adhering to its rate limit of **one post every 3 to 5 minutes**. This ensures fair usage and prevents excessive strain on the platform.  
+
+To further uphold responsible data management, Telegram’s **auto-delete function** removes older posts, maintaining a clean and relevant feed. This prevents outdated news summaries from lingering unnecessarily, ensuring Telegram remains a space for high-quality, up-to-date content rather than a repository of obsolete information. Since news has a limited shelf life, retaining excess summaries serves no purpose and needlessly consumes storage.  
+
+This approach reflects a commitment to **ethical data stewardship**—minimizing digital clutter while delivering valuable, well-timed updates. By carefully managing both posting and deletion, Newshound prioritizes **platform integrity, sustainability, and meaningful information sharing** over excess and waste.
+
 ## Addressing Challenges  
 
 The integration of AI into media and communication raises important societal challenges:  
