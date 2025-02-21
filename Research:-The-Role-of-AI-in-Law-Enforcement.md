@@ -1,6 +1,6 @@
 # Research: The Role of AI in Law Enforcement: Enhancing Investigative Capabilities and Ensuring Ethical Use
 
-*Working draft, please submit an issue to improve it*
+*Work in progress, please submit an issue to improve it*
 
 ## Introduction
 
