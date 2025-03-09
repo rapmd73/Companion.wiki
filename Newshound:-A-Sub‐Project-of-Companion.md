@@ -1,6 +1,6 @@
 # Newshound: A Sub-Project of Companion  
 
-Newshound is an innovative project that explores the intersection of artificial intelligence and news reporting, with a vision to create news summaries that resonate on a deeply human level. At its core, Newshound seeks to bridge the gap between the cold efficiency of automation and our fundamental need for connection, empathy, and understanding. While many AI systems churn out impersonal, fact-based summaries, Newshound goes a step further. It crafts summaries that feel conversational, approachable, and relatable—capturing the emotional nuances that human journalists naturally bring to their work.
+Newshound is an innovative project that explores the intersectifon of artificial intelligence and news reporting, with a vision to create news summaries that resonate on a deeply human level. At its core, Newshound seeks to bridge the gap between the cold efficiency of automation and our fundamental need for connection, empathy, and understanding. While many AI systems churn out impersonal, fact-based summaries, Newshound goes a step further. It crafts summaries that feel conversational, approachable, and relatable—capturing the emotional nuances that human journalists naturally bring to their work.
 
 In this project, we’ve discovered something profound: despite the ideological divides, the struggles and triumphs of humanity remain strikingly similar across cultures. Whether we are fighting to feed our families, provide for our communities, or navigate the complexities of daily life, the essence of our shared experience transcends language, geography, and political borders. This revelation forms the foundation of Newshound’s mission—to transform news from mere headlines into a story of global humanity. It’s not just about understanding what is happening in the world; it’s about feeling the implications of those events as they ripple through the lives of real people, just like us.
 
@@ -109,7 +109,7 @@ Newshound's seamless integration with Discord allows it to operate efficiently w
 
 ### Server Setup and Channel Management  
 
-1. **Invite Newshound to your server: [Invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469)
+1. **Invite** Newshound to your server: [Invite](https://discord.com/oauth2/authorize?client_id=1317570248928657469)
 
 1. **Dynamic Channel Creation:**  
    Upon connecting to a Discord server, Newshound first checks for the existence of a **NewsHound** category. If this category is not found, it is automatically created to house news-related content. The category is set to **read-only** for regular users to ensure a controlled, organized environment.  
