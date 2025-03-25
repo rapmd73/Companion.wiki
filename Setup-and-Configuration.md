@@ -78,6 +78,15 @@ You now have a copy of the Companion repository. Now its time to install everyth
 cd /home/GitHub/Companion
 ./install
 ```
+## Companion Base Directory
+
+**IMPORTANT**: Changing the base directory is for experts only. This usage is primarily for Docker or other similar tools.
+
+The base directory can be changed by using the COMPANION_BASE environment variable. If you change the base directory, be sure ALL other files are properly adapted.
+
+```BASH
+export COMPANION_BASE=/home/Docker/Companion
+```
 
 ## Files
 
@@ -247,10 +256,11 @@ Tokens for a given server now go in their own file as well.
 
 Under **/home/Compnion/Servers/Config**, you will need to create a server token file using your server ID.
 
-The file will name will look something like this: **/home/Companion/Servers/Config/1234567890/1234567890.tokens**  Only list the services you **ACTUALLY USE**.
+The file will name will look something like this: **/home/Companion/Servers/Config/1234567890/1234567890.tokens**  Only list the services you **ACTUALLY USE**. The **!Environment:** reference can be used to indicate the Companion is to retrieve the API token from an environment variable.
 
 ```JSON
 {
+    "FutureService":"!Environment:FUTURE_API",
     "OpenAI":"12-1234567890",
     "TogetherAI":"111111111222222233333334444444444",
     "HuggingFace":"12345678901234567890",
